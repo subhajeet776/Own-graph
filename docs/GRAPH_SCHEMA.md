@@ -17,7 +17,7 @@ Implemented in [`schema.py`](file:///d:/OwnGraphs/src/owngraph/database/schema.p
 ## 2. Relationship Types
 
 ### Corporate Graph Edges (`:Entity -> :Entity`)
-Traversed exclusively by corporate neighborhood queries (`*1..2`):
+Traversed exclusively by bounded hop-by-hop corporate neighborhood expansion (`depth=1` or `2`, excluding metadata/evidence/exception nodes):
 - `DIRECT_ACCOUNTING_PARENT` (child → direct accounting consolidating parent)
 - `ULTIMATE_ACCOUNTING_PARENT` (child → ultimate accounting consolidating parent)
 - `BRANCH_OF` (branch → head-office legal entity)
@@ -41,7 +41,7 @@ Each corporate traversal edge stores `relationship_id`, `relationship_basis`, `r
 - `(:ReportingException)-[:RECORDED_IN]->(:IngestionRun)`
 
 ### Observation & Edge Synchronization Design
-Because Neo4j relationships cannot be endpoints of other relationships, each historical `RelationshipObservation` is modeled as an immutable node linked to both endpoint `:Entity` nodes (`OBSERVATION_SOURCE` / `OBSERVATION_TARGET`), sharing `relationship_id` with the direct corporate traversal edge. Inside `Neo4jDatasetImporter`, both the corporate edge `MERGE` and the `RelationshipObservation` `MERGE ... ON CREATE SET` execute within the same `session.execute_write` transaction.
+Because Neo4j relationships cannot be endpoints of other relationships, each historical `RelationshipObservation` is modeled as an immutable node linked to both endpoint `:Entity` nodes (`OBSERVATION_SOURCE` / `OBSERVATION_TARGET`), sharing `relationship_id` with the direct corporate traversal edge. Inside `Neo4jDatasetImporter`, both the corporate edge `MERGE` and the `RelationshipObservation` `MERGE ... ON CREATE SET` execute within the same `session.execute_write` transaction. Current edge properties are updated only when an incoming observation has a strictly newer `retrieval_timestamp` (`row.retrieval_timestamp > r.retrieval_timestamp`); older re-imports never overwrite newer state, and equal-timestamp semantic conflicts are flagged (`has_timestamp_conflict=true`) and reported in `ImportSummary.conflicts`.
 
 ## 3. Community Edition Indexes & Application-Layer Guarantees
 - Node indexes: `Entity(canonical_name)`, `Entity(normalized_name)`, `Entity(entity_type)`, `EntityAlias(normalized_name)`, `EntityIdentifier(scheme, value)`, `EntityIdentifier(value)`, `RelationshipObservation(relationship_id)`.

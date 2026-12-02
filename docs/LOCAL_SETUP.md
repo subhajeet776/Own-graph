@@ -1,44 +1,50 @@
 # OwnGraph Local Setup & Operations Guide (Windows PowerShell)
 
-## 1. Prerequisites
-- **Python:** `3.12.10` (virtual environment at `.venv\`)
-- **Docker Engine / Docker Desktop (with WSL2)** for running `neo4j:5.26.2-community` via `docker-compose.yml`
-  - *Alternative if not using Docker:* Local Neo4j 5.26.x Community Edition + **Java 17 or Java 21** (Java 8 is incompatible with Neo4j 5).
-- **System RAM:** 16 GB Windows development machine (Docker Compose configures `512m` initial heap, `1G` max heap, `512m` pagecache).
+## 1. Architecture & Prerequisites
+Local development uses **native Windows Neo4j 5.26.34 Community Edition** paired with a **process-scoped Adoptium Temurin Java 21 JDK**, leaving global `JAVA_HOME` (`Java 8`) untouched for Hadoop, HBase, Hive, and Cassandra. (`docker-compose.yml` is preserved for containerized deployments.)
+
+- **Python:** `3.12.10` (`.venv\`)
+- **Java 21 (process-scoped):** `D:\tools\java\jdk-21.0.13.1+2`
+- **Neo4j Dev Instance:** `D:\tools\neo4j\neo4j-community-5.26.34` (`127.0.0.1:7474` HTTP, `127.0.0.1:7687` Bolt)
+- **Neo4j Isolated Test Instance:** `D:\tools\neo4j-test\neo4j-community-5.26.34` (`127.0.0.1:17474` HTTP, `127.0.0.1:17687` Bolt)
+- **Memory Limits (16 GB RAM Host):** `512m` initial heap, `1G` max heap, `512m` pagecache
 
 ## 2. Environment Setup
 ```powershell
+cd d:\OwnGraphs
 py -3.12 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 Copy-Item .env.example .env
-# Edit .env and set a strong NEO4J_PASSWORD (minimum 8 characters)
+# Edit .env and set NEO4J_PASSWORD and NEO4J_TEST_PASSWORD (min 8 characters)
 ```
 
-## 3. Database Startup, Health, and Shutdown
+## 3. Native Neo4j Startup & Shutdown (Java 21 Isolated)
 ```powershell
-# Start Neo4j Community Edition in background
-docker compose up -d
+# Start development Neo4j instance (sets JAVA_HOME to Java 21 for this process only)
+.\scripts\start-neo4j.ps1
 
-# Check container health status
-docker compose ps
-docker compose logs -f neo4j
+# Optional: Start isolated test Neo4j instance for mutating integration tests
+.\scripts\start-neo4j-test.ps1
 
-# Shutdown (preserves persistent volumes owngraph_neo4j_data and owngraph_neo4j_logs)
-docker compose down
+# Stop instances (preserves persistent data directories)
+.\scripts\stop-neo4j.ps1
+.\scripts\stop-neo4j-test.ps1
 ```
 
-## 4. Database Import & Persistence Verification
+## 4. Database Import & Idempotency Verification
 ```powershell
 $env:PYTHONPATH = "src"
 .\.venv\Scripts\python.exe -m owngraph.database.importer --processed-dir data\processed
 
-# Re-run to verify idempotency (node, edge, and observation counts must remain unchanged)
+# Re-run to verify idempotency and historical observation protection
 .\.venv\Scripts\python.exe -m owngraph.database.importer --processed-dir data\processed
 ```
 
-## 5. API Startup
+## 5. FastAPI Read-Only Backend Startup
 ```powershell
+.\scripts\start-api.ps1
+# Or directly:
 $env:PYTHONPATH = "src"
 .\.venv\Scripts\python.exe -m uvicorn owngraph.api.app:app --host 127.0.0.1 --port 8000
 ```
@@ -50,7 +56,9 @@ $env:PYTHONPATH = "src"
 .\.venv\Scripts\python.exe research\gleif_probe.py --self-test
 ```
 
-## 7. Recovery & Backup Notes
-- Persistent volumes (`owngraph_neo4j_data`, `owngraph_neo4j_logs`) survive `docker compose down` and `docker compose restart`.
-- Never run `docker compose down -v` unless you intend to erase local Neo4j volumes.
-- To rebuild a clean database from canonical JSON datasets: restart Neo4j (`docker compose up -d`) and re-run `python -m owngraph.database.importer`.
+## 7. Alternative Docker Compose Workflow (Optional)
+```powershell
+docker compose up -d
+docker compose ps
+docker compose down
+```

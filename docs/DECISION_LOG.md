@@ -27,3 +27,11 @@
 ## ADR-007: Community Edition Uniqueness Enforcement & Wikidata Candidate Quarantine
 - **Decision:** Use Community-supported `IS UNIQUE` node constraints and range indexes in Cypher, enforcing cross-type uniqueness, LEI MOD 97-10 checksums, and non-null checks in `validate_canonical_dataset` prior to import; materialize Wikidata `P749`/`P355`/`P127` claims strictly as `CandidateObservation` outside the Neo4j importer.
 - **Rationale:** Avoids Enterprise-only constraint syntax (`IS NOT NULL`, relationship uniqueness) and guarantees unverified secondary claims never enter the published corporate graph.
+
+## ADR-008: Native Windows Neo4j 5.26.34 + Process-Scoped Java 21 Isolation & Dedicated Test Instance
+- **Decision:** Install Adoptium Temurin Java 21 (`D:\tools\java\jdk-21.0.13.1+2`) and Neo4j `5.26.34` Community Edition (`D:\tools\neo4j\` dev and `D:\tools\neo4j-test\` isolated test on `17474`/`17687`), injecting Java 21 only in PowerShell launcher scripts while preserving global `JAVA_HOME=C:\java\jdk1.8.0_501`.
+- **Rationale:** Docker Desktop / WSL2 is unavailable on the Windows host, and global Java 8 is actively required by existing Hadoop, HBase, Hive, and Cassandra installations. A dedicated test server instance prevents mutating tests from ever touching development data.
+
+## ADR-009: Bounded Hop-by-Hop Neighborhood Expansion & Historical Timestamp Protection
+- **Decision:** Replace unbounded path collection (`*1..2`) with deterministic hop-by-hop Cypher expansion with query timeouts and explicit truncation flags (`truncated`, `nodes_truncated`, `edges_truncated`), and protect corporate edge properties against older observations (`row.retrieval_timestamp > r.retrieval_timestamp`).
+- **Rationale:** Prevents combinatorial path explosion on high-degree corporate hubs and guarantees older re-imports preserve historical observations without regressing current relationship state.
