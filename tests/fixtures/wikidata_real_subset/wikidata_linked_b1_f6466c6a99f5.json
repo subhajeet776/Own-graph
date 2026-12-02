@@ -1,0 +1,967 @@
+{
+  "entities": {
+    "Q116736440": {
+      "type": "item",
+      "id": "Q116736440",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "Indiawin Sports"
+        }
+      },
+      "claims": {
+        "P31": [
+          {
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P31",
+              "hash": "e102bbd7c9e3e69c2c0f159a54a1ad5ccecf3dfe",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 658255,
+                  "id": "Q658255"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            },
+            "type": "statement",
+            "id": "Q116736440$c975cd27-240c-4f59-ab0c-6675b8117aaa",
+            "rank": "normal"
+          }
+        ]
+      }
+    },
+    "Q1481411": {
+      "type": "item",
+      "id": "Q1481411",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "IT service management"
+        }
+      },
+      "claims": {
+        "P31": [
+          {
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P31",
+              "hash": "f6d7347e77a821127845b457eb275db82b3da875",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 1047113,
+                  "id": "Q1047113"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            },
+            "type": "statement",
+            "id": "Q1481411$23be450c-4cf0-1290-9bb8-45c33c88d4c8",
+            "rank": "normal"
+          },
+          {
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P31",
+              "hash": "c53ee062b66e6d95d33fb2a8e6d580da26aed0a0",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 268592,
+                  "id": "Q268592"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            },
+            "type": "statement",
+            "id": "Q1481411$508f2fc9-421d-c1fb-0f34-74c2dee20e4b",
+            "rank": "normal"
+          },
+          {
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P31",
+              "hash": "42d54cbd95ec80d030267c364c440eb9d363819d",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 151885,
+                  "id": "Q151885"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            },
+            "type": "statement",
+            "id": "Q1481411$86731767-4758-45a6-f183-622d8c98e649",
+            "rank": "normal"
+          }
+        ]
+      }
+    },
+    "Q1540863": {
+      "type": "item",
+      "id": "Q1540863",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "information technology consulting"
+        }
+      },
+      "claims": {
+        "P31": [
+          {
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P31",
+              "hash": "c53ee062b66e6d95d33fb2a8e6d580da26aed0a0",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 268592,
+                  "id": "Q268592"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            },
+            "type": "statement",
+            "id": "Q1540863$f0503020-4afd-0c33-604c-2c03d5c8980b",
+            "rank": "normal"
+          }
+        ]
+      }
+    },
+    "Q161726": {
+      "type": "item",
+      "id": "Q161726",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "multinational corporation"
+        },
+        "en-gb": {
+          "language": "en-gb",
+          "value": "multinational corporation"
+        }
+      },
+      "claims": {
+        "P31": []
+      }
+    },
+    "Q17078993": {
+      "type": "item",
+      "id": "Q17078993",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "Network 18"
+        }
+      },
+      "claims": {
+        "P31": [
+          {
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P31",
+              "hash": "e07cc6fdb4a0d6b65f0026f6b406767243cb6ad3",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 1916382,
+                  "id": "Q1916382"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            },
+            "type": "statement",
+            "id": "Q17078993$76288cfb-4bb7-da1b-7eeb-1c0cb9e72f60",
+            "rank": "normal"
+          }
+        ]
+      }
+    },
+    "Q219577": {
+      "type": "item",
+      "id": "Q219577",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "holding company"
+        },
+        "mul": {
+          "language": "mul",
+          "value": "holding company"
+        }
+      },
+      "claims": {
+        "P31": []
+      }
+    },
+    "Q2767170": {
+      "type": "item",
+      "id": "Q2767170",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "Life Insurance Corporation of India"
+        }
+      },
+      "claims": {
+        "P31": [
+          {
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P31",
+              "hash": "1624b01353ad87ad1fbc8c847e84b71d4d9cd331",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 2143354,
+                  "id": "Q2143354"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            },
+            "type": "statement",
+            "id": "Q2767170$E80AF37F-55B2-41A1-AB6A-5ABC5FE4133C",
+            "rank": "normal"
+          },
+          {
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P31",
+              "hash": "af3410ae4f813c757b304403dd1af5becc963ebe",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 891723,
+                  "id": "Q891723"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            },
+            "type": "statement",
+            "id": "Q2767170$D4A1F33E-0FE5-4B21-A04B-E0BF0B3B8A87",
+            "rank": "normal"
+          }
+        ]
+      }
+    },
+    "Q29123941": {
+      "type": "item",
+      "id": "Q29123941",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "Reliance Industries (United States)"
+        }
+      },
+      "claims": {
+        "P31": [
+          {
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P31",
+              "hash": "326e3d41d1e9c34715e880be6e1c6a1e822e4317",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 4830453,
+                  "id": "Q4830453"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            },
+            "type": "statement",
+            "id": "Q29123941$145ECACE-86BB-40DD-9A74-B007FB50842E",
+            "rank": "normal"
+          }
+        ]
+      }
+    },
+    "Q298547": {
+      "type": "item",
+      "id": "Q298547",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "Mukesh Ambani"
+        },
+        "mul": {
+          "language": "mul",
+          "value": "Mukesh Ambani"
+        }
+      },
+      "claims": {
+        "P31": [
+          {
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P31",
+              "hash": "ad7d38a03cdd40cdc373de0dc4e7b7fcbccb31d9",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 5,
+                  "id": "Q5"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            },
+            "type": "statement",
+            "id": "Q298547$19D5010F-0DAA-421C-BAD9-0AE1030E0656",
+            "rank": "normal",
+            "references": [
+              {
+                "hash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
+                "snaks": {
+                  "P143": [
+                    {
+                      "snaktype": "value",
+                      "property": "P143",
+                      "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+                      "datavalue": {
+                        "value": {
+                          "entity-type": "item",
+                          "numeric-id": 328,
+                          "id": "Q328"
+                        },
+                        "type": "wikibase-entityid"
+                      },
+                      "datatype": "wikibase-item"
+                    }
+                  ]
+                },
+                "snaks-order": [
+                  "P143"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "Q331715": {
+      "type": "item",
+      "id": "Q331715",
+      "labels": {
+        "mul": {
+          "language": "mul",
+          "value": "Tata Group"
+        }
+      },
+      "claims": {
+        "P31": [
+          {
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P31",
+              "hash": "945574ebcc46492c9b7dab94143e9ff1cde40695",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 778575,
+                  "id": "Q778575"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            },
+            "type": "statement",
+            "id": "Q331715$7af54d87-4bc3-792a-3bb3-96b18c59a49e",
+            "rank": "normal"
+          },
+          {
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P31",
+              "hash": "456b7e7d4a8de29199992b2e21594b033d9e0e25",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 161726,
+                  "id": "Q161726"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            },
+            "type": "statement",
+            "id": "Q331715$65f351d2-457f-e099-faa5-9d18198ceda4",
+            "rank": "normal"
+          }
+        ]
+      }
+    },
+    "Q4830453": {
+      "type": "item",
+      "id": "Q4830453",
+      "labels": {
+        "en-gb": {
+          "language": "en-gb",
+          "value": "business"
+        },
+        "en": {
+          "language": "en",
+          "value": "business"
+        }
+      },
+      "claims": {
+        "P31": [
+          {
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P31",
+              "hash": "5b57dbc90e47120672d336dc30cdef04628c53c0",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 2135465,
+                  "id": "Q2135465"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            },
+            "type": "statement",
+            "id": "Q4830453$0D6208D2-9DC1-4ADE-9E81-752009414D5E",
+            "rank": "normal"
+          },
+          {
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P31",
+              "hash": "f6d7347e77a821127845b457eb275db82b3da875",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 1047113,
+                  "id": "Q1047113"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            },
+            "type": "statement",
+            "id": "Q4830453$59467E4A-EA60-4187-BBB9-81504C8C3E4D",
+            "rank": "normal"
+          },
+          {
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P31",
+              "hash": "e4995aa999dc831ce32dd06deb5ccb73431f6b09",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 17197366,
+                  "id": "Q17197366"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            },
+            "type": "statement",
+            "id": "Q4830453$a94f6be3-4f8b-8836-bfc7-bf67c32ce05b",
+            "rank": "normal"
+          }
+        ]
+      }
+    },
+    "Q5128448": {
+      "type": "item",
+      "id": "Q5128448",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "Classmate Stationery"
+        }
+      },
+      "claims": {
+        "P31": [
+          {
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P31",
+              "hash": "326e3d41d1e9c34715e880be6e1c6a1e822e4317",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 4830453,
+                  "id": "Q4830453"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            },
+            "type": "statement",
+            "id": "Q5128448$BC233B05-746B-424C-91F0-C85733A0EB3E",
+            "rank": "normal"
+          }
+        ]
+      }
+    },
+    "Q668": {
+      "type": "item",
+      "id": "Q668",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "India"
+        }
+      },
+      "claims": {
+        "P31": [
+          {
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P31",
+              "hash": "b44ad788a05b4c1b2915ce0292541c6bdb27d43a",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 6256,
+                  "id": "Q6256"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            },
+            "type": "statement",
+            "id": "q668$F3C705A4-E22B-4E31-B023-B54D0A293623",
+            "rank": "preferred",
+            "references": [
+              {
+                "hash": "24e921056ce7e7479dcdadf7d9d0eba4c11a6121",
+                "snaks": {
+                  "P248": [
+                    {
+                      "snaktype": "value",
+                      "property": "P248",
+                      "hash": "d1d1b10a05a8f3fc5d26bb4aeb6849617ad81fc7",
+                      "datavalue": {
+                        "value": {
+                          "entity-type": "item",
+                          "numeric-id": 5375741,
+                          "id": "Q5375741"
+                        },
+                        "type": "wikibase-entityid"
+                      },
+                      "datatype": "wikibase-item"
+                    }
+                  ],
+                  "P1417": [
+                    {
+                      "snaktype": "value",
+                      "property": "P1417",
+                      "hash": "7afe0ef7e3981bb938461b7b64b887e2e16786b7",
+                      "datavalue": {
+                        "value": "place/India",
+                        "type": "string"
+                      },
+                      "datatype": "external-id"
+                    }
+                  ]
+                },
+                "snaks-order": [
+                  "P248",
+                  "P1417"
+                ]
+              }
+            ]
+          },
+          {
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P31",
+              "hash": "c0756f7fedfc54b5b296b7d6dbbcf17a8e134d78",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 3624078,
+                  "id": "Q3624078"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            },
+            "type": "statement",
+            "qualifiers": {
+              "P580": [
+                {
+                  "snaktype": "value",
+                  "property": "P580",
+                  "hash": "d4cb98f6ede9bcba7e97423a7ba1c5b417a067aa",
+                  "datavalue": {
+                    "value": {
+                      "time": "+1947-08-15T00:00:00Z",
+                      "timezone": 0,
+                      "before": 0,
+                      "after": 0,
+                      "precision": 11,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                    },
+                    "type": "time"
+                  },
+                  "datatype": "time"
+                }
+              ]
+            },
+            "qualifiers-order": [
+              "P580"
+            ],
+            "id": "q668$4A765D94-BBE5-4E19-BB91-B1AF8CD383E7",
+            "rank": "preferred",
+            "references": [
+              {
+                "hash": "276bdb149bd1bb080b3251350f8e25f70c4222ce",
+                "snaks": {
+                  "P854": [
+                    {
+                      "snaktype": "value",
+                      "property": "P854",
+                      "hash": "f166810bbc27692d29c7b903f5b8bc2dbeba82c4",
+                      "datavalue": {
+                        "value": "https://www.state.gov/independent-states-in-the-world/",
+                        "type": "string"
+                      },
+                      "datatype": "url"
+                    }
+                  ]
+                },
+                "snaks-order": [
+                  "P854"
+                ]
+              }
+            ]
+          },
+          {
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P31",
+              "hash": "0808db34667a2ee51a44aeb0b103fcbc9ad0b668",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 223832,
+                  "id": "Q223832"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            },
+            "type": "statement",
+            "qualifiers": {
+              "P580": [
+                {
+                  "snaktype": "value",
+                  "property": "P580",
+                  "hash": "d4cb98f6ede9bcba7e97423a7ba1c5b417a067aa",
+                  "datavalue": {
+                    "value": {
+                      "time": "+1947-08-15T00:00:00Z",
+                      "timezone": 0,
+                      "before": 0,
+                      "after": 0,
+                      "precision": 11,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                    },
+                    "type": "time"
+                  },
+                  "datatype": "time"
+                }
+              ],
+              "P582": [
+                {
+                  "snaktype": "value",
+                  "property": "P582",
+                  "hash": "e0a1b552444c6d7a98b6c153893a60911a99f343",
+                  "datavalue": {
+                    "value": {
+                      "time": "+1950-01-26T00:00:00Z",
+                      "timezone": 0,
+                      "before": 0,
+                      "after": 0,
+                      "precision": 11,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                    },
+                    "type": "time"
+                  },
+                  "datatype": "time"
+                }
+              ]
+            },
+            "qualifiers-order": [
+              "P580",
+              "P582"
+            ],
+            "id": "Q668$17bc7bba-4ffe-20d9-09ed-1691da2cf83f",
+            "rank": "normal"
+          }
+        ]
+      }
+    },
+    "Q6881511": {
+      "type": "item",
+      "id": "Q6881511",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "enterprise"
+        }
+      },
+      "claims": {
+        "P31": [
+          {
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P31",
+              "hash": "332c12c9172e82f8bb2184529c6adb33caca8b92",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 3409269,
+                  "id": "Q3409269"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            },
+            "type": "statement",
+            "id": "Q6881511$0ced6917-46fa-a799-ba3f-d91b96b4168e",
+            "rank": "normal",
+            "references": [
+              {
+                "hash": "46e93156c35bd4cc49ff692bdc7582a699ec137b",
+                "snaks": {
+                  "P854": [
+                    {
+                      "snaktype": "value",
+                      "property": "P854",
+                      "hash": "d7c60066e0cffb52b624ffa9d9d64e12305bc4aa",
+                      "datavalue": {
+                        "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31993R0696",
+                        "type": "string"
+                      },
+                      "datatype": "url"
+                    }
+                  ]
+                },
+                "snaks-order": [
+                  "P854"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "Q778575": {
+      "type": "item",
+      "id": "Q778575",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "conglomerate"
+        }
+      },
+      "claims": {
+        "P31": []
+      }
+    },
+    "Q862571": {
+      "type": "item",
+      "id": "Q862571",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "petroleum industry"
+        },
+        "en-gb": {
+          "language": "en-gb",
+          "value": "petroleum industry"
+        }
+      },
+      "claims": {
+        "P31": [
+          {
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P31",
+              "hash": "b72c90e261c1426eabf83d62b11226f24b78f0e5",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 136653105,
+                  "id": "Q136653105"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            },
+            "type": "statement",
+            "id": "Q862571$7f328047-4ab8-d44a-a2fa-9dd3af80946b",
+            "rank": "normal"
+          }
+        ]
+      }
+    },
+    "Q891723": {
+      "type": "item",
+      "id": "Q891723",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "public company"
+        },
+        "en-gb": {
+          "language": "en-gb",
+          "value": "public company"
+        }
+      },
+      "claims": {
+        "P31": [
+          {
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P31",
+              "hash": "302b930acf35e8bb9f32ce922de9faad431c03c2",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 10541491,
+                  "id": "Q10541491"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            },
+            "type": "statement",
+            "id": "Q891723$fc149a0c-4cc5-217f-2890-4bca70bdf9ce",
+            "rank": "normal"
+          },
+          {
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P31",
+              "hash": "e4995aa999dc831ce32dd06deb5ccb73431f6b09",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 17197366,
+                  "id": "Q17197366"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            },
+            "type": "statement",
+            "id": "Q891723$96105612-4135-e72c-954d-268a693dadb0",
+            "rank": "normal"
+          }
+        ]
+      }
+    },
+    "Q96418672": {
+      "type": "item",
+      "id": "Q96418672",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "Jio Platforms"
+        },
+        "mul": {
+          "language": "mul",
+          "value": "Jio Platforms"
+        }
+      },
+      "claims": {
+        "P31": [
+          {
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P31",
+              "hash": "b7fc6c9f46efeede3bf483f3a5b0c45c7be77936",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 783794,
+                  "id": "Q783794"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            },
+            "type": "statement",
+            "id": "Q96418672$02be4fab-4c34-ab39-f7ad-f6e1cf6cbf56",
+            "rank": "normal"
+          }
+        ]
+      }
+    },
+    "Q97750844": {
+      "type": "item",
+      "id": "Q97750844",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "Sunrise Foods"
+        }
+      },
+      "claims": {
+        "P31": [
+          {
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P31",
+              "hash": "eef1731db85f0ac84d4ae5d83756e45ce052108d",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 6881511,
+                  "id": "Q6881511"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            },
+            "type": "statement",
+            "id": "Q97750844$d6a6bebf-47a7-cbae-5c2c-3f16c2cf5f26",
+            "rank": "normal"
+          },
+          {
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P31",
+              "hash": "326e3d41d1e9c34715e880be6e1c6a1e822e4317",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 4830453,
+                  "id": "Q4830453"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            },
+            "type": "statement",
+            "id": "Q97750844$008e1a2a-4e53-9fb9-414c-74fe5b6c1419",
+            "rank": "normal"
+          }
+        ]
+      }
+    }
+  },
+  "success": 1
+}

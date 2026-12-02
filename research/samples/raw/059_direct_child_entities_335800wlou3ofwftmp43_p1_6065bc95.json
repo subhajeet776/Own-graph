@@ -1,0 +1,914 @@
+{
+  "meta": {
+    "goldenCopy": {
+      "publishDate": "2026-12-01T08:00:00Z"
+    },
+    "pagination": {
+      "currentPage": 1,
+      "perPage": 15,
+      "from": 1,
+      "to": 7,
+      "total": 7,
+      "lastPage": 1
+    }
+  },
+  "links": {
+    "first": "https://api.gleif.org/api/v1/lei-records/335800WLOU3OFWFTMP43/direct-children?page%5Bnumber%5D=1&page%5Bsize%5D=15",
+    "last": "https://api.gleif.org/api/v1/lei-records/335800WLOU3OFWFTMP43/direct-children?page%5Bnumber%5D=1&page%5Bsize%5D=15"
+  },
+  "data": [
+    {
+      "type": "lei-records",
+      "id": "335800SCGJ1BXZI1SQ82",
+      "attributes": {
+        "lei": "335800SCGJ1BXZI1SQ82",
+        "entity": {
+          "legalName": {
+            "name": "ITC FIBRE INNOVATIONS LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "VIRGINIA HOUSE,37 JAWAHARLAL NEHRU ROAD"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "KOLKATA",
+            "region": "IN-WB",
+            "country": "IN",
+            "postalCode": "700071"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "PLOT NO 85, BADIYAKHEDI INDUSTRIAL AREA",
+              "SEHORE"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "SEHORE",
+            "region": "IN-MP",
+            "country": "IN",
+            "postalCode": "466001"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U46496WB2023PLC260213",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2023-03-02T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": [
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2024-03-12T18:30:00Z",
+                  "recordedDate": "2024-03-12T18:30:00Z",
+                  "type": "CHANGE_HQ_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2023-03-31T06:30:17Z",
+          "lastUpdateDate": "2026-04-08T06:51:33Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-04-08T06:51:22Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U46496WB2023PLC260213",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": "QINB3MFBXQ",
+        "gem": null,
+        "spglobal": [
+          "1831625591"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800SCGJ1BXZI1SQ82/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800SCGJ1BXZI1SQ82/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800SCGJ1BXZI1SQ82/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800SCGJ1BXZI1SQ82/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800SCGJ1BXZI1SQ82/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800SCGJ1BXZI1SQ82/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800SCGJ1BXZI1SQ82/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800SCGJ1BXZI1SQ82"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800MYMTO4H6O9GT33",
+      "attributes": {
+        "lei": "335800MYMTO4H6O9GT33",
+        "entity": {
+          "legalName": {
+            "name": "ITC INDIVISION LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "VIRGINIA HOUSE 37 JAWAHARLAL NEHRU ROAD"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "KOLKATA",
+            "region": null,
+            "country": "IN",
+            "postalCode": "700071"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "VIRGINIA HOUSE 37 JAWAHARLAL NEHRU ROAD"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "KOLKATA",
+            "region": null,
+            "country": "IN",
+            "postalCode": "700071"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U16007WB2020PLC237915",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2020-07-08T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2021-09-23T12:04:57Z",
+          "lastUpdateDate": "2026-08-23T05:08:56Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-10-06T13:30:53Z",
+          "managingLou": "529900F6BNUR3RJ2WH29",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U16007WB2020PLC237915",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U16007WB2020PLC237915",
+        "qcc": "QIN9NVCNFE",
+        "gem": null,
+        "spglobal": [
+          "1683162878"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800MYMTO4H6O9GT33/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800MYMTO4H6O9GT33/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800MYMTO4H6O9GT33/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800MYMTO4H6O9GT33/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800MYMTO4H6O9GT33/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800MYMTO4H6O9GT33/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800MYMTO4H6O9GT33/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800MYMTO4H6O9GT33"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800QJ36UEUKZ3O504",
+      "attributes": {
+        "lei": "335800QJ36UEUKZ3O504",
+        "entity": {
+          "legalName": {
+            "name": "TECHNICO AGRI SCIENCES LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "VIRGINIA HOUSE, 37, J.L. NEHRU ROAD , MIDDLETON ROW, KOLKATA, KOLKATA, WEST BENGAL -"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "KOLKATA,",
+            "region": "IN-WB",
+            "country": "IN",
+            "postalCode": "700071"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "VIRGINIA HOUSE, 37, J.L. NEHRU ROAD , MIDDLETON ROW, KOLKATA, KOLKATA, WEST BENGAL -"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "KOLKATA,",
+            "region": "IN-WB",
+            "country": "IN",
+            "postalCode": "700071"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U01111DL1999PLC098646",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "1999-03-02T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2021-08-17T11:37:31Z",
+          "lastUpdateDate": "2026-06-20T05:53:54Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-08-16T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U01111DL1999PLC098646",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U01111DL1999PLC098646",
+        "qcc": "QINFTN10HQ",
+        "gem": null,
+        "spglobal": [
+          "266018200"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800QJ36UEUKZ3O504/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800QJ36UEUKZ3O504/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800QJ36UEUKZ3O504/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800QJ36UEUKZ3O504/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800QJ36UEUKZ3O504/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800QJ36UEUKZ3O504/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800QJ36UEUKZ3O504/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800QJ36UEUKZ3O504"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "3358007ZUPSKBFJBM731",
+      "attributes": {
+        "lei": "3358007ZUPSKBFJBM731",
+        "entity": {
+          "legalName": {
+            "name": "GOLD FLAKE CORPORATION LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "VIRGINIA HOUSE 37 J.L. NEHRU ROAD"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "KOLKATA",
+            "region": "IN-WB",
+            "country": "IN",
+            "postalCode": "700071"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "VIRGINIA HOUSE 37 J.L. NEHRU ROAD"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "KOLKATA",
+            "region": "IN-WB",
+            "country": "IN",
+            "postalCode": "700071"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U16003WB1935PLC008314",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "1935-06-25T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2020-09-28T13:13:32Z",
+          "lastUpdateDate": "2026-09-22T08:10:55Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-09-27T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U16003WB1935PLC008314",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U16003WB1935PLC008314",
+        "qcc": "QIND6MEJ30",
+        "gem": null,
+        "spglobal": [
+          "30943633"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358007ZUPSKBFJBM731/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358007ZUPSKBFJBM731/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358007ZUPSKBFJBM731/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/3358007ZUPSKBFJBM731/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/3358007ZUPSKBFJBM731/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/3358007ZUPSKBFJBM731/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/3358007ZUPSKBFJBM731/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/3358007ZUPSKBFJBM731"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800I3P4SNJO4BBD10",
+      "attributes": {
+        "lei": "335800I3P4SNJO4BBD10",
+        "entity": {
+          "legalName": {
+            "name": "GREENACRE HOLDINGS LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "ITC CENTRE 37 J.L.NEHRU ROAD"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "KOLKATA",
+            "region": "IN-WB",
+            "country": "IN",
+            "postalCode": "700071"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "ITC CENTRE 37 J.L.NEHRU ROAD"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "KOLKATA",
+            "region": "IN-WB",
+            "country": "IN",
+            "postalCode": "700071"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U55202WB1986PLC049467",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "1986-06-01T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2020-09-17T09:23:50Z",
+          "lastUpdateDate": "2026-09-11T12:00:15Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-09-16T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U55202WB1986PLC049467",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U55202WB1986PLC049467",
+        "qcc": "QIN9KG61P9",
+        "gem": null,
+        "spglobal": [
+          "30940688"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800I3P4SNJO4BBD10/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800I3P4SNJO4BBD10/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800I3P4SNJO4BBD10/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800I3P4SNJO4BBD10/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800I3P4SNJO4BBD10/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800I3P4SNJO4BBD10/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800I3P4SNJO4BBD10/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800I3P4SNJO4BBD10"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800MADSFAGMPMTU38",
+      "attributes": {
+        "lei": "335800MADSFAGMPMTU38",
+        "entity": {
+          "legalName": {
+            "name": "RUSSELL CREDIT LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "VIRGINIA HOUSE",
+              "37 J. L. NEHRU ROAD"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "KOLKATA",
+            "region": "IN-WB",
+            "country": "IN",
+            "postalCode": "700071"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "VIRGINIA HOUSE",
+              "37 J. L. NEHRU ROAD"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "KOLKATA",
+            "region": "IN-WB",
+            "country": "IN",
+            "postalCode": "700071"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U65993WB1994PLC061684",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "NFPC",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "1994-01-31T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2019-05-07T12:19:46Z",
+          "lastUpdateDate": "2026-05-04T10:23:29Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-05-06T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U65993WB1994PLC061684",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U65993WB1994PLC061684",
+        "qcc": "QIN5CMDXN5",
+        "gem": null,
+        "spglobal": [
+          "22968606"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800MADSFAGMPMTU38/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800MADSFAGMPMTU38/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800MADSFAGMPMTU38/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800MADSFAGMPMTU38/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800MADSFAGMPMTU38/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800MADSFAGMPMTU38/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800MADSFAGMPMTU38/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800MADSFAGMPMTU38"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800JKHRMBQYD99V05",
+      "attributes": {
+        "lei": "335800JKHRMBQYD99V05",
+        "entity": {
+          "legalName": {
+            "name": "LANDBASE INDIA LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "ITC GREEN CENTRE,10, INSTITUTIONAL AREA",
+              "SECTOR-32,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "GURGAON",
+            "region": "IN-HR",
+            "country": "IN",
+            "postalCode": "122001"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "ITC GREEN CENTRE,10, INSTITUTIONAL AREA",
+              "SECTOR-32,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "GURGAON",
+            "region": "IN-HR",
+            "country": "IN",
+            "postalCode": "122001"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U74899HR1992PLC052412",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "1992-01-23T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2018-02-01T12:53:11Z",
+          "lastUpdateDate": "2025-12-31T10:39:44Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-01-31T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U74899HR1992PLC052412",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U74899HR1992PLC052412",
+        "qcc": "QINNAYXEK9",
+        "gem": null,
+        "spglobal": [
+          "30913271"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800JKHRMBQYD99V05/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800JKHRMBQYD99V05/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800JKHRMBQYD99V05/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800JKHRMBQYD99V05/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800JKHRMBQYD99V05/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800JKHRMBQYD99V05/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800JKHRMBQYD99V05/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800JKHRMBQYD99V05"
+      }
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "entity_row_count": 253,
+  "unique_lei_count": 253,
+  "duplicate_entity_leis": {},
+  "relationships_csv_total_rows": 262,
+  "relationship_row_count": 246,
+  "unique_relationship_count": 246,
+  "duplicate_relationship_count": 0,
+  "reporting_exception_count": 16,
+  "unique_reporting_exception_count": 16,
+  "missing_relationship_endpoints": [],
+  "invalid_leis": [],
+  "missing_registration_authority_entity_ids": [
+    "254900CQRUY3YNAVV168",
+    "335800Z51O14ZLJFOC20"
+  ],
+  "relationship_counts_by_type": {
+    "IS_DIRECTLY_CONSOLIDATED_BY": 243,
+    "IS_INTERNATIONAL_BRANCH_OF": 1,
+    "IS_ULTIMATELY_CONSOLIDATED_BY": 2,
+    "DIRECT_ACCOUNTING_CONSOLIDATION_PARENT": 8,
+    "ULTIMATE_ACCOUNTING_CONSOLIDATION_PARENT": 8
+  },
+  "relationship_counts_by_link_type": {
+    "direct-children": 242,
+    "head-office": 1,
+    "ultimate-parent": 2,
+    "direct-parent": 1,
+    "direct-parent-reporting-exception": 8,
+    "ultimate-parent-reporting-exception": 8
+  },
+  "relationship_counts_by_corroboration": {
+    "ENTITY_SUPPLIED_ONLY": 32,
+    "FULLY_CORROBORATED": 211,
+    "PARTIALLY_CORROBORATED": 3
+  },
+  "relationship_counts_by_registration_status": {
+    "PUBLISHED": 235,
+    "LAPSED": 11
+  },
+  "relationship_counts_by_relationship_status": {
+    "ACTIVE": 246,
+    "EXCEPTION": 16
+  },
+  "entity_counts_by_country": {
+    "MU": 1,
+    "DE": 3,
+    "CA": 1,
+    "OM": 1,
+    "SE": 2,
+    "CH": 2,
+    "US": 6,
+    "TH": 1,
+    "CL": 1,
+    "NO": 1,
+    "MX": 3,
+    "ZA": 1,
+    "TR": 1,
+    "SG": 2,
+    "RO": 1,
+    "LU": 1,
+    "BG": 1,
+    "BR": 1,
+    "CN": 2,
+    "AT": 1,
+    "GB": 3,
+    "IN": 211,
+    "BM": 1,
+    "AE": 1,
+    "IT": 1,
+    "AU": 1,
+    "CR": 1,
+    "KR": 1
+  },
+  "entity_counts_by_category": {
+    "GENERAL": 252,
+    "BRANCH": 1
+  },
+  "entity_counts_by_registration_status": {
+    "ISSUED": 242,
+    "LAPSED": 11
+  },
+  "missing_required_entity_fields": {
+    "lei": 0,
+    "legal_name": 0,
+    "jurisdiction": 0,
+    "legal_address_country": 0,
+    "entity_category": 0,
+    "entity_status": 0,
+    "registration_status": 0,
+    "last_update_date": 0,
+    "source_api_url": 0,
+    "retrieved_at_utc": 0
+  },
+  "missing_required_relationship_fields": {
+    "record_kind": 0,
+    "record_id": 0,
+    "relationship_type": 0,
+    "start_node_lei": 0,
+    "relationship_status": 0,
+    "source_api_url": 0,
+    "retrieved_at_utc": 0
+  },
+  "direct_vs_ultimate_same_endpoint_pairs": {
+    "335800ZJKU9GPQRE2U66->335800YLT7FVL71YN622": [
+      "IS_DIRECTLY_CONSOLIDATED_BY",
+      "IS_ULTIMATELY_CONSOLIDATED_BY"
+    ],
+    "335800YTEXC3DO4Z6F68->3358001EH4I4IDMGQ326": [
+      "IS_DIRECTLY_CONSOLIDATED_BY",
+      "IS_ULTIMATELY_CONSOLIDATED_BY"
+    ]
+  },
+  "child_count_mismatches": [],
+  "discrepancy_findings": [
+    "relationships.csv contains 262 total data rows: 246 relationship rows + 16 reporting_exception rows. Reporting exceptions were co-located in relationships.csv with empty end_node_lei; Task 002 isolates reporting exceptions into a dedicated model/store.",
+    "Task 001 retrieved 2 direct-parent, 2 ultimate-parent, 242 direct-child, and 1 head-office observations (247 total), deduplicating 1 shared edge (335800ZJKU9GPQRE2U66 -> 335800YLT7FVL71YN622 IS_DIRECTLY_CONSOLIDATED_BY) without retaining the second SourceEvidence link.",
+    "2 entities (254900CQRUY3YNAVV168, 335800Z51O14ZLJFOC20) lack registration_authority_entity_id in GLEIF."
+  ],
+  "raw_manifest_count": 85,
+  "raw_json_file_count": 85
+}

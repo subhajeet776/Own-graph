@@ -1,0 +1,32 @@
+{
+  "https://query.wikidata.org/sparql?query=SELECT+%3Fitem+%3Flei+WHERE+%7B%0A++VALUES+%3Flei+%7B+%22335800YLT7FVL71YN622%22+%22335800ZJKU9GPQRE2U66%22+%225493003UOETFYRONLG31%22+%22335800TYLGG93MM7PR89%22+%22335800WLOU3OFWFTMP43%22+%7D%0A++%3Fitem+wdt%3AP1278+%3Flei+.%0A%7D&format=json": {
+    "filename": "wikidata_sparql_p1278_7f4357d4ea15.json",
+    "url": "https://query.wikidata.org/sparql?query=SELECT+%3Fitem+%3Flei+WHERE+%7B%0A++VALUES+%3Flei+%7B+%22335800YLT7FVL71YN622%22+%22335800ZJKU9GPQRE2U66%22+%225493003UOETFYRONLG31%22+%22335800TYLGG93MM7PR89%22+%22335800WLOU3OFWFTMP43%22+%7D%0A++%3Fitem+wdt%3AP1278+%3Flei+.%0A%7D&format=json",
+    "retrieved_at_utc": "2026-12-01T20:08:59Z",
+    "context": "wikidata_sparql_p1278"
+  },
+  "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Tata+Sons&language=en&format=json&limit=5": {
+    "filename": "wikidata_search_Tata_Sons_1b65d384099b.json",
+    "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Tata+Sons&language=en&format=json&limit=5",
+    "retrieved_at_utc": "2026-12-01T20:09:00Z",
+    "context": "wikidata_search_Tata Sons"
+  },
+  "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Tata+Consultancy+Services&language=en&format=json&limit=5": {
+    "filename": "wikidata_search_Tata_Consultancy_Service_fc53ef056bdc.json",
+    "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Tata+Consultancy+Services&language=en&format=json&limit=5",
+    "retrieved_at_utc": "2026-12-01T20:09:01Z",
+    "context": "wikidata_search_Tata Consultancy Services"
+  },
+  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q13227919%7CQ1655008%7CQ2377884%7CQ26989%7CQ908931&format=json&props=labels%7Caliases%7Cdescriptions%7Cclaims": {
+    "filename": "wikidata_primary_b1_5ee8e9ee08a5.json",
+    "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q13227919%7CQ1655008%7CQ2377884%7CQ26989%7CQ908931&format=json&props=labels%7Caliases%7Cdescriptions%7Cclaims",
+    "retrieved_at_utc": "2026-12-01T20:09:02Z",
+    "context": "wikidata_primary_b1"
+  },
+  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q116736440%7CQ1481411%7CQ1540863%7CQ161726%7CQ17078993%7CQ219577%7CQ2767170%7CQ29123941%7CQ298547%7CQ331715%7CQ4830453%7CQ5128448%7CQ668%7CQ6881511%7CQ778575%7CQ862571%7CQ891723%7CQ96418672%7CQ97750844&format=json&props=labels%7Caliases%7Cdescriptions%7Cclaims": {
+    "filename": "wikidata_linked_b1_f6466c6a99f5.json",
+    "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q116736440%7CQ1481411%7CQ1540863%7CQ161726%7CQ17078993%7CQ219577%7CQ2767170%7CQ29123941%7CQ298547%7CQ331715%7CQ4830453%7CQ5128448%7CQ668%7CQ6881511%7CQ778575%7CQ862571%7CQ891723%7CQ96418672%7CQ97750844&format=json&props=labels%7Caliases%7Cdescriptions%7Cclaims",
+    "retrieved_at_utc": "2026-12-01T20:09:03Z",
+    "context": "wikidata_linked_b1"
+  }
+}

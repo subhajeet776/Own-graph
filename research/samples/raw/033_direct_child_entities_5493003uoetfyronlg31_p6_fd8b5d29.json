@@ -1,0 +1,1420 @@
+{
+  "meta": {
+    "goldenCopy": {
+      "publishDate": "2026-12-01T08:00:00Z"
+    },
+    "pagination": {
+      "currentPage": 6,
+      "perPage": 15,
+      "from": 76,
+      "to": 85,
+      "total": 85,
+      "lastPage": 6
+    }
+  },
+  "links": {
+    "first": "https://api.gleif.org/api/v1/lei-records/5493003UOETFYRONLG31/direct-children?page%5Bnumber%5D=1&page%5Bsize%5D=15",
+    "prev": "https://api.gleif.org/api/v1/lei-records/5493003UOETFYRONLG31/direct-children?page%5Bnumber%5D=5&page%5Bsize%5D=15",
+    "last": "https://api.gleif.org/api/v1/lei-records/5493003UOETFYRONLG31/direct-children?page%5Bnumber%5D=6&page%5Bsize%5D=15"
+  },
+  "data": [
+    {
+      "type": "lei-records",
+      "id": "335800UNDWT7EZVBVG52",
+      "attributes": {
+        "lei": "335800UNDWT7EZVBVG52",
+        "entity": {
+          "legalName": {
+            "name": "RELIANCE GAS PIPELINES LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "13TH FLOOR, MAKER CHAMBERS IV",
+              "222, NARIMAN POINT"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "13TH FLOOR, MAKER CHAMBERS IV",
+              "222, NARIMAN POINT"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U60300MH1991PLC059678",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "1991-01-03T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2018-06-06T12:26:51Z",
+          "lastUpdateDate": "2026-04-28T12:19:17Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-06-05T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U60300MH1991PLC059678",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U60300MH1991PLC059678",
+        "qcc": "QINVUT8HY9",
+        "gem": null,
+        "spglobal": [
+          "384009650"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800UNDWT7EZVBVG52/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800UNDWT7EZVBVG52/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800UNDWT7EZVBVG52/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800UNDWT7EZVBVG52/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800UNDWT7EZVBVG52/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800UNDWT7EZVBVG52/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800UNDWT7EZVBVG52/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800UNDWT7EZVBVG52"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800CKQ264TSTQGJ22",
+      "attributes": {
+        "lei": "335800CKQ264TSTQGJ22",
+        "entity": {
+          "legalName": {
+            "name": "GENESIS COLORS LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "4TH FLOOR, COURT HOUSE, LOKMANYA TILAK MARG",
+              "DHOBI TALAO",
+              "MUMBAI"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400002"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "4TH FLOOR, COURT HOUSE, LOKMANYA TILAK MARG",
+              "DHOBI TALAO",
+              "MUMBAI"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400002"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U51311MH1998PLC335921",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "1998-11-22T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2018-05-24T14:28:23Z",
+          "lastUpdateDate": "2026-04-24T10:23:27Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-05-27T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U51311MH1998PLC335921",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": "QINT5D2X47",
+        "gem": null,
+        "spglobal": [
+          "8866915"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800CKQ264TSTQGJ22/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800CKQ264TSTQGJ22/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800CKQ264TSTQGJ22/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800CKQ264TSTQGJ22/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800CKQ264TSTQGJ22/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800CKQ264TSTQGJ22/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800CKQ264TSTQGJ22/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800CKQ264TSTQGJ22"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800GPV5UGAZ4WL167",
+      "attributes": {
+        "lei": "335800GPV5UGAZ4WL167",
+        "entity": {
+          "legalName": {
+            "name": "NAVI MUMBAI IIA PRIVATE LIMITED",
+            "language": "en"
+          },
+          "otherNames": [
+            {
+              "name": "NAVI MUMBAI SEZ PRIVATE LIMITED",
+              "language": "en",
+              "type": "PREVIOUS_LEGAL_NAME"
+            }
+          ],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "N M IIA HOUSE, SECTOR 10 - B, KOPAR NHAVA ROAD",
+              "AT SHIVAJI NAGAR,POST GAVHAN, ULWE (W)",
+              "TAL-PANVEL NAVI MUMBAI",
+              "RAIGARH"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "RAIGARH",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "410206"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "N M IIA HOUSE, SECTOR 10 - B, KOPAR NHAVA ROAD",
+              "AT SHIVAJI NAGAR,POST GAVHAN, ULWE (W)",
+              "TAL-PANVEL NAVI MUMBAI",
+              "RAIGARH"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "RAIGARH",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "410206"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U45200MH2004PTC146973",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "YSP9",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2004-06-14T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": [
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2026-05-06T18:30:00Z",
+                  "recordedDate": "2026-05-06T18:30:00Z",
+                  "type": "CHANGE_HQ_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            },
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2026-05-06T18:30:00Z",
+                  "recordedDate": "2026-05-06T18:30:00Z",
+                  "type": "CHANGE_LEGAL_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            },
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2024-03-13T18:30:00Z",
+                  "recordedDate": "2024-03-13T18:30:00Z",
+                  "type": "CHANGE_LEGAL_NAME",
+                  "status": "COMPLETED"
+                }
+              ]
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2018-05-22T14:39:40Z",
+          "lastUpdateDate": "2026-05-08T10:23:41Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-05-21T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U45200MH2004PTC146973",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U45200MH2004PTC146973",
+        "qcc": "QINGK1PXK9",
+        "gem": null,
+        "spglobal": [
+          "241673852"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800GPV5UGAZ4WL167/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800GPV5UGAZ4WL167/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800GPV5UGAZ4WL167/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800GPV5UGAZ4WL167/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800GPV5UGAZ4WL167/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800GPV5UGAZ4WL167/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800GPV5UGAZ4WL167/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800GPV5UGAZ4WL167"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800DC8P7SBPN14E26",
+      "attributes": {
+        "lei": "335800DC8P7SBPN14E26",
+        "entity": {
+          "legalName": {
+            "name": "RELIANCE CLOTHING INDIA LIMITED",
+            "language": "en"
+          },
+          "otherNames": [
+            {
+              "name": "RELIANCE CLOTHING INDIA PRIVATE LIMITED",
+              "language": "en",
+              "type": "PREVIOUS_LEGAL_NAME"
+            }
+          ],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "3RD FLOOR, COURT HOUSE,",
+              "LOKMANYA TILAK MARG, DHOBI TALAO,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400002"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "3RD FLOOR, COURT HOUSE,",
+              "LOKMANYA TILAK MARG, DHOBI TALAO,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400002"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U17120MH2008PLC180384",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2008-03-23T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": [
+            {
+              "groupType": "CHANGE_LEGAL_FORM_AND_NAME",
+              "events": [
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2022-09-07T18:30:00Z",
+                  "recordedDate": "2022-09-19T18:30:00Z",
+                  "type": "CHANGE_LEGAL_NAME",
+                  "status": "COMPLETED"
+                },
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2022-09-07T18:30:00Z",
+                  "recordedDate": "2022-09-19T18:30:00Z",
+                  "type": "CHANGE_LEGAL_FORM",
+                  "status": "COMPLETED"
+                }
+              ]
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2018-05-04T10:30:46Z",
+          "lastUpdateDate": "2026-06-26T05:37:06Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-05-03T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U17120MH2008PLC180384",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": "QINH11S9EK",
+        "gem": null,
+        "spglobal": [
+          "564536762"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800DC8P7SBPN14E26/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800DC8P7SBPN14E26/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800DC8P7SBPN14E26/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800DC8P7SBPN14E26/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800DC8P7SBPN14E26/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800DC8P7SBPN14E26/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800DC8P7SBPN14E26/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800DC8P7SBPN14E26"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800XDXM9BY4X3PA82",
+      "attributes": {
+        "lei": "335800XDXM9BY4X3PA82",
+        "entity": {
+          "legalName": {
+            "name": "NETWORK18 MEDIA & INVESTMENTS LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "FIRST FLOOR, EMPIRE COMPLEX,",
+              "414, SENAPATI BAPAT MARG,",
+              "LOWER PAREL,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400013"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "FIRST FLOOR, EMPIRE COMPLEX,",
+              "414, SENAPATI BAPAT MARG,",
+              "LOWER PAREL,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400013"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "L65910MH1996PLC280969",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "1996-02-15T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2018-03-29T07:49:51Z",
+          "lastUpdateDate": "2026-02-16T11:34:24Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-03-28T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "L65910MH1996PLC280969",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": "QINNBXA4YJ",
+        "gem": null,
+        "spglobal": [
+          "30445840"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800XDXM9BY4X3PA82/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800XDXM9BY4X3PA82/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800XDXM9BY4X3PA82/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800XDXM9BY4X3PA82/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800XDXM9BY4X3PA82/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800XDXM9BY4X3PA82/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800XDXM9BY4X3PA82/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800XDXM9BY4X3PA82"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800RJQLJRBF5DX459",
+      "attributes": {
+        "lei": "335800RJQLJRBF5DX459",
+        "entity": {
+          "legalName": {
+            "name": "RELIANCE CORPORATE IT PARK LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "OFFICE -101, SAFFRON NEAR CENTRE POINT,",
+              "PANCHWATI 5 RASTA,",
+              "AMBAVADI"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "AHMEDABAD",
+            "region": "IN-GJ",
+            "country": "IN",
+            "postalCode": "380006"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "OFFICE -101, SAFFRON NEAR CENTRE POINT,",
+              "PANCHWATI 5 RASTA,",
+              "AMBAVADI"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "AHMEDABAD",
+            "region": "IN-GJ",
+            "country": "IN",
+            "postalCode": "380006"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U74140GJ2001PLC107554",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2001-04-01T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2018-03-22T09:25:50Z",
+          "lastUpdateDate": "2026-04-06T10:55:38Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-04-06T10:55:26Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U74140GJ2001PLC107554",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": "QINGYKU7YU",
+        "gem": null,
+        "spglobal": [
+          "106890983"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800RJQLJRBF5DX459/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800RJQLJRBF5DX459/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800RJQLJRBF5DX459/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800RJQLJRBF5DX459/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800RJQLJRBF5DX459/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800RJQLJRBF5DX459/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800RJQLJRBF5DX459/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800RJQLJRBF5DX459"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "33580024QSPROJ1L2M10",
+      "attributes": {
+        "lei": "33580024QSPROJ1L2M10",
+        "entity": {
+          "legalName": {
+            "name": "RELIANCE BRANDS LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "5TH FLOOR, COURT HOUSE LOKMANYA TILAK MARG, DHOBI TALAO"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400002"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "5TH FLOOR, COURT HOUSE LOKMANYA TILAK MARG, DHOBI TALAO"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400002"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U51900MH2007PLC174470",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2007-09-24T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2017-10-09T15:45:10Z",
+          "lastUpdateDate": "2026-08-20T10:48:31Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-10-09T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U51900MH2007PLC174470",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U51900MH2007PLC174470",
+        "qcc": "QINCD4XGX4",
+        "gem": null,
+        "spglobal": [
+          "39442148"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/33580024QSPROJ1L2M10/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/33580024QSPROJ1L2M10/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/33580024QSPROJ1L2M10/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/33580024QSPROJ1L2M10/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/33580024QSPROJ1L2M10/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/33580024QSPROJ1L2M10/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/33580024QSPROJ1L2M10/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/33580024QSPROJ1L2M10"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "3358002WP5HEH3JPE816",
+      "attributes": {
+        "lei": "3358002WP5HEH3JPE816",
+        "entity": {
+          "legalName": {
+            "name": "HATHWAY CABLE AND DATACOM LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "802, 8TH FLOOR, INTERFACE- 11 LINK ROAD MALAD WEST"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400064"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "802, 8TH FLOOR, INTERFACE- 11 LINK ROAD MALAD WEST"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400064"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "L64204MH1959PLC011421",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "1959-08-06T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": [
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2024-08-29T18:30:00Z",
+                  "recordedDate": "2024-08-29T18:30:00Z",
+                  "type": "CHANGE_LEGAL_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            },
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2024-08-29T18:30:00Z",
+                  "recordedDate": "2024-08-29T18:30:00Z",
+                  "type": "CHANGE_HQ_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            },
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2022-09-05T18:30:00Z",
+                  "recordedDate": "2022-09-05T18:30:00Z",
+                  "type": "CHANGE_LEGAL_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            },
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2022-09-05T18:30:00Z",
+                  "recordedDate": "2022-09-05T18:30:00Z",
+                  "type": "CHANGE_HQ_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2017-09-29T07:36:01Z",
+          "lastUpdateDate": "2026-09-16T07:40:24Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-09-28T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "L64204MH1959PLC011421",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/L64204MH1959PLC011421",
+        "qcc": "QIN5X4XY96",
+        "gem": null,
+        "spglobal": [
+          "32388086"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358002WP5HEH3JPE816/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358002WP5HEH3JPE816/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358002WP5HEH3JPE816/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/3358002WP5HEH3JPE816/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/3358002WP5HEH3JPE816/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/3358002WP5HEH3JPE816/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/3358002WP5HEH3JPE816/ultimate-parent"
+          }
+        },
+        "direct-children": {
+          "links": {
+            "relationship-records": "https://api.gleif.org/api/v1/lei-records/3358002WP5HEH3JPE816/direct-child-relationships",
+            "related": "https://api.gleif.org/api/v1/lei-records/3358002WP5HEH3JPE816/direct-children"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/3358002WP5HEH3JPE816"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800PYXJSREF3LSV65",
+      "attributes": {
+        "lei": "335800PYXJSREF3LSV65",
+        "entity": {
+          "legalName": {
+            "name": "RELIANCE RETAIL LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "3RD FLOOR, COURT HOUSE,",
+              "LOKMANYA TILAK MARG, DHOBI TALAO,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400002"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "3RD FLOOR, COURT HOUSE,",
+              "LOKMANYA TILAK MARG, DHOBI TALAO,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400002"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U01100MH1999PLC120563",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "1999-06-28T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2017-08-02T13:32:08Z",
+          "lastUpdateDate": "2026-06-04T09:26:30Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-08-01T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U01100MH1999PLC120563",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U01100MH1999PLC120563",
+        "qcc": "QINR6E39XR",
+        "gem": null,
+        "spglobal": [
+          "29486122"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800PYXJSREF3LSV65/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800PYXJSREF3LSV65/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800PYXJSREF3LSV65/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800PYXJSREF3LSV65/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800PYXJSREF3LSV65/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800PYXJSREF3LSV65/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800PYXJSREF3LSV65/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800PYXJSREF3LSV65"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800RQKLJLAL1BLN75",
+      "attributes": {
+        "lei": "335800RQKLJLAL1BLN75",
+        "entity": {
+          "legalName": {
+            "name": "RELIANCE SIBUR ELASTOMERS PRIVATE LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "9TH FLOOR, MAKER CHAMBERS IV, 222 NARIMAN POINT"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "9TH FLOOR, MAKER CHAMBERS IV, 222 NARIMAN POINT"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U25209MH2012PTC310109",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "YSP9",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2012-02-02T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2017-07-31T11:28:29Z",
+          "lastUpdateDate": "2026-07-10T06:45:49Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-07-30T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U25209MH2012PTC310109",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": "QIN47BRJDC",
+        "gem": null,
+        "spglobal": [
+          "225253516"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800RQKLJLAL1BLN75/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800RQKLJLAL1BLN75/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800RQKLJLAL1BLN75/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800RQKLJLAL1BLN75/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800RQKLJLAL1BLN75/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800RQKLJLAL1BLN75/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800RQKLJLAL1BLN75/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800RQKLJLAL1BLN75"
+      }
+    }
+  ]
+}

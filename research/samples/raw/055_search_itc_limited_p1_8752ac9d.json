@@ -1,0 +1,1752 @@
+{
+  "meta": {
+    "goldenCopy": {
+      "publishDate": "2026-12-01T08:00:00Z"
+    },
+    "pagination": {
+      "currentPage": 1,
+      "perPage": 20,
+      "from": 1,
+      "to": 13,
+      "total": 13,
+      "lastPage": 1
+    }
+  },
+  "links": {
+    "first": "https://api.gleif.org/api/v1/lei-records?filter%5Bentity.legalName%5D=ITC+Limited&page%5Bnumber%5D=1&page%5Bsize%5D=20",
+    "last": "https://api.gleif.org/api/v1/lei-records?filter%5Bentity.legalName%5D=ITC+Limited&page%5Bnumber%5D=1&page%5Bsize%5D=20"
+  },
+  "data": [
+    {
+      "type": "lei-records",
+      "id": "335800WLOU3OFWFTMP43",
+      "attributes": {
+        "lei": "335800WLOU3OFWFTMP43",
+        "entity": {
+          "legalName": {
+            "name": "ITC LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "37 JAWAHARLAL NEHRU ROAD",
+              "VIRGINIA HOUSE"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "KOLKATA",
+            "region": "IN-WB",
+            "country": "IN",
+            "postalCode": "700071"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "37 JAWAHARLAL NEHRU ROAD",
+              "VIRGINIA HOUSE"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "KOLKATA",
+            "region": "IN-WB",
+            "country": "IN",
+            "postalCode": "700071"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "L16005WB1910PLC001985",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "1910-08-23T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2017-07-11T09:47:01Z",
+          "lastUpdateDate": "2026-06-25T06:09:30Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-07-10T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "L16005WB1910PLC001985",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/L16005WB1910PLC001985",
+        "qcc": "QIN4YU07VT",
+        "gem": "E100000153024",
+        "spglobal": [
+          "878153"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800WLOU3OFWFTMP43/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800WLOU3OFWFTMP43/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800WLOU3OFWFTMP43/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/335800WLOU3OFWFTMP43/direct-parent-reporting-exception"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/335800WLOU3OFWFTMP43/ultimate-parent-reporting-exception"
+          }
+        },
+        "direct-children": {
+          "links": {
+            "relationship-records": "https://api.gleif.org/api/v1/lei-records/335800WLOU3OFWFTMP43/direct-child-relationships",
+            "related": "https://api.gleif.org/api/v1/lei-records/335800WLOU3OFWFTMP43/direct-children"
+          }
+        },
+        "ultimate-children": {
+          "links": {
+            "relationship-records": "https://api.gleif.org/api/v1/lei-records/335800WLOU3OFWFTMP43/ultimate-child-relationships",
+            "related": "https://api.gleif.org/api/v1/lei-records/335800WLOU3OFWFTMP43/ultimate-children"
+          }
+        },
+        "isins": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800WLOU3OFWFTMP43/isins"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800WLOU3OFWFTMP43"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "894500KL2I6BIOQ3QV68",
+      "attributes": {
+        "lei": "894500KL2I6BIOQ3QV68",
+        "entity": {
+          "legalName": {
+            "name": "ITC INFOTECH LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "1st Floor 101 Great Portland Street,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "LONDON",
+            "region": null,
+            "country": "GB",
+            "postalCode": "W1W 6QE"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "1st Floor 101 Great Portland Street,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "LONDON",
+            "region": null,
+            "country": "GB",
+            "postalCode": "W1W 6QE"
+          },
+          "registeredAt": {
+            "id": "RA000585",
+            "other": null
+          },
+          "registeredAs": "02777705",
+          "jurisdiction": "GB",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "H0PO",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "1992-12-24T11:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2025-11-28T10:54:27Z",
+          "lastUpdateDate": "2026-10-15T05:10:57Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-11-28T10:54:56Z",
+          "managingLou": "529900F6BNUR3RJ2WH29",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000585",
+            "other": null
+          },
+          "validatedAs": "02777705",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "gb/02777705",
+        "qcc": "QGBW5W284C",
+        "gem": null,
+        "spglobal": [
+          "46604054"
+        ],
+        "conformityFlag": "NON_CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/894500KL2I6BIOQ3QV68/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/894500KL2I6BIOQ3QV68/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/894500KL2I6BIOQ3QV68/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/894500KL2I6BIOQ3QV68/direct-parent-reporting-exception"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/894500KL2I6BIOQ3QV68/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/894500KL2I6BIOQ3QV68/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/894500KL2I6BIOQ3QV68"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800IFHF7F1488ND22",
+      "attributes": {
+        "lei": "335800IFHF7F1488ND22",
+        "entity": {
+          "legalName": {
+            "name": "ITC HOTELS LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "VIRGINIA HOUSE 37 JAWAHARLAL NEHRU ROAD"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "KOLKATA",
+            "region": "IN-WB",
+            "country": "IN",
+            "postalCode": "700071"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "VIRGINIA HOUSE 37 JAWAHARLAL NEHRU ROAD"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "KOLKATA",
+            "region": "IN-WB",
+            "country": "IN",
+            "postalCode": "700071"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "L55101WB2023PLC263914",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2023-07-27T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": [
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2025-08-25T18:30:00Z",
+                  "recordedDate": "2025-08-25T18:30:00Z",
+                  "type": "CHANGE_LEGAL_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            },
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2025-08-25T18:30:00Z",
+                  "recordedDate": "2025-08-25T18:30:00Z",
+                  "type": "CHANGE_HQ_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2023-09-18T10:43:42Z",
+          "lastUpdateDate": "2026-08-05T05:04:17Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-09-17T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "L55101WB2023PLC263914",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": "QINS73AE78",
+        "gem": null,
+        "spglobal": [
+          "1848821075"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800IFHF7F1488ND22/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800IFHF7F1488ND22/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800IFHF7F1488ND22/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/335800IFHF7F1488ND22/direct-parent-reporting-exception"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/335800IFHF7F1488ND22/ultimate-parent-reporting-exception"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800IFHF7F1488ND22"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800MYMTO4H6O9GT33",
+      "attributes": {
+        "lei": "335800MYMTO4H6O9GT33",
+        "entity": {
+          "legalName": {
+            "name": "ITC INDIVISION LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "VIRGINIA HOUSE 37 JAWAHARLAL NEHRU ROAD"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "KOLKATA",
+            "region": null,
+            "country": "IN",
+            "postalCode": "700071"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "VIRGINIA HOUSE 37 JAWAHARLAL NEHRU ROAD"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "KOLKATA",
+            "region": null,
+            "country": "IN",
+            "postalCode": "700071"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U16007WB2020PLC237915",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2020-07-08T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2021-09-23T12:04:57Z",
+          "lastUpdateDate": "2026-08-23T05:08:56Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-10-06T13:30:53Z",
+          "managingLou": "529900F6BNUR3RJ2WH29",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U16007WB2020PLC237915",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U16007WB2020PLC237915",
+        "qcc": "QIN9NVCNFE",
+        "gem": null,
+        "spglobal": [
+          "1683162878"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800MYMTO4H6O9GT33/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800MYMTO4H6O9GT33/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800MYMTO4H6O9GT33/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800MYMTO4H6O9GT33/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800MYMTO4H6O9GT33/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800MYMTO4H6O9GT33/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800MYMTO4H6O9GT33/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800MYMTO4H6O9GT33"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "213800NZGMHWIUJX4W95",
+      "attributes": {
+        "lei": "213800NZGMHWIUJX4W95",
+        "entity": {
+          "legalName": {
+            "name": "ITC SERVICES LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "C/O CORNERSTONE BUSINESS CENTRE",
+              "LEVEL 2, SUITE 1, 16TH SEPTEMBER SQUARE"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "IL-MOSTA",
+            "region": "MT-32",
+            "country": "MT",
+            "postalCode": "MST 1180"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "C/O CORNERSTONE BUSINESS CENTRE",
+              "LEVEL 2, SUITE 1, 16TH SEPTEMBER SQUARE"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "IL-MOSTA",
+            "region": "MT-32",
+            "country": "MT",
+            "postalCode": "MST 1180"
+          },
+          "registeredAt": {
+            "id": "RA000443",
+            "other": null
+          },
+          "registeredAs": "C 61226",
+          "jurisdiction": "MT",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "V89C",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "INACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": null,
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": [
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "ACCOUNTS_FILING",
+                  "effectiveDate": "2021-04-28T00:00:00Z",
+                  "recordedDate": "2022-03-25T00:00:00Z",
+                  "type": "DISSOLUTION",
+                  "status": "COMPLETED"
+                }
+              ]
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2019-09-12T00:00:00Z",
+          "lastUpdateDate": "2026-10-26T17:28:30Z",
+          "status": "RETIRED",
+          "nextRenewalDate": "2020-09-12T00:00:00Z",
+          "managingLou": "213800WAVVOPS85N2205",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000443",
+            "other": null
+          },
+          "validatedAs": "C 61226",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "mt/C61226",
+        "qcc": "QMTXCYN2ST",
+        "gem": null,
+        "spglobal": [
+          "631414106"
+        ],
+        "conformityFlag": "NOT_APPLICABLE"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/213800NZGMHWIUJX4W95/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/213800NZGMHWIUJX4W95/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/213800NZGMHWIUJX4W95/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/213800NZGMHWIUJX4W95/direct-parent-reporting-exception"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/213800NZGMHWIUJX4W95/ultimate-parent-reporting-exception"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/213800NZGMHWIUJX4W95"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "3358008GWNTC99MIQH55",
+      "attributes": {
+        "lei": "3358008GWNTC99MIQH55",
+        "entity": {
+          "legalName": {
+            "name": "ITC FILTRONA LIMITED",
+            "language": "en"
+          },
+          "otherNames": [
+            {
+              "name": "ITC ESSENTRA LIMITED",
+              "language": "en",
+              "type": "PREVIOUS_LEGAL_NAME"
+            }
+          ],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "SURVEY NO. 139/140",
+              "KASABA HOBLI",
+              "VEERAPURA VILLAGE",
+              "DODDABALLAPUR TALUK,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "BANGALORE",
+            "region": "IN-KA",
+            "country": "IN",
+            "postalCode": "561203"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "SURVEY NO. 139/140",
+              "KASABA HOBLI",
+              "VEERAPURA VILLAGE",
+              "DODDABALLAPUR TALUK,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "BANGALORE",
+            "region": "IN-KA",
+            "country": "IN",
+            "postalCode": "561203"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U85110KA1993PLC014278",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "1993-05-03T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": [
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2023-07-02T18:30:00Z",
+                  "recordedDate": "2023-07-02T18:30:00Z",
+                  "type": "CHANGE_LEGAL_NAME",
+                  "status": "COMPLETED"
+                }
+              ]
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2017-12-18T06:27:29Z",
+          "lastUpdateDate": "2025-11-20T12:29:05Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2026-12-17T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U85110KA1993PLC014278",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U85110KA1993PLC014278",
+        "qcc": "QIND403B8A",
+        "gem": null,
+        "spglobal": [
+          "311390608"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358008GWNTC99MIQH55/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358008GWNTC99MIQH55/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358008GWNTC99MIQH55/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/3358008GWNTC99MIQH55/direct-parent-reporting-exception"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/3358008GWNTC99MIQH55/ultimate-parent-reporting-exception"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/3358008GWNTC99MIQH55"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800SCGJ1BXZI1SQ82",
+      "attributes": {
+        "lei": "335800SCGJ1BXZI1SQ82",
+        "entity": {
+          "legalName": {
+            "name": "ITC FIBRE INNOVATIONS LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "VIRGINIA HOUSE,37 JAWAHARLAL NEHRU ROAD"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "KOLKATA",
+            "region": "IN-WB",
+            "country": "IN",
+            "postalCode": "700071"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "PLOT NO 85, BADIYAKHEDI INDUSTRIAL AREA",
+              "SEHORE"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "SEHORE",
+            "region": "IN-MP",
+            "country": "IN",
+            "postalCode": "466001"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U46496WB2023PLC260213",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2023-03-02T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": [
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2024-03-12T18:30:00Z",
+                  "recordedDate": "2024-03-12T18:30:00Z",
+                  "type": "CHANGE_HQ_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2023-03-31T06:30:17Z",
+          "lastUpdateDate": "2026-04-08T06:51:33Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-04-08T06:51:22Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U46496WB2023PLC260213",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": "QINB3MFBXQ",
+        "gem": null,
+        "spglobal": [
+          "1831625591"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800SCGJ1BXZI1SQ82/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800SCGJ1BXZI1SQ82/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800SCGJ1BXZI1SQ82/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800SCGJ1BXZI1SQ82/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800SCGJ1BXZI1SQ82/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800SCGJ1BXZI1SQ82/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800SCGJ1BXZI1SQ82/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800SCGJ1BXZI1SQ82"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "213800UQFQIJ5V4N4G29",
+      "attributes": {
+        "lei": "213800UQFQIJ5V4N4G29",
+        "entity": {
+          "legalName": {
+            "name": "ITC INTERNATIONAL PENSIONS LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "NU BIS CENTRE, MOSTA ROAD"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "LIJA",
+            "region": "MT-24",
+            "country": "MT",
+            "postalCode": "LJA 9012"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "NU BIS CENTRE, MOSTA ROAD"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "LIJA",
+            "region": "MT-24",
+            "country": "MT",
+            "postalCode": "LJA 9012"
+          },
+          "registeredAt": {
+            "id": "RA000443",
+            "other": null
+          },
+          "registeredAs": "C 72355",
+          "jurisdiction": "MT",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "V89C",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2015-09-23T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2017-12-26T00:00:00Z",
+          "lastUpdateDate": "2026-11-18T11:58:46Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-12-26T00:00:00Z",
+          "managingLou": "213800WAVVOPS85N2205",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000443",
+            "other": null
+          },
+          "validatedAs": "C 72355",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "mt/C72355",
+        "qcc": "QMTM2BRDAK",
+        "gem": null,
+        "spglobal": [
+          "549690692"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/213800UQFQIJ5V4N4G29/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/213800UQFQIJ5V4N4G29/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/213800UQFQIJ5V4N4G29/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/213800UQFQIJ5V4N4G29/direct-parent-reporting-exception"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/213800UQFQIJ5V4N4G29/ultimate-parent-reporting-exception"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/213800UQFQIJ5V4N4G29"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800HNL2H1UPYXHG89",
+      "attributes": {
+        "lei": "335800HNL2H1UPYXHG89",
+        "entity": {
+          "legalName": {
+            "name": "ITC INFOTECH INDIA LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "VIRGINIA HOUSE, 37, J L NEHRU ROAD, KOLKATA"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "KOLKATA",
+            "region": "IN-WB",
+            "country": "IN",
+            "postalCode": "700071"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "VIRGINIA HOUSE, 37, J L NEHRU ROAD, KOLKATA"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "KOLKATA",
+            "region": "IN-WB",
+            "country": "IN",
+            "postalCode": "700071"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U65991WB1996PLC077341",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "1996-02-15T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": [
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2026-09-22T18:30:00Z",
+                  "recordedDate": "2026-09-22T18:30:00Z",
+                  "type": "CHANGE_LEGAL_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            },
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2026-09-22T18:30:00Z",
+                  "recordedDate": "2026-09-22T18:30:00Z",
+                  "type": "CHANGE_HQ_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2017-10-10T06:52:15Z",
+          "lastUpdateDate": "2026-09-23T10:24:23Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-10-09T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U65991WB1996PLC077341",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U65991WB1996PLC077341",
+        "qcc": "QIN3CXNPWJ",
+        "gem": null,
+        "spglobal": [
+          "9450556"
+        ],
+        "conformityFlag": "NON_CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800HNL2H1UPYXHG89/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800HNL2H1UPYXHG89/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800HNL2H1UPYXHG89/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/335800HNL2H1UPYXHG89/direct-parent-reporting-exception"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/335800HNL2H1UPYXHG89/ultimate-parent-reporting-exception"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800HNL2H1UPYXHG89"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "549300MKG7XPHZK37T89",
+      "attributes": {
+        "lei": "549300MKG7XPHZK37T89",
+        "entity": {
+          "legalName": {
+            "name": "BARD DUBLIN ITC LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "10 EARLSFORT TERRACE",
+              "DUBLIN 2"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "DUBLIN",
+            "region": "IE-D",
+            "country": "IE",
+            "postalCode": "D02 T380"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "ARTHUR COX BUILDING",
+              "EARLSFORT CENTRE EARLSFORT TERRACE DUBLIN 2"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "DUBLIN",
+            "region": "IE-D",
+            "country": "IE",
+            "postalCode": "D02 CK83"
+          },
+          "registeredAt": {
+            "id": "RA000402",
+            "other": null
+          },
+          "registeredAs": "203082",
+          "jurisdiction": "IE",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "MNQ7",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": null,
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2013-03-19T21:26:00Z",
+          "lastUpdateDate": "2023-07-31T17:11:36Z",
+          "status": "LAPSED",
+          "nextRenewalDate": "2018-10-03T15:47:00Z",
+          "managingLou": "213800WAVVOPS85N2205",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000402",
+            "other": null
+          },
+          "validatedAs": "203082",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "ie/203082",
+        "qcc": "QIEFSEV0GD",
+        "gem": null,
+        "spglobal": [
+          "26257227"
+        ],
+        "conformityFlag": "NON_CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300MKG7XPHZK37T89/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300MKG7XPHZK37T89/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300MKG7XPHZK37T89/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/549300MKG7XPHZK37T89/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/549300MKG7XPHZK37T89/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/549300MKG7XPHZK37T89/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/549300MKG7XPHZK37T89/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/549300MKG7XPHZK37T89"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800JKVVGID2IGN609",
+      "attributes": {
+        "lei": "335800JKVVGID2IGN609",
+        "entity": {
+          "legalName": {
+            "name": "ITC HOTELS LIMITED EMPLOYEES SUPERANNUATION SCHEME",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "37, J. L. NEHRU ROAD,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "KOLKATA",
+            "region": "IN-WB",
+            "country": "IN",
+            "postalCode": "700071"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "37, J. L. NEHRU ROAD,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "KOLKATA",
+            "region": "IN-WB",
+            "country": "IN",
+            "postalCode": "700071"
+          },
+          "registeredAt": {
+            "id": "RA999999",
+            "other": null
+          },
+          "registeredAs": null,
+          "jurisdiction": "IN",
+          "category": "FUND",
+          "legalForm": {
+            "id": "JKJX",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "1995-03-12T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2020-08-31T11:05:55Z",
+          "lastUpdateDate": "2026-09-10T09:22:50Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-09-09T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "ENTITY_SUPPLIED_ONLY",
+          "validatedAt": {
+            "id": "RA999999",
+            "other": null
+          },
+          "validatedAs": null,
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": null,
+        "gem": null,
+        "spglobal": [
+          "688424155"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800JKVVGID2IGN609/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800JKVVGID2IGN609/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800JKVVGID2IGN609/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/335800JKVVGID2IGN609/direct-parent-reporting-exception"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/335800JKVVGID2IGN609/ultimate-parent-reporting-exception"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800JKVVGID2IGN609"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800LXF6O2VPMB9K85",
+      "attributes": {
+        "lei": "335800LXF6O2VPMB9K85",
+        "entity": {
+          "legalName": {
+            "name": "ITC BHADRACHALAM PAPERBOARDS LIMITED GRATUITY FUND 'A'",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "37, J. L. NEHRU ROAD,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "KOLKATA",
+            "region": "IN-WB",
+            "country": "IN",
+            "postalCode": "700071"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "37, J. L. NEHRU ROAD,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "KOLKATA",
+            "region": "IN-WB",
+            "country": "IN",
+            "postalCode": "700071"
+          },
+          "registeredAt": {
+            "id": "RA999999",
+            "other": null
+          },
+          "registeredAs": null,
+          "jurisdiction": "IN",
+          "category": "FUND",
+          "legalForm": {
+            "id": "JKJX",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "1988-03-26T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2020-08-31T11:06:23Z",
+          "lastUpdateDate": "2026-08-24T04:55:44Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-08-30T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "ENTITY_SUPPLIED_ONLY",
+          "validatedAt": {
+            "id": "RA999999",
+            "other": null
+          },
+          "validatedAs": null,
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": null,
+        "gem": null,
+        "spglobal": [
+          "687639994"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800LXF6O2VPMB9K85/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800LXF6O2VPMB9K85/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800LXF6O2VPMB9K85/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/335800LXF6O2VPMB9K85/direct-parent-reporting-exception"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/335800LXF6O2VPMB9K85/ultimate-parent-reporting-exception"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800LXF6O2VPMB9K85"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "3358001MFD1ZJ42NUY81",
+      "attributes": {
+        "lei": "3358001MFD1ZJ42NUY81",
+        "entity": {
+          "legalName": {
+            "name": "ITC BHADRACHALAM PAPERBOARDS LIMITED MANAGEMENT STAFF PENSION FUND",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "37, J. L. NEHRU ROAD,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "KOLKATA",
+            "region": "IN-WB",
+            "country": "IN",
+            "postalCode": "700071"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "37, J. L. NEHRU ROAD,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "KOLKATA",
+            "region": "IN-WB",
+            "country": "IN",
+            "postalCode": "700071"
+          },
+          "registeredAt": {
+            "id": "RA999999",
+            "other": null
+          },
+          "registeredAs": null,
+          "jurisdiction": "IN",
+          "category": "FUND",
+          "legalForm": {
+            "id": "JKJX",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "1988-03-31T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2020-08-20T07:16:58Z",
+          "lastUpdateDate": "2026-08-06T09:31:43Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-08-19T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "ENTITY_SUPPLIED_ONLY",
+          "validatedAt": {
+            "id": "RA999999",
+            "other": null
+          },
+          "validatedAs": null,
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": null,
+        "gem": null,
+        "spglobal": [
+          "685415175"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358001MFD1ZJ42NUY81/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358001MFD1ZJ42NUY81/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358001MFD1ZJ42NUY81/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/3358001MFD1ZJ42NUY81/direct-parent-reporting-exception"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/3358001MFD1ZJ42NUY81/ultimate-parent-reporting-exception"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/3358001MFD1ZJ42NUY81"
+      }
+    }
+  ]
+}

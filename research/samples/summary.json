@@ -1,0 +1,232 @@
+{
+  "started_at_utc": "2026-12-01T19:56:17Z",
+  "finished_at_utc": "2026-12-01T19:58:03Z",
+  "execution_time_seconds": 106.47,
+  "api_base_url": "https://api.gleif.org/api/v1",
+  "companies_searched": 10,
+  "successful_unambiguous_matches": 9,
+  "ambiguous_matches": 1,
+  "not_found_matches": 0,
+  "errored_searches": 0,
+  "unique_entities_retrieved": 253,
+  "direct_parent_relationships_retrieved": 2,
+  "ultimate_parent_relationships_retrieved": 2,
+  "child_relationships_retrieved": 242,
+  "head_office_relationships_retrieved": 1,
+  "unique_relationship_records_written": 246,
+  "reporting_exception_records_written": 16,
+  "missing_or_exception_records": 18,
+  "total_http_requests_attempted": 85,
+  "total_http_requests_succeeded": 85,
+  "api_errors_encountered": [],
+  "search_resolutions": [
+    {
+      "query": "Tata Sons Private Limited",
+      "status": "matched",
+      "match_type": "exact_legal_name",
+      "total_api_results": 1,
+      "pages_fetched": 1,
+      "candidate_leis": [
+        "335800YLT7FVL71YN622"
+      ],
+      "candidate_summaries": [
+        {
+          "lei": "335800YLT7FVL71YN622",
+          "legal_name": "TATA SONS PRIVATE LIMITED",
+          "category": "GENERAL",
+          "status": "ACTIVE",
+          "country": "IN"
+        }
+      ],
+      "notes": "Single unambiguous case-insensitive legalName match."
+    },
+    {
+      "query": "Tata Consultancy Services Limited",
+      "status": "ambiguous",
+      "match_type": "exact_legal_name",
+      "total_api_results": 8,
+      "pages_fetched": 1,
+      "candidate_leis": [
+        "254900C9EP3HFDT6EN57",
+        "335800ZJKU9GPQRE2U66"
+      ],
+      "candidate_summaries": [
+        {
+          "lei": "254900C9EP3HFDT6EN57",
+          "legal_name": "Tata Consultancy Services Limited",
+          "category": "BRANCH",
+          "status": "ACTIVE",
+          "country": "NO"
+        },
+        {
+          "lei": "335800ZJKU9GPQRE2U66",
+          "legal_name": "TATA CONSULTANCY SERVICES LIMITED",
+          "category": "GENERAL",
+          "status": "ACTIVE",
+          "country": "IN"
+        }
+      ],
+      "notes": "Ambiguous: 2 LEI records share the exact legalName 'Tata Consultancy Services Limited'. Not silently selecting one."
+    },
+    {
+      "query": "Reliance Industries Limited",
+      "status": "matched",
+      "match_type": "exact_legal_name",
+      "total_api_results": 5,
+      "pages_fetched": 1,
+      "candidate_leis": [
+        "5493003UOETFYRONLG31"
+      ],
+      "candidate_summaries": [
+        {
+          "lei": "5493003UOETFYRONLG31",
+          "legal_name": "RELIANCE INDUSTRIES LIMITED",
+          "category": "GENERAL",
+          "status": "ACTIVE",
+          "country": "IN"
+        }
+      ],
+      "notes": "Single unambiguous case-insensitive legalName match."
+    },
+    {
+      "query": "Adani Enterprises Limited",
+      "status": "matched",
+      "match_type": "exact_legal_name",
+      "total_api_results": 1,
+      "pages_fetched": 1,
+      "candidate_leis": [
+        "335800OTN96B3M38HC30"
+      ],
+      "candidate_summaries": [
+        {
+          "lei": "335800OTN96B3M38HC30",
+          "legal_name": "ADANI ENTERPRISES LIMITED",
+          "category": "GENERAL",
+          "status": "ACTIVE",
+          "country": "IN"
+        }
+      ],
+      "notes": "Single unambiguous case-insensitive legalName match."
+    },
+    {
+      "query": "Mahindra & Mahindra Limited",
+      "status": "matched",
+      "match_type": "normalized_ampersand",
+      "total_api_results": 80,
+      "pages_fetched": 4,
+      "candidate_leis": [
+        "3358003B573EV4KB4Z02"
+      ],
+      "candidate_summaries": [
+        {
+          "lei": "3358003B573EV4KB4Z02",
+          "legal_name": "MAHINDRA AND MAHINDRA LIMITED",
+          "category": "GENERAL",
+          "status": "ACTIVE",
+          "country": "IN"
+        }
+      ],
+      "notes": "Single match after '&' -> 'and' legal-name normalization."
+    },
+    {
+      "query": "ITC Limited",
+      "status": "matched",
+      "match_type": "exact_legal_name",
+      "total_api_results": 13,
+      "pages_fetched": 1,
+      "candidate_leis": [
+        "335800WLOU3OFWFTMP43"
+      ],
+      "candidate_summaries": [
+        {
+          "lei": "335800WLOU3OFWFTMP43",
+          "legal_name": "ITC LIMITED",
+          "category": "GENERAL",
+          "status": "ACTIVE",
+          "country": "IN"
+        }
+      ],
+      "notes": "Single unambiguous case-insensitive legalName match."
+    },
+    {
+      "query": "Infosys Limited",
+      "status": "matched",
+      "match_type": "exact_legal_name",
+      "total_api_results": 17,
+      "pages_fetched": 1,
+      "candidate_leis": [
+        "335800TYLGG93MM7PR89"
+      ],
+      "candidate_summaries": [
+        {
+          "lei": "335800TYLGG93MM7PR89",
+          "legal_name": "INFOSYS LIMITED",
+          "category": "GENERAL",
+          "status": "ACTIVE",
+          "country": "IN"
+        }
+      ],
+      "notes": "Single unambiguous case-insensitive legalName match."
+    },
+    {
+      "query": "HCL Technologies Limited",
+      "status": "matched",
+      "match_type": "exact_legal_name",
+      "total_api_results": 5,
+      "pages_fetched": 1,
+      "candidate_leis": [
+        "549300C1F8OLYSOQYB65"
+      ],
+      "candidate_summaries": [
+        {
+          "lei": "549300C1F8OLYSOQYB65",
+          "legal_name": "HCL TECHNOLOGIES LIMITED",
+          "category": "GENERAL",
+          "status": "ACTIVE",
+          "country": "IN"
+        }
+      ],
+      "notes": "Single unambiguous case-insensitive legalName match."
+    },
+    {
+      "query": "Bajaj Finance Limited",
+      "status": "matched",
+      "match_type": "exact_legal_name",
+      "total_api_results": 2,
+      "pages_fetched": 1,
+      "candidate_leis": [
+        "335800YTEXC3DO4Z6F68"
+      ],
+      "candidate_summaries": [
+        {
+          "lei": "335800YTEXC3DO4Z6F68",
+          "legal_name": "BAJAJ FINANCE LIMITED",
+          "category": "GENERAL",
+          "status": "ACTIVE",
+          "country": "IN"
+        }
+      ],
+      "notes": "Single unambiguous case-insensitive legalName match."
+    },
+    {
+      "query": "Godrej Industries Limited",
+      "status": "matched",
+      "match_type": "exact_legal_name",
+      "total_api_results": 1,
+      "pages_fetched": 1,
+      "candidate_leis": [
+        "335800689NQUP1QC7221"
+      ],
+      "candidate_summaries": [
+        {
+          "lei": "335800689NQUP1QC7221",
+          "legal_name": "GODREJ INDUSTRIES LIMITED",
+          "category": "GENERAL",
+          "status": "ACTIVE",
+          "country": "IN"
+        }
+      ],
+      "notes": "Single unambiguous case-insensitive legalName match."
+    }
+  ]
+}

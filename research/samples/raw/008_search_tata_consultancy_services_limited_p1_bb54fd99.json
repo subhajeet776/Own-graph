@@ -1,0 +1,1027 @@
+{
+  "meta": {
+    "goldenCopy": {
+      "publishDate": "2026-12-01T08:00:00Z"
+    },
+    "pagination": {
+      "currentPage": 1,
+      "perPage": 20,
+      "from": 1,
+      "to": 8,
+      "total": 8,
+      "lastPage": 1
+    }
+  },
+  "links": {
+    "first": "https://api.gleif.org/api/v1/lei-records?filter%5Bentity.legalName%5D=Tata+Consultancy+Services+Limited&page%5Bnumber%5D=1&page%5Bsize%5D=20",
+    "last": "https://api.gleif.org/api/v1/lei-records?filter%5Bentity.legalName%5D=Tata+Consultancy+Services+Limited&page%5Bnumber%5D=1&page%5Bsize%5D=20"
+  },
+  "data": [
+    {
+      "type": "lei-records",
+      "id": "254900C9EP3HFDT6EN57",
+      "attributes": {
+        "lei": "254900C9EP3HFDT6EN57",
+        "entity": {
+          "legalName": {
+            "name": "Tata Consultancy Services Limited",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "Sandakerveien 116"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Oslo",
+            "region": "NO-03",
+            "country": "NO",
+            "postalCode": "0401"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "9th Floor",
+              "Nirmal Building",
+              "Nariman Point"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Mumbai",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "registeredAt": {
+            "id": "RA000472",
+            "other": null
+          },
+          "registeredAs": "990 130 124",
+          "jurisdiction": "IN",
+          "category": "BRANCH",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2006-08-15T05:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2025-02-14T13:35:55Z",
+          "lastUpdateDate": "2026-11-24T14:32:44Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-02-14T13:35:55Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000472",
+            "other": null
+          },
+          "validatedAs": "990 130 124",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": "QNO0HP470S",
+        "gem": null,
+        "spglobal": null,
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900C9EP3HFDT6EN57/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900C9EP3HFDT6EN57/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900C9EP3HFDT6EN57/field-modifications"
+          }
+        },
+        "direct-children": {
+          "links": {
+            "relationship-records": "https://api.gleif.org/api/v1/lei-records/254900C9EP3HFDT6EN57/direct-child-relationships",
+            "related": "https://api.gleif.org/api/v1/lei-records/254900C9EP3HFDT6EN57/direct-children"
+          }
+        },
+        "head-office": {
+          "links": {
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/254900C9EP3HFDT6EN57/head-office",
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/254900C9EP3HFDT6EN57/head-office-relationship"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/254900C9EP3HFDT6EN57"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800ZJKU9GPQRE2U66",
+      "attributes": {
+        "lei": "335800ZJKU9GPQRE2U66",
+        "entity": {
+          "legalName": {
+            "name": "TATA CONSULTANCY SERVICES LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "9TH FLOOR, NIRMAL BUILDING NARIMAN POINT"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "9TH FLOOR, NIRMAL BUILDING NARIMAN POINT"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "L22210MH1995PLC084781",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "1995-01-18T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2017-07-28T11:02:20Z",
+          "lastUpdateDate": "2026-07-09T00:40:09Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-07-27T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "L22210MH1995PLC084781",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/L22210MH1995PLC084781",
+        "qcc": "QINPS5E193",
+        "gem": null,
+        "spglobal": [
+          "6411769"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66/ultimate-parent"
+          }
+        },
+        "direct-children": {
+          "links": {
+            "relationship-records": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66/direct-child-relationships",
+            "related": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66/direct-children"
+          }
+        },
+        "branches": {
+          "links": {
+            "relationship-records": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66/branch-relationships",
+            "related": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66/branches"
+          }
+        },
+        "isins": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66/isins"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "254900OBIME9Y0MDEU32",
+      "attributes": {
+        "lei": "254900OBIME9Y0MDEU32",
+        "entity": {
+          "legalName": {
+            "name": "TATA CONSULTANCY SERVICES IRELAND LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "29 EARLSFORT TERRACE",
+              "DUBLIN 2"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "DUBLIN",
+            "region": "IE-D",
+            "country": "IE",
+            "postalCode": "D02 AY28"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "Pramerica Drive",
+              "Letterkenny Business and Technology Park",
+              "Letterkenny"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Donegal",
+            "region": "IE-DL",
+            "country": "IE",
+            "postalCode": "F92 W8CY"
+          },
+          "registeredAt": {
+            "id": "RA000402",
+            "other": null
+          },
+          "registeredAs": "683660",
+          "jurisdiction": "IE",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "MNQ7",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2020-12-02T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2024-10-08T16:34:24Z",
+          "lastUpdateDate": "2026-08-07T14:14:43Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-08-08T16:34:24Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000402",
+            "other": null
+          },
+          "validatedAs": "683660",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "ie/683660",
+        "qcc": "QIEY2BJF93",
+        "gem": null,
+        "spglobal": [
+          "1853542592"
+        ],
+        "conformityFlag": "NON_CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900OBIME9Y0MDEU32/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900OBIME9Y0MDEU32/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900OBIME9Y0MDEU32/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/254900OBIME9Y0MDEU32/direct-parent-reporting-exception"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/254900OBIME9Y0MDEU32/ultimate-parent-reporting-exception"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/254900OBIME9Y0MDEU32"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "254900FIYQF8E8C5E810",
+      "attributes": {
+        "lei": "254900FIYQF8E8C5E810",
+        "entity": {
+          "legalName": {
+            "name": "TATA CONSULTANCY SERVICES LIMITED, FILIAL AF TATA CONSULTANCY SERVICES LTD.,INDIEN",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "Kalvebod Brygge 45"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Copenhagen",
+            "region": "DK-84",
+            "country": "DK",
+            "postalCode": "1560"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "9th Floor",
+              "Nirmal Building",
+              "Nariman Point"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Mumbai",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "registeredAt": {
+            "id": "RA000170",
+            "other": null
+          },
+          "registeredAs": "28115938",
+          "jurisdiction": "IN",
+          "category": "BRANCH",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2004-09-28T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2025-02-14T13:35:56Z",
+          "lastUpdateDate": "2026-11-24T20:38:37Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-02-14T13:35:56Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000170",
+            "other": null
+          },
+          "validatedAs": "28115938",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": "QDK890YHJE",
+        "gem": null,
+        "spglobal": [
+          "257029386"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900FIYQF8E8C5E810/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900FIYQF8E8C5E810/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900FIYQF8E8C5E810/field-modifications"
+          }
+        },
+        "head-office": {
+          "links": {
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/254900FIYQF8E8C5E810/head-office",
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/254900FIYQF8E8C5E810/head-office-relationship"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/254900FIYQF8E8C5E810"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "2549007466Z1X68I7011",
+      "attributes": {
+        "lei": "2549007466Z1X68I7011",
+        "entity": {
+          "legalName": {
+            "name": "Tata Consultancy Services Limited - Organizačná Zložka",
+            "language": "sk"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [
+            {
+              "name": "Tata Consultancy Services Limited - Organizacna Zlozka",
+              "language": "sk",
+              "type": "PREFERRED_ASCII_TRANSLITERATED_LEGAL_NAME"
+            }
+          ],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "Suche Myto 1"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Bratislava",
+            "region": "SK-BL",
+            "country": "SK",
+            "postalCode": "81103"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "9TH FLOOR, NIRMAL BUILDING",
+              "NARIMAN POINT"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "registeredAt": {
+            "id": "RA000671",
+            "other": null
+          },
+          "registeredAs": "50922343",
+          "jurisdiction": "IN",
+          "category": "BRANCH",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2017-06-02T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2025-02-14T13:35:56Z",
+          "lastUpdateDate": "2026-11-23T13:25:38Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-02-14T13:35:56Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000671",
+            "other": null
+          },
+          "validatedAs": "50922343",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": "QSKTPP5VC5",
+        "gem": null,
+        "spglobal": null,
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/2549007466Z1X68I7011/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/2549007466Z1X68I7011/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/2549007466Z1X68I7011/field-modifications"
+          }
+        },
+        "head-office": {
+          "links": {
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/2549007466Z1X68I7011/head-office",
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/2549007466Z1X68I7011/head-office-relationship"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/2549007466Z1X68I7011"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "2549004MU7J7Q492XT79",
+      "attributes": {
+        "lei": "2549004MU7J7Q492XT79",
+        "entity": {
+          "legalName": {
+            "name": "Tata Consultancy Services Limited Magyarországi Fióktelepe",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [
+            {
+              "name": "Tata Consultancy Services Limited Magyarorszagi Floktelepe",
+              "language": "en",
+              "type": "PREFERRED_ASCII_TRANSLITERATED_LEGAL_NAME"
+            }
+          ],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "Aliz (Office Garden 3)",
+              "Utca 4. IV. em."
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Budapest",
+            "region": "HU-BU",
+            "country": "HU",
+            "postalCode": "1117"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "9TH FLOOR, NIRMAL BUILDING",
+              "NARIMAN POINT"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "registeredAt": {
+            "id": "RA000391",
+            "other": null
+          },
+          "registeredAs": "01-17-000295",
+          "jurisdiction": "IN",
+          "category": "BRANCH",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2004-09-20T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2025-02-14T13:35:52Z",
+          "lastUpdateDate": "2026-02-04T18:01:40Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-02-14T13:35:52Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000391",
+            "other": null
+          },
+          "validatedAs": "01-17-000295",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": null,
+        "gem": null,
+        "spglobal": [
+          "52810790"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/2549004MU7J7Q492XT79/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/2549004MU7J7Q492XT79/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/2549004MU7J7Q492XT79/field-modifications"
+          }
+        },
+        "head-office": {
+          "links": {
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/2549004MU7J7Q492XT79/head-office",
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/2549004MU7J7Q492XT79/head-office-relationship"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/2549004MU7J7Q492XT79"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "254900EF6N63WGSAS867",
+      "attributes": {
+        "lei": "254900EF6N63WGSAS867",
+        "entity": {
+          "legalName": {
+            "name": "TATA CONSULTANCY SERVICES LIMITED, FILIAL I FINLAND",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "Itamerenkatu 5"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Helsinki",
+            "region": "FI-18",
+            "country": "FI",
+            "postalCode": "00180"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "9TH FLOOR, NIRMAL BUILDING",
+              "NARIMAN POINT"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "registeredAt": {
+            "id": "RA000188",
+            "other": null
+          },
+          "registeredAs": "1913753-3",
+          "jurisdiction": "IN",
+          "category": "BRANCH",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2004-10-01T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2025-02-14T13:35:52Z",
+          "lastUpdateDate": "2026-02-04T18:01:40Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-02-14T13:35:52Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000188",
+            "other": null
+          },
+          "validatedAs": "1913753-3",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": "QFI14C45A9",
+        "gem": null,
+        "spglobal": [
+          "61689348"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900EF6N63WGSAS867/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900EF6N63WGSAS867/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900EF6N63WGSAS867/field-modifications"
+          }
+        },
+        "head-office": {
+          "links": {
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/254900EF6N63WGSAS867/head-office",
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/254900EF6N63WGSAS867/head-office-relationship"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/254900EF6N63WGSAS867"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "254900CKPBRRMKE1UF24",
+      "attributes": {
+        "lei": "254900CKPBRRMKE1UF24",
+        "entity": {
+          "legalName": {
+            "name": "TATA CONSULTANCY SERVICES LIMITED SPOLKA AKCYJNA ODDZIAL W POLSCE",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "Ul. PRZYOKOPOWA nr. 33"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Warszawa",
+            "region": "PL-14",
+            "country": "PL",
+            "postalCode": "01-208"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "9th Floor",
+              "Nirmal Building",
+              "Nariman Point"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Mumbai",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "registeredAt": {
+            "id": "RA000484",
+            "other": null
+          },
+          "registeredAs": "1070008668",
+          "jurisdiction": "IN",
+          "category": "BRANCH",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2007-12-03T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2025-02-14T13:35:55Z",
+          "lastUpdateDate": "2026-02-04T18:01:40Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-02-14T13:35:55Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000484",
+            "other": null
+          },
+          "validatedAs": "1070008668",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": "QPL0KSTK24",
+        "gem": null,
+        "spglobal": [
+          "1931585366"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900CKPBRRMKE1UF24/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900CKPBRRMKE1UF24/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900CKPBRRMKE1UF24/field-modifications"
+          }
+        },
+        "head-office": {
+          "links": {
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/254900CKPBRRMKE1UF24/head-office",
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/254900CKPBRRMKE1UF24/head-office-relationship"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/254900CKPBRRMKE1UF24"
+      }
+    }
+  ]
+}

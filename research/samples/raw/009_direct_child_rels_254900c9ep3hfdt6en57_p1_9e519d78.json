@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "goldenCopy": {
+      "publishDate": "2026-12-01T08:00:00Z"
+    },
+    "pagination": {
+      "currentPage": 1,
+      "perPage": 15,
+      "from": 1,
+      "to": 1,
+      "total": 1,
+      "lastPage": 1
+    }
+  },
+  "links": {
+    "first": "https://api.gleif.org/api/v1/lei-records/254900C9EP3HFDT6EN57/direct-child-relationships?page%5Bnumber%5D=1&page%5Bsize%5D=15",
+    "last": "https://api.gleif.org/api/v1/lei-records/254900C9EP3HFDT6EN57/direct-child-relationships?page%5Bnumber%5D=1&page%5Bsize%5D=15"
+  },
+  "data": [
+    {
+      "type": "relationship-records",
+      "id": "335800Z51O14ZLJFOC20|LEI|IS_DIRECTLY_CONSOLIDATED_BY|8|aac2ef5d7bdc4227ff4beaa98e326e3456b9459f20d9ff9fd9681b7067d2eeab|",
+      "attributes": {
+        "validFrom": "2026-08-19T16:00:00Z",
+        "validTo": null,
+        "relationship": {
+          "startNode": {
+            "id": "335800Z51O14ZLJFOC20",
+            "type": "LEI"
+          },
+          "endNode": {
+            "id": "254900C9EP3HFDT6EN57",
+            "type": "LEI"
+          },
+          "type": "IS_DIRECTLY_CONSOLIDATED_BY",
+          "status": "ACTIVE",
+          "periods": [
+            {
+              "startDate": "1997-01-28T18:30:00Z",
+              "type": "RELATIONSHIP_PERIOD"
+            },
+            {
+              "startDate": "2025-03-31T18:30:00Z",
+              "endDate": "2026-03-30T18:30:00Z",
+              "type": "ACCOUNTING_PERIOD"
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2026-08-18T05:18:18Z",
+          "lastUpdateDate": "2026-08-18T10:48:18Z",
+          "status": "PUBLISHED",
+          "nextRenewalDate": "2027-08-31T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "corroborationDocuments": "ACCOUNTS_FILING",
+          "corroborationReference": null
+        },
+        "extension": {
+          "deletedAt": null
+        }
+      },
+      "relationships": {
+        "start-node": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800Z51O14ZLJFOC20"
+          }
+        },
+        "end-node": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900C9EP3HFDT6EN57"
+          }
+        }
+      }
+    }
+  ]
+}

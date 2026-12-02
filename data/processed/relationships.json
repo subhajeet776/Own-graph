@@ -1,0 +1,4677 @@
+[
+  {
+    "relationship_id": "rel_00b8e3a6ea765f0d",
+    "source_entity_id": "ent_1b379c12738a5565",
+    "target_entity_id": "ent_c3c0f4372b235907",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:46Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-05-13T00:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-04-01T00:00:00Z",
+    "accounting_period_end": "2025-03-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_4407f3b6f4ad536a"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_013b22f1d3e850bb",
+    "source_entity_id": "ent_fd26a67daf9558d4",
+    "target_entity_id": "ent_5c2136b81b735d73",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:39Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-07-31T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2023-03-31T18:30:00Z",
+    "accounting_period_end": "2024-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_b3c71dbc7ef752ed"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_02eccd3497df56ae",
+    "source_entity_id": "ent_efa54454440f5bd5",
+    "target_entity_id": "ent_48aa4e5e9e4657c1",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:25Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-07-22T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-03-31T18:30:00Z",
+    "accounting_period_end": "2026-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_aa9fc1fbb0115e53"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_033d305acb815c2f",
+    "source_entity_id": "ent_7faa468625e65014",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:46Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_c745c5ab8e7359c9"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_03bbeafed682502b",
+    "source_entity_id": "ent_75f459193b0353ce",
+    "target_entity_id": "ent_ff7acf4fa7a85909",
+    "relationship_type": "ULTIMATE_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:33Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-07-09T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2023-03-31T18:30:00Z",
+    "accounting_period_end": "2024-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_19316b7fc3115245"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_047e6a67d48951d9",
+    "source_entity_id": "ent_b375a67d99f95869",
+    "target_entity_id": "ent_0f2c8b9142015a08",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:00Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_ff0074c4008e5c3c"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_06b60540c2e85372",
+    "source_entity_id": "ent_22fffa8cd4da5508",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:42Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_102d91f483765f6e"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_0761dce548a25619",
+    "source_entity_id": "ent_73770a1b83fc5f82",
+    "target_entity_id": "ent_48aa4e5e9e4657c1",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:24Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-03-31T18:30:00Z",
+    "accounting_period_end": "2026-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_f53219828089506e"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_08017995439654d9",
+    "source_entity_id": "ent_664d149b11fd500d",
+    "target_entity_id": "ent_ff7acf4fa7a85909",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:21Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-08-01T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_1e846ef548105aa6"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_0ac68a5200035bc1",
+    "source_entity_id": "ent_c37f11ed4781522b",
+    "target_entity_id": "ent_ff7acf4fa7a85909",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:20Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2022-03-31T18:30:00Z",
+    "accounting_period_end": "2023-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_9e1eceb3e67d5383"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_0ba7da54b06a57af",
+    "source_entity_id": "ent_b2d33a19843159af",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:43Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2022-03-31T18:30:00Z",
+    "accounting_period_end": "2023-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_0fe421bb7f495269"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_0cef85fe295a59c6",
+    "source_entity_id": "ent_6ea426f40e46519a",
+    "target_entity_id": "ent_b9bf6076e3875fd2",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:58:02Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_d2c0f6e3edbe5318"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_0e3d0e9234c15486",
+    "source_entity_id": "ent_5d07b10a53965333",
+    "target_entity_id": "ent_5c2136b81b735d73",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:39Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-11-14T00:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2026-01-01T00:00:00Z",
+    "accounting_period_end": "2026-12-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_7baece1e3f155a7e"
+    ],
+    "verification_status": "ENTITY_SUPPLIED_ONLY"
+  },
+  {
+    "relationship_id": "rel_0ee8b6bf89045ef0",
+    "source_entity_id": "ent_46169c47f40c51d4",
+    "target_entity_id": "ent_75f459193b0353ce",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:35Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-02-19T00:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2011-04-01T00:00:00Z",
+    "accounting_period_end": "2012-03-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_f3d0725809855053"
+    ],
+    "verification_status": "ENTITY_SUPPLIED_ONLY"
+  },
+  {
+    "relationship_id": "rel_0fa1fb4de4885713",
+    "source_entity_id": "ent_fcb2486cc7e05d69",
+    "target_entity_id": "ent_48aa4e5e9e4657c1",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:24Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_23abd4f336085451"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_11567aa5f73c5565",
+    "source_entity_id": "ent_42521bc95a11538a",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:43Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_5124dc8d48dd531a"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_153f7907e71e55bb",
+    "source_entity_id": "ent_a378142981d65898",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:46Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_d1c8789c7a255efe"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_15e84fce27ec5c0d",
+    "source_entity_id": "ent_5344353835595ed7",
+    "target_entity_id": "ent_c0b8f63440375e07",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:32Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_0d27b07385555c01"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_16749fdebc665b55",
+    "source_entity_id": "ent_47b24382817a596a",
+    "target_entity_id": "ent_ff7acf4fa7a85909",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:20Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-01-14T00:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T23:00:00Z",
+    "accounting_period_end": "2025-03-30T23:00:00Z",
+    "evidence_ids": [
+      "ev_24b248b35f9d5763"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_16ce1b16c46c5851",
+    "source_entity_id": "ent_7682c98e212857c0",
+    "target_entity_id": "ent_75f459193b0353ce",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:35Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-11-26T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-10-28T18:30:00Z",
+    "accounting_period_end": "2026-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_d7f555f2fdc7510b"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_177902e1aaf155f4",
+    "source_entity_id": "ent_0ec454ce06695b4b",
+    "target_entity_id": "ent_48aa4e5e9e4657c1",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:24Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-08-14T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-03-31T18:30:00Z",
+    "accounting_period_end": "2026-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_6ab705d052795eb6"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_17c8cb6060f0576e",
+    "source_entity_id": "ent_98264472c6c25021",
+    "target_entity_id": "ent_48aa4e5e9e4657c1",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:24Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-03-31T18:30:00Z",
+    "accounting_period_end": "2026-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_c71c92c929085bae"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_17e14e58a9a65e65",
+    "source_entity_id": "ent_32aadf2fb5ee54ce",
+    "target_entity_id": "ent_0f2c8b9142015a08",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:58Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_c0b0e03f5ebd586c"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_18f463fc262e50fb",
+    "source_entity_id": "ent_77a6191d00555f87",
+    "target_entity_id": "ent_c3c0f4372b235907",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:46Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-07-01T00:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-04-01T00:00:00Z",
+    "accounting_period_end": "2026-03-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_18f3baeefb735f17"
+    ],
+    "verification_status": "ENTITY_SUPPLIED_ONLY"
+  },
+  {
+    "relationship_id": "rel_1920c9df28e05fe2",
+    "source_entity_id": "ent_fc44fdcbaf2b53c9",
+    "target_entity_id": "ent_0f2c8b9142015a08",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:00Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-03-31T18:30:00Z",
+    "accounting_period_end": "2026-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_fe7cacaf54fd5995"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_1bb25d617a7059cd",
+    "source_entity_id": "ent_c516f33230d250ee",
+    "target_entity_id": "ent_c3c0f4372b235907",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:46Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T00:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-04-01T00:00:00Z",
+    "accounting_period_end": "2025-03-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_1c1d8d3a2bf35d2a"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_1cc24bec4c21546f",
+    "source_entity_id": "ent_b266794ce1875030",
+    "target_entity_id": "ent_ff7acf4fa7a85909",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:20Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_f118b090c0a95190"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_1de9f29b175d5c21",
+    "source_entity_id": "ent_12844b3222b75ca6",
+    "target_entity_id": "ent_0f2c8b9142015a08",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:01Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-10-15T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-03-31T18:30:00Z",
+    "accounting_period_end": "2026-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_9e804330c1675afe"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_1e1b987f1c2459a9",
+    "source_entity_id": "ent_a4e34a2135335e7a",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:46Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_e00cc0d088fe5035"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_1ea2becf6dd05376",
+    "source_entity_id": "ent_983b7c3907775861",
+    "target_entity_id": "ent_5c2136b81b735d73",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:38Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-11-20T00:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2026-04-01T00:00:00Z",
+    "accounting_period_end": "2027-03-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_34dd77d738485cb4"
+    ],
+    "verification_status": "ENTITY_SUPPLIED_ONLY"
+  },
+  {
+    "relationship_id": "rel_1f5e5698d37258e6",
+    "source_entity_id": "ent_b71ec33436fa5b1d",
+    "target_entity_id": "ent_c3c0f4372b235907",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:46Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-04-01T00:00:00Z",
+    "accounting_period_end": "2025-03-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_712a695894f6570e"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_1f881a1f64325cee",
+    "source_entity_id": "ent_98a405073eea586f",
+    "target_entity_id": "ent_ff7acf4fa7a85909",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:20Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2023-03-31T18:30:00Z",
+    "accounting_period_end": "2024-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_82fba0f630305d10"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_2003364ddd085f59",
+    "source_entity_id": "ent_57d56144c6325739",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:41Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-07-02T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2023-03-31T18:30:00Z",
+    "accounting_period_end": "2024-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_82010550eda35fe5"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_21075d8bdcc85c5c",
+    "source_entity_id": "ent_502b4a16c6005953",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:41Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_8d5a9e81b9625cf8"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_21234aeae97b5f89",
+    "source_entity_id": "ent_be87eb36f25a5a03",
+    "target_entity_id": "ent_48aa4e5e9e4657c1",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:24Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2023-03-31T18:30:00Z",
+    "accounting_period_end": "2024-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_f0c8633f0f4256d0"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_232ae51421c753f0",
+    "source_entity_id": "ent_4a5b379b4bd85f67",
+    "target_entity_id": "ent_c0b8f63440375e07",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:32Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_88777624da475e91"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_236724e8373a5649",
+    "source_entity_id": "ent_ae5b2dfeb5235076",
+    "target_entity_id": "ent_ff7acf4fa7a85909",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:20Z",
+    "registration_status": "LAPSED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2022-03-31T18:30:00Z",
+    "accounting_period_end": "2023-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_a60e50a805895016"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_236d85ff2af556ec",
+    "source_entity_id": "ent_d83e6c8987535b50",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:45Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_a2345d7577f15562"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_243319badb38555f",
+    "source_entity_id": "ent_d11174a3acfa5e1c",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:43Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2022-03-31T18:30:00Z",
+    "accounting_period_end": "2023-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_f3ac2d4db4f451e6"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_25b76d0c363859f7",
+    "source_entity_id": "ent_22b7d0fa69e453a8",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:43Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_44962fee9ded53b3"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_267c735012af5818",
+    "source_entity_id": "ent_f774b11c0aad5c3c",
+    "target_entity_id": "ent_48aa4e5e9e4657c1",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:25Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-08-28T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-03-31T18:30:00Z",
+    "accounting_period_end": "2026-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_6be229d25f895a8a"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_270181e4fe465256",
+    "source_entity_id": "ent_bbd8b53104425169",
+    "target_entity_id": "ent_0f2c8b9142015a08",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:58Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_e2d2c07e3d0b5322"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_2704e21ac76856ea",
+    "source_entity_id": "ent_ee20fdf6a6675b2a",
+    "target_entity_id": "ent_5c2136b81b735d73",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:39Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-10-15T00:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2026-01-01T00:00:00Z",
+    "accounting_period_end": "2026-12-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_aae4f3a63fc75313"
+    ],
+    "verification_status": "ENTITY_SUPPLIED_ONLY"
+  },
+  {
+    "relationship_id": "rel_27acd17e4f365291",
+    "source_entity_id": "ent_cce7422404325346",
+    "target_entity_id": "ent_48aa4e5e9e4657c1",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:24Z",
+    "registration_status": "LAPSED",
+    "ownership_percentage": null,
+    "validity_start": "2025-07-03T00:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2020-04-01T00:00:00Z",
+    "accounting_period_end": "2021-03-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_93e6ad83b7a35f43"
+    ],
+    "verification_status": "ENTITY_SUPPLIED_ONLY"
+  },
+  {
+    "relationship_id": "rel_293424b5623a59da",
+    "source_entity_id": "ent_760be83f4fb85b1c",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:45Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-03-31T18:30:00Z",
+    "accounting_period_end": "2026-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_20971f67b72b511b"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_29cf51e309e45fbf",
+    "source_entity_id": "ent_602897d938745fc9",
+    "target_entity_id": "ent_0f2c8b9142015a08",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:01Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-08-10T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_edc1a82b84625c81"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_29d12359a9275cf9",
+    "source_entity_id": "ent_ea397289014a504d",
+    "target_entity_id": "ent_48aa4e5e9e4657c1",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:25Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-08-07T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-03-31T18:30:00Z",
+    "accounting_period_end": "2026-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_f0a600bd81695120"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_2a8d753c4bd35658",
+    "source_entity_id": "ent_75f1fe9e89ab5d43",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:42Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_aff84b8f5b7e5056"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_2aa8b2eb308c5ce7",
+    "source_entity_id": "ent_351f4fe8551d5799",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:42Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_b04f948ad6145ea8"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_2e19a73adbe05695",
+    "source_entity_id": "ent_6a4e897afdde55e4",
+    "target_entity_id": "ent_48aa4e5e9e4657c1",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:24Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2023-03-31T18:30:00Z",
+    "accounting_period_end": "2024-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_37bc84c965af5a70"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_2fbc61445b065568",
+    "source_entity_id": "ent_087cc16386be5ed2",
+    "target_entity_id": "ent_48aa4e5e9e4657c1",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:25Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-10-24T08:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_a1dbf0b9fb575be4"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_3017a71ec6475bd9",
+    "source_entity_id": "ent_c1bbc934c30c5d59",
+    "target_entity_id": "ent_0f2c8b9142015a08",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:58Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-07-02T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_1bb42f0d3cd05f4e"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_304f5da58bf4562c",
+    "source_entity_id": "ent_b16b488319b45091",
+    "target_entity_id": "ent_75f459193b0353ce",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:35Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-09-03T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-03-31T18:30:00Z",
+    "accounting_period_end": "2026-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_bc45cbbfea8050c3"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_34fb077c647f59c4",
+    "source_entity_id": "ent_91723233bbe05b87",
+    "target_entity_id": "ent_0f2c8b9142015a08",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:01Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2023-03-31T18:30:00Z",
+    "accounting_period_end": "2024-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_d16a00dee9075b36"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_3a03424cf1c45f4b",
+    "source_entity_id": "ent_31545089c7a75d90",
+    "target_entity_id": "ent_5c2136b81b735d73",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:39Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-10-24T00:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2026-01-01T00:00:00Z",
+    "accounting_period_end": "2026-12-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_ba6a7d8c2a92552f"
+    ],
+    "verification_status": "ENTITY_SUPPLIED_ONLY"
+  },
+  {
+    "relationship_id": "rel_3e04be6ea1595c29",
+    "source_entity_id": "ent_c123251bd3dc5bfc",
+    "target_entity_id": "ent_0f2c8b9142015a08",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:01Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-08-05T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_3d16ebe52b535b3f"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_3e6bb834bc285046",
+    "source_entity_id": "ent_ac32738ceb805f07",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:42Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2023-03-31T18:30:00Z",
+    "accounting_period_end": "2024-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_7287d5db106a5d8e"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_3e83dd05ea715cb7",
+    "source_entity_id": "ent_d7889b68d5ad5e97",
+    "target_entity_id": "ent_5c2136b81b735d73",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:38Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-11-19T00:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2026-01-01T00:00:00Z",
+    "accounting_period_end": "2026-12-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_e19a996d1ef95c59"
+    ],
+    "verification_status": "ENTITY_SUPPLIED_ONLY"
+  },
+  {
+    "relationship_id": "rel_3ed943dabcaa5b02",
+    "source_entity_id": "ent_c140a50fec0356f3",
+    "target_entity_id": "ent_0f2c8b9142015a08",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:01Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-10-07T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-03-31T18:30:00Z",
+    "accounting_period_end": "2026-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_3ac3efbadae150a9"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_415cc2f875fd5970",
+    "source_entity_id": "ent_f359408bf4415f7a",
+    "target_entity_id": "ent_48aa4e5e9e4657c1",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:25Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-07-22T00:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2023-04-01T00:00:00Z",
+    "accounting_period_end": "2024-03-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_4429e27a189d5585"
+    ],
+    "verification_status": "ENTITY_SUPPLIED_ONLY"
+  },
+  {
+    "relationship_id": "rel_417d771b87485a1c",
+    "source_entity_id": "ent_6a9eff69b0415ca7",
+    "target_entity_id": "ent_5c2136b81b735d73",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:38Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2025-12-25T00:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-04-01T00:00:00Z",
+    "accounting_period_end": "2026-03-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_13734781daa15157"
+    ],
+    "verification_status": "ENTITY_SUPPLIED_ONLY"
+  },
+  {
+    "relationship_id": "rel_418a8d1179a25f37",
+    "source_entity_id": "ent_dc30cf99ee40549f",
+    "target_entity_id": "ent_0f2c8b9142015a08",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:58Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_c5638a8a1dfc551e"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_41974820fbf55a3b",
+    "source_entity_id": "ent_8eae024e38e1507d",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:46Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_647e740af2bd5162"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_441707871ab65a36",
+    "source_entity_id": "ent_3f3d012f0f61546b",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:42Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_4a994d57d4085d55"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_4489ca9034cd57fc",
+    "source_entity_id": "ent_f910e2df2bc65f0c",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:41Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_b5e86a50e8235644"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_44c5f9ebb5b551e2",
+    "source_entity_id": "ent_9c6b6ead4aab53b5",
+    "target_entity_id": "ent_0f2c8b9142015a08",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:00Z",
+    "registration_status": "LAPSED",
+    "ownership_percentage": null,
+    "validity_start": "2026-07-11T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2023-03-31T18:30:00Z",
+    "accounting_period_end": "2024-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_f1279ac327785c43"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_44e9805ffa9a58e7",
+    "source_entity_id": "ent_7933bbb0564759c1",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:41Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-07-09T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_ffd56c96ede25c83"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_4543c88e19e75546",
+    "source_entity_id": "ent_b9b1a106818f5fbf",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:45Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_2e6db0994d085d0d"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_45a663967fc95f78",
+    "source_entity_id": "ent_24b8d3e00a03582b",
+    "target_entity_id": "ent_05f5f70a87045e58",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:56Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-03-31T18:30:00Z",
+    "accounting_period_end": "2026-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_e4bba7d01449540d"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_479e3209898a5a43",
+    "source_entity_id": "ent_2f8de2d402755cab",
+    "target_entity_id": "ent_c3c0f4372b235907",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:46Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-07-07T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-04-01T00:00:00Z",
+    "accounting_period_end": "2025-03-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_c2b246deb8e856e3"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_4a5e3be7cfdc5331",
+    "source_entity_id": "ent_e874645de1e455f3",
+    "target_entity_id": "ent_ff7acf4fa7a85909",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:21Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-11-11T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-03-31T18:30:00Z",
+    "accounting_period_end": "2026-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_5105de76dbbc515d"
+    ],
+    "verification_status": "PARTIALLY_CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_4cd179fc62cb59eb",
+    "source_entity_id": "ent_f07aee87bb125483",
+    "target_entity_id": "ent_48aa4e5e9e4657c1",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:25Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-10-01T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-03-31T18:30:00Z",
+    "accounting_period_end": "2026-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_e95f8da1d4995c6b"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_4d4f35ea1bff5f5c",
+    "source_entity_id": "ent_ba433a3c13505eb7",
+    "target_entity_id": "ent_0f2c8b9142015a08",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:01Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_c6bf2198d8e651d5"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_4fa24b5928a5568a",
+    "source_entity_id": "ent_5e0155d5017a5d6b",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:46Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_bf96456629a75f87"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_51ee78776cd05143",
+    "source_entity_id": "ent_d973159b4fcd5c6f",
+    "target_entity_id": "ent_c0b8f63440375e07",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:32Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-09-23T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_893b889a6a1457fe"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_524611d145845c6f",
+    "source_entity_id": "ent_90ac3631af205c1f",
+    "target_entity_id": "ent_0f2c8b9142015a08",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:00Z",
+    "registration_status": "LAPSED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2023-03-31T18:30:00Z",
+    "accounting_period_end": "2024-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_e2fe2ef8e5ce5c6b"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_538f775a5b105bbd",
+    "source_entity_id": "ent_0a08c10f068a55de",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:42Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-03-31T18:30:00Z",
+    "accounting_period_end": "2026-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_5585e15f066d5b07"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_55ff34108b0656cf",
+    "source_entity_id": "ent_dbf024f025e253f6",
+    "target_entity_id": "ent_5c2136b81b735d73",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:39Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-11-14T00:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2026-01-01T00:00:00Z",
+    "accounting_period_end": "2026-12-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_b3a04d448ad35e7d"
+    ],
+    "verification_status": "ENTITY_SUPPLIED_ONLY"
+  },
+  {
+    "relationship_id": "rel_56442996d0905a4e",
+    "source_entity_id": "ent_27735429f7e459b3",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:45Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_2c9258602e4b5a9d"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_56f5582c92205d81",
+    "source_entity_id": "ent_1a26b9479f0b57ff",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:41Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-03-19T00:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T23:00:00Z",
+    "accounting_period_end": "2025-03-30T23:00:00Z",
+    "evidence_ids": [
+      "ev_128706ba21715b27"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_5754debd381a505e",
+    "source_entity_id": "ent_c2acc54f21825c60",
+    "target_entity_id": "ent_48aa4e5e9e4657c1",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:25Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-10-02T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_ab3a51e08b895f34"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_59a353244ec55846",
+    "source_entity_id": "ent_1237ecb00d6d5475",
+    "target_entity_id": "ent_5c2136b81b735d73",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:38Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-10-15T00:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2026-01-01T00:00:00Z",
+    "accounting_period_end": "2026-12-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_233e1bfef69751d8"
+    ],
+    "verification_status": "ENTITY_SUPPLIED_ONLY"
+  },
+  {
+    "relationship_id": "rel_5bad1a43bfc65cb4",
+    "source_entity_id": "ent_4e38dcf8931158ba",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:47Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-08-21T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_e63af32b808355bc"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_5cccf0f6b9e95f84",
+    "source_entity_id": "ent_df39054bb2745b51",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:41Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_7115f298779251b2"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_5ddb0e5ed150530d",
+    "source_entity_id": "ent_213e87b56bf9577c",
+    "target_entity_id": "ent_48aa4e5e9e4657c1",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:24Z",
+    "registration_status": "LAPSED",
+    "ownership_percentage": null,
+    "validity_start": "2022-03-30T08:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2016-01-01T00:00:00Z",
+    "accounting_period_end": "2016-12-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_9d99e5b9d9ae5634"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_5e46ca036c335fd3",
+    "source_entity_id": "ent_51fe28c96fdd5fdd",
+    "target_entity_id": "ent_5c2136b81b735d73",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:38Z",
+    "registration_status": "LAPSED",
+    "ownership_percentage": null,
+    "validity_start": "2023-11-23T00:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2021-01-01T00:00:00Z",
+    "accounting_period_end": "2021-12-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_b65352ffd7225ea5"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_5e56c14f82615637",
+    "source_entity_id": "ent_776fd27316a45142",
+    "target_entity_id": "ent_48aa4e5e9e4657c1",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:25Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-07-30T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_2e676d4c72b05ee3"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_5ecc6c44f3c6531e",
+    "source_entity_id": "ent_5bfd989f8b4e5d9c",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:47Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-07-10T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_6a25c322b44e52f5"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_5ed8b8e1158f5d58",
+    "source_entity_id": "ent_05f5f70a87045e58",
+    "target_entity_id": "ent_3baf729017775683",
+    "relationship_type": "ULTIMATE_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:54Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-11-24T08:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-03-31T18:30:00Z",
+    "accounting_period_end": "2026-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_33d8ea3905905d1d"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_61d2a293aebc524b",
+    "source_entity_id": "ent_e11834f7df9155bd",
+    "target_entity_id": "ent_0f2c8b9142015a08",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:00Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-08-19T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_1d45f901222c5c57"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_63268a371c8c5d10",
+    "source_entity_id": "ent_c68d13a66cda59e9",
+    "target_entity_id": "ent_c3c0f4372b235907",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:46Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T00:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-04-01T00:00:00Z",
+    "accounting_period_end": "2025-03-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_fd64afb308b85f31"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_64b918efdc615595",
+    "source_entity_id": "ent_4b086e6394e35f94",
+    "target_entity_id": "ent_ff7acf4fa7a85909",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:21Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-09-05T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-03-31T18:30:00Z",
+    "accounting_period_end": "2026-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_546d7bcf446a5d9f"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_64d9f3fedf6c5cc6",
+    "source_entity_id": "ent_a2250cc6f30c53fc",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:47Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-11-13T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-04-01T00:00:00Z",
+    "accounting_period_end": "2025-03-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_073ca6a0fbf7599f"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_6530012afcb95d2e",
+    "source_entity_id": "ent_1f9a6a5902105cdf",
+    "target_entity_id": "ent_0f2c8b9142015a08",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:58Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_963e3772bc845cbc"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_6562e8db3b0e530c",
+    "source_entity_id": "ent_c9d3934df65b5085",
+    "target_entity_id": "ent_ff7acf4fa7a85909",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:21Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-07-30T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_33e7916ca9a15088"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_66dcb813134058ee",
+    "source_entity_id": "ent_9b04d2e594585c5c",
+    "target_entity_id": "ent_48aa4e5e9e4657c1",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:24Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-07-04T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_1c2f80a172b75fbf"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_67105aca417e5ef7",
+    "source_entity_id": "ent_85b983f5e09e5037",
+    "target_entity_id": "ent_0f2c8b9142015a08",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:00Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-09-10T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_f73eb5b5bfa6535b"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_67292f8acddd59bd",
+    "source_entity_id": "ent_4429de3c4c435100",
+    "target_entity_id": "ent_ff7acf4fa7a85909",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:20Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-08-15T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-03-31T18:30:00Z",
+    "accounting_period_end": "2026-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_21b880172e7d5b99"
+    ],
+    "verification_status": "PARTIALLY_CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_676b0702287154ba",
+    "source_entity_id": "ent_d350710d17045e09",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:42Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_7209633a06305561"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_67fdb8d49ac658c9",
+    "source_entity_id": "ent_c2e9e8c128d751b1",
+    "target_entity_id": "ent_c0b8f63440375e07",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:32Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_ccf47bbf500d512a"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_69caf1682ff6553b",
+    "source_entity_id": "ent_18133224b63a55c0",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:43Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_f5d127f37bbd5d2f"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_69dbb28c1331556f",
+    "source_entity_id": "ent_02ef8b875c2f5f87",
+    "target_entity_id": "ent_0f2c8b9142015a08",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:01Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-08-20T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-03-31T18:30:00Z",
+    "accounting_period_end": "2026-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_e28abfb171635367"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_69e4d7bdbaa950a3",
+    "source_entity_id": "ent_01196f1952915d72",
+    "target_entity_id": "ent_ff7acf4fa7a85909",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:21Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-10-27T08:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2023-03-31T18:30:00Z",
+    "accounting_period_end": "2024-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_77b4eacf654659ed"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_6c1556ada5a75e06",
+    "source_entity_id": "ent_26c53c9b215c51ef",
+    "target_entity_id": "ent_0f2c8b9142015a08",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:58Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2023-03-31T18:30:00Z",
+    "accounting_period_end": "2024-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_106f01d5542c5027"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_6c180ff52d5f57cd",
+    "source_entity_id": "ent_480ec56fe61c5393",
+    "target_entity_id": "ent_c3c0f4372b235907",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:46Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-07-07T00:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-04-01T00:00:00Z",
+    "accounting_period_end": "2026-03-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_825012e341b7524f"
+    ],
+    "verification_status": "ENTITY_SUPPLIED_ONLY"
+  },
+  {
+    "relationship_id": "rel_6cabb3898302514d",
+    "source_entity_id": "ent_9f59e4d13fdf5934",
+    "target_entity_id": "ent_ff7acf4fa7a85909",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:21Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-10-08T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_c885aebde8ea5261"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_6d010acd626c598c",
+    "source_entity_id": "ent_16eeb1c552785c92",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:47Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-07-25T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-03-31T18:30:00Z",
+    "accounting_period_end": "2026-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_11ff000efe1b5d93"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_6d7696c6829e5978",
+    "source_entity_id": "ent_60537d0088325d40",
+    "target_entity_id": "ent_48aa4e5e9e4657c1",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:25Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-03-31T18:30:00Z",
+    "accounting_period_end": "2026-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_b4d8f44d7d4951f4"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_6fb2189a416f5fbd",
+    "source_entity_id": "ent_8bf365f4d2d65b64",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:45Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_327a841214795015"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_727ba722e37d5ab0",
+    "source_entity_id": "ent_9f27f1a7e0295cc4",
+    "target_entity_id": "ent_5c2136b81b735d73",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:39Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-10-17T00:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2026-01-01T00:00:00Z",
+    "accounting_period_end": "2026-12-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_6a35bed09c355483"
+    ],
+    "verification_status": "ENTITY_SUPPLIED_ONLY"
+  },
+  {
+    "relationship_id": "rel_747d4a5acb025722",
+    "source_entity_id": "ent_2f3c167d650d50fd",
+    "target_entity_id": "ent_75f459193b0353ce",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:35Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-07-10T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-03-31T18:30:00Z",
+    "accounting_period_end": "2026-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_e1ff96c06e9f5e20"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_748a1e1c62ab525c",
+    "source_entity_id": "ent_c63407cb1f7b5ca6",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:41Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-02-11T00:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-04-01T00:00:00Z",
+    "accounting_period_end": "2025-03-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_68a9fca3b1b35fa7"
+    ],
+    "verification_status": "ENTITY_SUPPLIED_ONLY"
+  },
+  {
+    "relationship_id": "rel_7507696ac0bd55a5",
+    "source_entity_id": "ent_5762b3059eef5199",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:46Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_527bf6af8d1e5bf0"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_76658a1147a7513b",
+    "source_entity_id": "ent_1c57c1396a6355c5",
+    "target_entity_id": "ent_ff7acf4fa7a85909",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:20Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_4dcba0cfc89e5571"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_7678c490763c5e32",
+    "source_entity_id": "ent_30b5924f804b5531",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:45Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_3ffd5610ba195b66"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_78a0fbc9ec5f50aa",
+    "source_entity_id": "ent_b1f768f7ef29510d",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:42Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2023-03-31T18:30:00Z",
+    "accounting_period_end": "2024-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_a6ee044e8ea15672"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_78a3d2429cb85545",
+    "source_entity_id": "ent_0dbe45af6bdb5175",
+    "target_entity_id": "ent_5c2136b81b735d73",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:39Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-11-14T00:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2026-01-01T00:00:00Z",
+    "accounting_period_end": "2026-12-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_73fb9cfe80265a45"
+    ],
+    "verification_status": "ENTITY_SUPPLIED_ONLY"
+  },
+  {
+    "relationship_id": "rel_7966a47827365428",
+    "source_entity_id": "ent_ffb6e40d71285910",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:47Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-10-10T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_a3f7e915c59a5985"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_7a3a66c5a9835eb4",
+    "source_entity_id": "ent_1b5af2acd81e5405",
+    "target_entity_id": "ent_0f2c8b9142015a08",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:58Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-07-02T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2022-03-31T18:30:00Z",
+    "accounting_period_end": "2023-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_f6c5d8bcb5ed5bb9"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_7cf346935f7f5449",
+    "source_entity_id": "ent_48d7dfb9c8735f75",
+    "target_entity_id": "ent_ff7acf4fa7a85909",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:20Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2025-12-03T00:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2021-04-01T00:00:00Z",
+    "accounting_period_end": "2022-03-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_7077ebde93755761"
+    ],
+    "verification_status": "ENTITY_SUPPLIED_ONLY"
+  },
+  {
+    "relationship_id": "rel_7d61e21c847b50b7",
+    "source_entity_id": "ent_6d6c409937cc56b8",
+    "target_entity_id": "ent_ff7acf4fa7a85909",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:20Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-09-21T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-03-31T18:30:00Z",
+    "accounting_period_end": "2026-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_6d35eac257fe5a92"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_7dbe189df72e51f8",
+    "source_entity_id": "ent_82f1ee0486d755fb",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:43Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_08575a723f04589c"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_7e36428cb6265e7f",
+    "source_entity_id": "ent_0d3114aa13a4562d",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:41Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_5ae532afac2a54bf"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_813080cd51c453ad",
+    "source_entity_id": "ent_3d91bc455b8c5814",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:47Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-10-31T00:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T23:00:00Z",
+    "accounting_period_end": "2025-03-30T23:00:00Z",
+    "evidence_ids": [
+      "ev_d916e3280dee5d26"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_8242d51973a75000",
+    "source_entity_id": "ent_78c6cc822df05fab",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:42Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2023-03-31T18:30:00Z",
+    "accounting_period_end": "2024-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_9106f9d09f1253a7"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_8298324ad575530a",
+    "source_entity_id": "ent_cdf33a7f1ce2537d",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:41Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_80413e5896df5e95"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_83412b8b1cf95013",
+    "source_entity_id": "ent_57c07d34fc475da8",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:43Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_b5037f00596c563b"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_84ee1cc2db615b9b",
+    "source_entity_id": "ent_3202af236e0f5eae",
+    "target_entity_id": "ent_48aa4e5e9e4657c1",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:24Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_bd8feacc0dbd5bbc"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_8575098e7fa05405",
+    "source_entity_id": "ent_6b51393d90665069",
+    "target_entity_id": "ent_0f2c8b9142015a08",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:01Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-10-07T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_8039fc3e37105dcb"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_86189ca8f4f15584",
+    "source_entity_id": "ent_5a66231f8ac75b34",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:46Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_57bc4f6244b55761"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_86426d97d3965a5d",
+    "source_entity_id": "ent_ba6d22eddc105361",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:46Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_816417fdd1c451fb"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_86a5f7ac8ba15d31",
+    "source_entity_id": "ent_505af7341f1f5e9b",
+    "target_entity_id": "ent_c3c0f4372b235907",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:46Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-09-18T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-04-01T00:00:00Z",
+    "accounting_period_end": "2026-03-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_dff00fd74799551f"
+    ],
+    "verification_status": "ENTITY_SUPPLIED_ONLY"
+  },
+  {
+    "relationship_id": "rel_89004ae60c5554fa",
+    "source_entity_id": "ent_1b27dfd5e4a45911",
+    "target_entity_id": "ent_48aa4e5e9e4657c1",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:24Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-11-04T08:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-03-31T18:30:00Z",
+    "accounting_period_end": "2026-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_e7f60152aa9856b3"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_89a281e2822a5de3",
+    "source_entity_id": "ent_92dfa5d6fb885e76",
+    "target_entity_id": "ent_75f459193b0353ce",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:35Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_4f0b9ffb4c9e5a31"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_8c421b852e2b514e",
+    "source_entity_id": "ent_ea101a7292c45557",
+    "target_entity_id": "ent_0f2c8b9142015a08",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:58Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-03-31T18:30:00Z",
+    "accounting_period_end": "2026-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_491901fca692520c"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_8ce26396e68d5ed3",
+    "source_entity_id": "ent_cc73780847e45706",
+    "target_entity_id": "ent_0f2c8b9142015a08",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:58Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2022-03-31T18:30:00Z",
+    "accounting_period_end": "2023-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_ab1a9e66f93a5125"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_8d1c91448c4d57df",
+    "source_entity_id": "ent_10c9047943a55ffa",
+    "target_entity_id": "ent_c3c0f4372b235907",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:46Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T00:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-04-01T00:00:00Z",
+    "accounting_period_end": "2025-03-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_8b373738a5b95cb6"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_90451b534d065e94",
+    "source_entity_id": "ent_496f7c7a263057ce",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:43Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_28c816d00aa25a3b"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_921ea95d336b5fe6",
+    "source_entity_id": "ent_5f748f704a2d5217",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:46Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_794ea9a7a6df556f"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_929aa89c45ac5971",
+    "source_entity_id": "ent_0fc5bb2c43215eea",
+    "target_entity_id": "ent_0f2c8b9142015a08",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:00Z",
+    "registration_status": "LAPSED",
+    "ownership_percentage": null,
+    "validity_start": "2026-11-29T00:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2023-04-01T00:00:00Z",
+    "accounting_period_end": "2024-03-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_32de6a44102e58e2"
+    ],
+    "verification_status": "ENTITY_SUPPLIED_ONLY"
+  },
+  {
+    "relationship_id": "rel_934322beb79d5907",
+    "source_entity_id": "ent_417c53f729b6565b",
+    "target_entity_id": "ent_0f2c8b9142015a08",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:01Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_75deb75bad7557db"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_948513f55e895876",
+    "source_entity_id": "ent_9e2b5aa3b9075471",
+    "target_entity_id": "ent_0f2c8b9142015a08",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:00Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2023-03-31T18:30:00Z",
+    "accounting_period_end": "2024-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_60a6579310e95180"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_94c0ee34287c5f1c",
+    "source_entity_id": "ent_e1708e62d2f15a4b",
+    "target_entity_id": "ent_0f2c8b9142015a08",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:00Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-11-21T08:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2023-03-31T18:30:00Z",
+    "accounting_period_end": "2024-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_c73e00db2bfe5a69"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_94c761d4c02f539f",
+    "source_entity_id": "ent_f36a0e2089ea565a",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:46Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_f99fc86845ff5890"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_9613e4137a78514b",
+    "source_entity_id": "ent_6f385fd56dc45da9",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:45Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-11-27T00:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-04-01T00:00:00Z",
+    "accounting_period_end": "2026-03-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_f1013b1ff5465bc0"
+    ],
+    "verification_status": "ENTITY_SUPPLIED_ONLY"
+  },
+  {
+    "relationship_id": "rel_9729ab7116855ed3",
+    "source_entity_id": "ent_31a28612ff525e6d",
+    "target_entity_id": "ent_c3c0f4372b235907",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:46Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T00:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-04-01T00:00:00Z",
+    "accounting_period_end": "2025-03-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_2c687ffcd94651e9"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_9abf97f06f525b99",
+    "source_entity_id": "ent_79aeb7eeea825deb",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:45Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_cae2cdb795d05a03"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_9bbb0610d2e55c59",
+    "source_entity_id": "ent_4c9d698deed45d85",
+    "target_entity_id": "ent_c3c0f4372b235907",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:46Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T00:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-04-01T00:00:00Z",
+    "accounting_period_end": "2025-03-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_8ec30a84f5105109"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_a03daeda385c5a47",
+    "source_entity_id": "ent_cfcacd73f0df5940",
+    "target_entity_id": "ent_0f2c8b9142015a08",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:00Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-09-16T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_5adce31d18975f6c"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_a0c3be1846b75682",
+    "source_entity_id": "ent_67e1fa2d3c775c9b",
+    "target_entity_id": "ent_05f5f70a87045e58",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:56Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_f766a25afabb5932"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_a18f047608d0577b",
+    "source_entity_id": "ent_fd086b02bb2f50d3",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:42Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_8ed583a4d9ba552b"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_a2658767309652d5",
+    "source_entity_id": "ent_b6d72012e4605f60",
+    "target_entity_id": "ent_5c2136b81b735d73",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:38Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-04T00:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2026-01-01T00:00:00Z",
+    "accounting_period_end": "2026-12-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_4c0e1117a7105089"
+    ],
+    "verification_status": "ENTITY_SUPPLIED_ONLY"
+  },
+  {
+    "relationship_id": "rel_a642cbfc85a1501b",
+    "source_entity_id": "ent_d132e3910a4655e9",
+    "target_entity_id": "ent_0f2c8b9142015a08",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:01Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2023-03-31T18:30:00Z",
+    "accounting_period_end": "2024-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_defe65b8cb935862"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_a68539f703e15140",
+    "source_entity_id": "ent_8ceae0596a915e00",
+    "target_entity_id": "ent_c3c0f4372b235907",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:46Z",
+    "registration_status": "LAPSED",
+    "ownership_percentage": null,
+    "validity_start": "2023-08-10T00:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2019-04-01T00:00:00Z",
+    "accounting_period_end": "2020-03-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_37e340f8718a5048"
+    ],
+    "verification_status": "ENTITY_SUPPLIED_ONLY"
+  },
+  {
+    "relationship_id": "rel_a6a1530ff1bf5092",
+    "source_entity_id": "ent_899391966e0d5e89",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:41Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_b8034f43e9fe5fbf"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_a7466b5ec1da55ad",
+    "source_entity_id": "ent_21f62155aa3e5ebe",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:43Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_7b694d1bb2585315"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_a82a653b9bf755ef",
+    "source_entity_id": "ent_ce63e82ef714516d",
+    "target_entity_id": "ent_5c2136b81b735d73",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:38Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-11-17T00:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2026-01-01T00:00:00Z",
+    "accounting_period_end": "2026-12-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_7afece5b2e6e5399"
+    ],
+    "verification_status": "ENTITY_SUPPLIED_ONLY"
+  },
+  {
+    "relationship_id": "rel_a908fcc80839546d",
+    "source_entity_id": "ent_a01e9fad13dc5494",
+    "target_entity_id": "ent_ff7acf4fa7a85909",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:20Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2022-03-31T18:30:00Z",
+    "accounting_period_end": "2023-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_3826b72cdd9355cf"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_a9160ce3d1105443",
+    "source_entity_id": "ent_37c14359e0c154e4",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:46Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_40304e677b7753be"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_ab7c79dd7d855d0c",
+    "source_entity_id": "ent_5526eba2780650a1",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:43Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_5da23c2dd5c853fe"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_ac3358ea491958fa",
+    "source_entity_id": "ent_5158f42f2f495075",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:41Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_25c8ba920b435e2f"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_acf7563871cf57c8",
+    "source_entity_id": "ent_c856bd25fdb25e4f",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:45Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_2cc11c45d2bf5d77"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_adadcdeaeb9e5682",
+    "source_entity_id": "ent_58bbe3442489591e",
+    "target_entity_id": "ent_c3c0f4372b235907",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:47Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-05-08T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-04-01T00:00:00Z",
+    "accounting_period_end": "2026-03-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_465bf4dd70cc542e"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_ae7de3e8956353ab",
+    "source_entity_id": "ent_fcd917c1faea5e0e",
+    "target_entity_id": "ent_5c2136b81b735d73",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:38Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-11-17T00:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-03-31T22:00:00Z",
+    "accounting_period_end": "2026-03-30T22:00:00Z",
+    "evidence_ids": [
+      "ev_8b597e97458c5be2"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_ae95833cb62951f6",
+    "source_entity_id": "ent_01581067a8f853c7",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:47Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-09-17T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-03-31T18:30:00Z",
+    "accounting_period_end": "2026-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_39dc3200b7bf55b2"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_b10a7ea844655789",
+    "source_entity_id": "ent_4e980a2721335bd3",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:43Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-03-31T18:30:00Z",
+    "accounting_period_end": "2026-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_d5aaf14b61525daa"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_b178ab884d015cfc",
+    "source_entity_id": "ent_5d9905b0cea05f80",
+    "target_entity_id": "ent_38b789d558bd5b61",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:26Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-08-19T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-03-31T18:30:00Z",
+    "accounting_period_end": "2026-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_cda42925ee1957bd"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_b250b61cbd3152be",
+    "source_entity_id": "ent_2ef132a8d6d451b7",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:43Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_abe5f10b70d3544d"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_b3050a8bd905584d",
+    "source_entity_id": "ent_e6426608a0b75a0f",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:45Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_9be9e9295f2d5548"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_b30858859f6a58dc",
+    "source_entity_id": "ent_5517a37dc603561d",
+    "target_entity_id": "ent_75f459193b0353ce",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:35Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-10-22T08:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2017-04-01T06:00:00Z",
+    "accounting_period_end": "2018-03-31T06:00:00Z",
+    "evidence_ids": [
+      "ev_8391dc2f716a5f0e"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_b42a12ab31da5bbc",
+    "source_entity_id": "ent_13516961d1ec5853",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:42Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_4b511f79519558bc"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_b7b7b9c813315024",
+    "source_entity_id": "ent_685dc7674e495179",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:41Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_f1354a4a948f5c2a"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_b8471935efa4573f",
+    "source_entity_id": "ent_3675decc32a65b26",
+    "target_entity_id": "ent_5c2136b81b735d73",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:38Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-10-15T00:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2026-04-01T00:00:00Z",
+    "accounting_period_end": "2027-03-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_b770b51891e358b7"
+    ],
+    "verification_status": "ENTITY_SUPPLIED_ONLY"
+  },
+  {
+    "relationship_id": "rel_b9fd587cc89856d7",
+    "source_entity_id": "ent_75f459193b0353ce",
+    "target_entity_id": "ent_ff7acf4fa7a85909",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:20Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-07-09T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2023-03-31T18:30:00Z",
+    "accounting_period_end": "2024-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_079b3557d04452a4",
+      "ev_55f639fc8f885a00"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_bc47c59bb98e5125",
+    "source_entity_id": "ent_38b789d558bd5b61",
+    "target_entity_id": "ent_75f459193b0353ce",
+    "relationship_type": "BRANCH_OF",
+    "relationship_basis": "INTERNATIONAL_BRANCH",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:28Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-02-05T00:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2023-04-01T00:00:00Z",
+    "accounting_period_end": "2024-03-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_661e37e7822f5488"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_bc487ee172435d95",
+    "source_entity_id": "ent_940a6f509d745284",
+    "target_entity_id": "ent_48aa4e5e9e4657c1",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:24Z",
+    "registration_status": "LAPSED",
+    "ownership_percentage": null,
+    "validity_start": "2025-04-23T00:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2021-04-01T00:00:00Z",
+    "accounting_period_end": "2022-03-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_aaf0664c6d49510a"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_bdc984cb182e51a6",
+    "source_entity_id": "ent_e0ba675384f85e40",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:47Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-10-08T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_8540cf3a75e05f1b"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_bef0178770cc5a05",
+    "source_entity_id": "ent_28d594fca3ce500e",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:46Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_95204863a2d25ce0"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_bf133ef3a24559ad",
+    "source_entity_id": "ent_b9a7cb4afa9d5f01",
+    "target_entity_id": "ent_0f2c8b9142015a08",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:02Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-09-09T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-03-31T18:30:00Z",
+    "accounting_period_end": "2026-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_4114cda1438c56ce"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_bf37c1ac66925737",
+    "source_entity_id": "ent_7f9d82bc2b325f70",
+    "target_entity_id": "ent_75f459193b0353ce",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:35Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-10-23T08:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-03-31T18:30:00Z",
+    "accounting_period_end": "2026-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_1d324a7b6bba56ce"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_c03ef87dabaa59a4",
+    "source_entity_id": "ent_bfaebe1c03b65586",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:45Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_f5218bedfc91549c"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_c1049a9e10555ea1",
+    "source_entity_id": "ent_bcfa1c718efd59c0",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:45Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_4e7e145716fd5c46"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_c2e4ac0bc00058dd",
+    "source_entity_id": "ent_e07867b6810c5912",
+    "target_entity_id": "ent_48aa4e5e9e4657c1",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:25Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-08-04T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_6a973ac6727558f4"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_c313ceb3b6345b90",
+    "source_entity_id": "ent_9278c40a04985295",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:41Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-07-13T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_a5d45ce866d55237"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_c318c6c287fd5ab3",
+    "source_entity_id": "ent_f4a106b279ad5b7e",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:42Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_283e4ee4a8ac5573"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_c3539ae74b3f5120",
+    "source_entity_id": "ent_ca267564335d5ab3",
+    "target_entity_id": "ent_c0b8f63440375e07",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:32Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-09-12T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-03-31T18:30:00Z",
+    "accounting_period_end": "2026-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_a5a2945a67a85940"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_c4384f3c6c015f06",
+    "source_entity_id": "ent_f493a020ae6e5c99",
+    "target_entity_id": "ent_5c2136b81b735d73",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:38Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_2485c72fd88e5073"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_c48a327cfde050e2",
+    "source_entity_id": "ent_51db0a4f76395bb5",
+    "target_entity_id": "ent_5c2136b81b735d73",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:38Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-08-15T00:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2026-01-01T00:00:00Z",
+    "accounting_period_end": "2026-12-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_13fc19f7801650a5"
+    ],
+    "verification_status": "ENTITY_SUPPLIED_ONLY"
+  },
+  {
+    "relationship_id": "rel_c5a2900c44c05b9f",
+    "source_entity_id": "ent_9c2ddf89b5b25794",
+    "target_entity_id": "ent_c3c0f4372b235907",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:46Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T00:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-04-01T00:00:00Z",
+    "accounting_period_end": "2025-03-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_3aff009f51f952dd"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_c5cc67691f1a5187",
+    "source_entity_id": "ent_827c50ed2c0b5763",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:43Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_d970ebc2c6b25f35"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_c5ece8fe67cc54fe",
+    "source_entity_id": "ent_4e71126bba9e5f1d",
+    "target_entity_id": "ent_48aa4e5e9e4657c1",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:25Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_843bae3c78ae5616"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_c644af88c474536a",
+    "source_entity_id": "ent_e6c6d6ef38b95ad0",
+    "target_entity_id": "ent_0f2c8b9142015a08",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:58Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-03-31T18:30:00Z",
+    "accounting_period_end": "2026-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_c200d60c43ad596b"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_c6e3c03248245ebb",
+    "source_entity_id": "ent_c9c22739eb545417",
+    "target_entity_id": "ent_ff7acf4fa7a85909",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:20Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2023-03-31T18:30:00Z",
+    "accounting_period_end": "2024-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_967d6111e9095c21"
+    ],
+    "verification_status": "PARTIALLY_CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_c77e27f8821c565e",
+    "source_entity_id": "ent_8bd305b7c5d75120",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:42Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_1844a64e166c5dd1"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_c7e8ec5d57fe5a6e",
+    "source_entity_id": "ent_05f5f70a87045e58",
+    "target_entity_id": "ent_3baf729017775683",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:51Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-11-24T08:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-03-31T18:30:00Z",
+    "accounting_period_end": "2026-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_841d229709045735"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_c8a90ea8f4aa563b",
+    "source_entity_id": "ent_89717218e0025672",
+    "target_entity_id": "ent_0f2c8b9142015a08",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:00Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_876844811fbe59cb"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_cb1e14abe5875351",
+    "source_entity_id": "ent_dfeb3d21cda85855",
+    "target_entity_id": "ent_0f2c8b9142015a08",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:58Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2023-03-31T18:30:00Z",
+    "accounting_period_end": "2024-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_d6ea308678b35798"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_cc6d2a4ddf1955ee",
+    "source_entity_id": "ent_35c1ea6e8f165a7e",
+    "target_entity_id": "ent_48aa4e5e9e4657c1",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:25Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_741a5eda62d4596d"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_cd933d3696285fe1",
+    "source_entity_id": "ent_e6b3df453cd952ea",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:45Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-11-27T08:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_91779060a1a952c1"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_cdb2baebf9295f40",
+    "source_entity_id": "ent_7c58b71c36b25911",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:43Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_b972aa40be265e2e"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_ce524a0d48655cb5",
+    "source_entity_id": "ent_bb3605060c46583c",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:45Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_f2e06c38c9925f98"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_ce56e84c209f5be9",
+    "source_entity_id": "ent_517c8494084a5036",
+    "target_entity_id": "ent_b9bf6076e3875fd2",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:58:02Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-07-09T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2023-03-31T18:30:00Z",
+    "accounting_period_end": "2024-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_8442a563cbaa5293"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_cea71fd0dada54b4",
+    "source_entity_id": "ent_222c20ea6cd55130",
+    "target_entity_id": "ent_5c2136b81b735d73",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:39Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-11-14T00:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2026-01-01T00:00:00Z",
+    "accounting_period_end": "2026-12-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_1329532c9cab5ca3"
+    ],
+    "verification_status": "ENTITY_SUPPLIED_ONLY"
+  },
+  {
+    "relationship_id": "rel_d053c3d8f4355481",
+    "source_entity_id": "ent_86568f4484625734",
+    "target_entity_id": "ent_ff7acf4fa7a85909",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:20Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_2471a6102531562b"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_d2f972e5572356c4",
+    "source_entity_id": "ent_6c2876415b965cc9",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:45Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_8b0ef75c33655304"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_d3e31bfb06a85c35",
+    "source_entity_id": "ent_91e7f9e07bf45534",
+    "target_entity_id": "ent_c3c0f4372b235907",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:46Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-26T00:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T22:00:00Z",
+    "accounting_period_end": "2025-03-30T22:00:00Z",
+    "evidence_ids": [
+      "ev_07fc455364c75831"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_d50e7138492a530e",
+    "source_entity_id": "ent_519af9d6c5535272",
+    "target_entity_id": "ent_0f2c8b9142015a08",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:00Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-08-19T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-03-31T18:30:00Z",
+    "accounting_period_end": "2026-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_469a4e759d275668"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_d55bfe7358025063",
+    "source_entity_id": "ent_e98c18498be75f62",
+    "target_entity_id": "ent_c3c0f4372b235907",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:46Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-07-16T00:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-04-01T00:00:00Z",
+    "accounting_period_end": "2025-03-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_723c5b533b545b92"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_d86c73df4f915d71",
+    "source_entity_id": "ent_969cb3e2cecd527a",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:42Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_54a166f367565270"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_dc1ef63bdae55d84",
+    "source_entity_id": "ent_84e4a0df971b5ad9",
+    "target_entity_id": "ent_48aa4e5e9e4657c1",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:24Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-03-31T18:30:00Z",
+    "accounting_period_end": "2026-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_ca648404c6ef5af3"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_ddc48a93709c5269",
+    "source_entity_id": "ent_800515c672205e00",
+    "target_entity_id": "ent_0f2c8b9142015a08",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:01Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-09-03T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_7b65b3084dca5333"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_decd494b18685144",
+    "source_entity_id": "ent_18f9c7529f13524d",
+    "target_entity_id": "ent_0f2c8b9142015a08",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:58Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_655532b72166559f"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_df725197cf4659b6",
+    "source_entity_id": "ent_028ddf189e015819",
+    "target_entity_id": "ent_0f2c8b9142015a08",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:01Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-10-08T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_d9abf27912f35d84"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_e15fa2a4ee7e5877",
+    "source_entity_id": "ent_b4031cf760945eb1",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:46Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_4fc8f9fe40bc53c1"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_e23a5da0bd1b5baf",
+    "source_entity_id": "ent_2e7083cb1ec0560a",
+    "target_entity_id": "ent_ff7acf4fa7a85909",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:20Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_eb370e9b682e5b22"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_e31cbb40947658b3",
+    "source_entity_id": "ent_7c5bf7665d4d5afc",
+    "target_entity_id": "ent_b9bf6076e3875fd2",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:58:02Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_42cfb4febf545cfc"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_e3c031f80aa35aaf",
+    "source_entity_id": "ent_a70d92d479c95333",
+    "target_entity_id": "ent_c0b8f63440375e07",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:32Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-08-24T00:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2022-03-31T23:00:00Z",
+    "accounting_period_end": "2023-03-30T23:00:00Z",
+    "evidence_ids": [
+      "ev_56a58b53d6e15459"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_e3d19b539ee55991",
+    "source_entity_id": "ent_3547b285ffa45fe1",
+    "target_entity_id": "ent_5c2136b81b735d73",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:38Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-11-20T00:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2026-01-01T00:00:00Z",
+    "accounting_period_end": "2026-12-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_3f31656454005eff"
+    ],
+    "verification_status": "ENTITY_SUPPLIED_ONLY"
+  },
+  {
+    "relationship_id": "rel_e403e7e6e1ca5f46",
+    "source_entity_id": "ent_a2f5e46ac65052f6",
+    "target_entity_id": "ent_0f2c8b9142015a08",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:00Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-08-19T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2023-03-31T18:30:00Z",
+    "accounting_period_end": "2024-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_2929256706635a3a"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_e8049e60732b5e97",
+    "source_entity_id": "ent_34f937e72ecd5233",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:42Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2023-03-31T18:30:00Z",
+    "accounting_period_end": "2024-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_cc16b0c8224859d1"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_e8d51fdb155754e2",
+    "source_entity_id": "ent_3bc728aa2ab95137",
+    "target_entity_id": "ent_48aa4e5e9e4657c1",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:24Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-09-10T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_d48e1eb34a7c58ca"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_e926d73b941c5abf",
+    "source_entity_id": "ent_b5c6ec0ea60e5b98",
+    "target_entity_id": "ent_5c2136b81b735d73",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:38Z",
+    "registration_status": "LAPSED",
+    "ownership_percentage": null,
+    "validity_start": "2025-11-11T00:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2023-01-01T00:00:00Z",
+    "accounting_period_end": "2024-12-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_50353b72fb1d54f1"
+    ],
+    "verification_status": "ENTITY_SUPPLIED_ONLY"
+  },
+  {
+    "relationship_id": "rel_e9bbcac5686a5207",
+    "source_entity_id": "ent_e6b2084fd9d250ca",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:46Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_09134bfb04435d92"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_ea73c295c20c5da2",
+    "source_entity_id": "ent_e7866859c96a568f",
+    "target_entity_id": "ent_5c2136b81b735d73",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:38Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-13T00:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-12-12T00:00:00Z",
+    "accounting_period_end": "2026-12-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_487720c71cb75974"
+    ],
+    "verification_status": "ENTITY_SUPPLIED_ONLY"
+  },
+  {
+    "relationship_id": "rel_eb51cfb3ec505cb6",
+    "source_entity_id": "ent_a883928827115b55",
+    "target_entity_id": "ent_0f2c8b9142015a08",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:01Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-08-30T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-03-31T18:30:00Z",
+    "accounting_period_end": "2026-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_667b35df9b7451da"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_eb9c132ee41b5b98",
+    "source_entity_id": "ent_58f33bd4daec56ff",
+    "target_entity_id": "ent_0f2c8b9142015a08",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:02Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-09-29T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-03-31T18:30:00Z",
+    "accounting_period_end": "2026-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_1452437860835e71"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_ec4a4934f0515cf8",
+    "source_entity_id": "ent_4a255d89b0bc55d9",
+    "target_entity_id": "ent_0f2c8b9142015a08",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:01Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-03-31T18:30:00Z",
+    "accounting_period_end": "2026-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_1aba9d1a85d2551f"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_eed03c291dd25043",
+    "source_entity_id": "ent_76f23ec5792355b0",
+    "target_entity_id": "ent_c0b8f63440375e07",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:32Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-03-31T18:30:00Z",
+    "accounting_period_end": "2026-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_17e1003da3525a42"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_efa9ddfe0aaf537e",
+    "source_entity_id": "ent_aaa5649f40cf59f1",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:43Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_8830621f3e3755a9"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_f00cfb4530145cc6",
+    "source_entity_id": "ent_eeef0047908c5fde",
+    "target_entity_id": "ent_0f2c8b9142015a08",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:00Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_5a98e2e5d3b25dcf"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_f06b0f64fab55939",
+    "source_entity_id": "ent_7cf89b7c26aa527c",
+    "target_entity_id": "ent_48aa4e5e9e4657c1",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:24Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2023-03-31T18:30:00Z",
+    "accounting_period_end": "2024-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_bfad4d44da1b5160"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_f06bfa60c6bf5997",
+    "source_entity_id": "ent_4b0da58f683a5044",
+    "target_entity_id": "ent_0f2c8b9142015a08",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:00Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-11-18T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-03-31T18:30:00Z",
+    "accounting_period_end": "2026-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_bbb0eace7f0e5e4a"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_f0933509f16e58da",
+    "source_entity_id": "ent_1d8cfdf6b8f252f7",
+    "target_entity_id": "ent_0f2c8b9142015a08",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:58Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_a015e6c3ac6852c7"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_f14a67413dc3587f",
+    "source_entity_id": "ent_d36bd440cecc5a9e",
+    "target_entity_id": "ent_48aa4e5e9e4657c1",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:25Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-07-10T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_186aaf4e1cdc5e0a"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_f2cbcb6dd39b57ad",
+    "source_entity_id": "ent_09df17ce67c0552a",
+    "target_entity_id": "ent_0f2c8b9142015a08",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:58Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-12-29T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_d0eee008ac9f5a16"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_f32afb3f518f51c9",
+    "source_entity_id": "ent_3e630d51c2125932",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:47Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-08-01T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-03-31T18:30:00Z",
+    "accounting_period_end": "2026-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_2d11026d24b25936"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_f37a5510fd745a51",
+    "source_entity_id": "ent_97be49c5ba4d5050",
+    "target_entity_id": "ent_ff7acf4fa7a85909",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:21Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-10-13T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2022-04-01T00:00:00Z",
+    "accounting_period_end": "2023-03-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_8406eefc626156d9"
+    ],
+    "verification_status": "ENTITY_SUPPLIED_ONLY"
+  },
+  {
+    "relationship_id": "rel_f3a57e3fcbf05acc",
+    "source_entity_id": "ent_7b90222ef5115ba7",
+    "target_entity_id": "ent_0f2c8b9142015a08",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:58Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-03-31T18:30:00Z",
+    "accounting_period_end": "2026-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_15eee8ae62435b87"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_f3e5686879675c52",
+    "source_entity_id": "ent_1aeca8f8f88a5ac3",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:41Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-04-08T00:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2016-04-01T00:00:00Z",
+    "accounting_period_end": "2017-03-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_e9dbe50f3d805b9d"
+    ],
+    "verification_status": "ENTITY_SUPPLIED_ONLY"
+  },
+  {
+    "relationship_id": "rel_f6294ed4c4715aab",
+    "source_entity_id": "ent_1ad3d5ee6cca5b66",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:46Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_ca4796ad2def5610"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_f99aae9a1eb25aec",
+    "source_entity_id": "ent_c7550b33fae959a9",
+    "target_entity_id": "ent_48aa4e5e9e4657c1",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:25Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-10-02T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_ca519993297f5c58"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_fa38b8cb66d350e7",
+    "source_entity_id": "ent_3fbecf0e10765393",
+    "target_entity_id": "ent_5c2136b81b735d73",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:38Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-09-04T00:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2026-01-01T00:00:00Z",
+    "accounting_period_end": "2026-12-31T00:00:00Z",
+    "evidence_ids": [
+      "ev_cd86952327dc53b1"
+    ],
+    "verification_status": "ENTITY_SUPPLIED_ONLY"
+  },
+  {
+    "relationship_id": "rel_fc28e9e663845dae",
+    "source_entity_id": "ent_e79e6127b0275bb3",
+    "target_entity_id": "ent_ff7acf4fa7a85909",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:20Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2025-03-31T18:30:00Z",
+    "accounting_period_end": "2026-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_632b8678624d5219"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_fd03b7c399bd5f71",
+    "source_entity_id": "ent_584fc457d0215222",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:47Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-09-08T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2023-03-31T18:30:00Z",
+    "accounting_period_end": "2024-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_36b0ac03164250fa"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_fdec2269955858fd",
+    "source_entity_id": "ent_e27708801ba757be",
+    "target_entity_id": "ent_0f2c8b9142015a08",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:57:01Z",
+    "registration_status": "LAPSED",
+    "ownership_percentage": null,
+    "validity_start": "2026-08-05T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_b8223787a05855f3"
+    ],
+    "verification_status": "CORROBORATED"
+  },
+  {
+    "relationship_id": "rel_fecb18f15f175583",
+    "source_entity_id": "ent_7ada08faa8315bc7",
+    "target_entity_id": "ent_a4b08323fd695873",
+    "relationship_type": "DIRECT_ACCOUNTING_PARENT",
+    "relationship_basis": "ACCOUNTING_CONSOLIDATION",
+    "relationship_status": "ACTIVE",
+    "retrieval_timestamp": "2026-12-01T19:56:41Z",
+    "registration_status": "PUBLISHED",
+    "ownership_percentage": null,
+    "validity_start": "2026-06-27T16:00:00Z",
+    "validity_end": null,
+    "accounting_period_start": "2024-03-31T18:30:00Z",
+    "accounting_period_end": "2025-03-30T18:30:00Z",
+    "evidence_ids": [
+      "ev_775cab803a0d5650"
+    ],
+    "verification_status": "CORROBORATED"
+  }
+]

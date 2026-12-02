@@ -1,0 +1,48 @@
+[
+  {
+    "run_id": "run_150ae22fa52f5f22",
+    "source_system": "GLEIF",
+    "started_at_utc": "2026-12-02T07:10:44Z",
+    "finished_at_utc": "2026-12-02T07:10:44Z",
+    "parameters": {
+      "seed_count": 10,
+      "page_size": 20,
+      "max_requests_per_window": 45
+    },
+    "requests_attempted": 0,
+    "requests_succeeded": 0,
+    "cache_hits": 85,
+    "errors": [],
+    "records_ingested": {
+      "entities": 253,
+      "identifiers": 504,
+      "aliases": 299,
+      "relationships": 246,
+      "relationship_observations": 247,
+      "evidence": 505,
+      "reporting_exceptions": 16
+    },
+    "status": "COMPLETED"
+  },
+  {
+    "run_id": "run_81dd8aa3cc625a94",
+    "source_system": "WIKIDATA",
+    "started_at_utc": "2026-12-02T07:10:45Z",
+    "finished_at_utc": "2026-12-02T07:10:45Z",
+    "parameters": {
+      "target_count": 5
+    },
+    "requests_attempted": 0,
+    "requests_succeeded": 0,
+    "cache_hits": 5,
+    "errors": [],
+    "records_ingested": {
+      "targets_queried": 5,
+      "exact_p1278_matches": 3,
+      "secondary_candidate_relationships": 2,
+      "quarantined_unreferenced": 7,
+      "excluded_person_records": 1
+    },
+    "status": "COMPLETED"
+  }
+]

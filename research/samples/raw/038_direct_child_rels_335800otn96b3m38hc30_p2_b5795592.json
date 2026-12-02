@@ -1,0 +1,868 @@
+{
+  "meta": {
+    "goldenCopy": {
+      "publishDate": "2026-12-01T08:00:00Z"
+    },
+    "pagination": {
+      "currentPage": 2,
+      "perPage": 15,
+      "from": 16,
+      "to": 30,
+      "total": 47,
+      "lastPage": 4
+    }
+  },
+  "links": {
+    "first": "https://api.gleif.org/api/v1/lei-records/335800OTN96B3M38HC30/direct-child-relationships?page%5Bnumber%5D=1&page%5Bsize%5D=15",
+    "prev": "https://api.gleif.org/api/v1/lei-records/335800OTN96B3M38HC30/direct-child-relationships?page%5Bnumber%5D=1&page%5Bsize%5D=15",
+    "next": "https://api.gleif.org/api/v1/lei-records/335800OTN96B3M38HC30/direct-child-relationships?page%5Bnumber%5D=3&page%5Bsize%5D=15",
+    "last": "https://api.gleif.org/api/v1/lei-records/335800OTN96B3M38HC30/direct-child-relationships?page%5Bnumber%5D=4&page%5Bsize%5D=15"
+  },
+  "data": [
+    {
+      "type": "relationship-records",
+      "id": "335800ZNZY1XTPESBH22|LEI|IS_DIRECTLY_CONSOLIDATED_BY|4|7f05bb543e347c5572ffdd13192ada096b29f0ac6cb5f868f83dabf3b58a0c0c|",
+      "attributes": {
+        "validFrom": "2026-06-27T16:00:00Z",
+        "validTo": null,
+        "relationship": {
+          "startNode": {
+            "id": "335800ZNZY1XTPESBH22",
+            "type": "LEI"
+          },
+          "endNode": {
+            "id": "335800OTN96B3M38HC30",
+            "type": "LEI"
+          },
+          "type": "IS_DIRECTLY_CONSOLIDATED_BY",
+          "status": "ACTIVE",
+          "periods": [
+            {
+              "startDate": "2021-04-06T18:30:00Z",
+              "type": "RELATIONSHIP_PERIOD"
+            },
+            {
+              "startDate": "2023-03-31T18:30:00Z",
+              "endDate": "2024-03-30T18:30:00Z",
+              "type": "ACCOUNTING_PERIOD"
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2026-04-27T06:09:19Z",
+          "lastUpdateDate": "2026-04-27T06:09:19Z",
+          "status": "PUBLISHED",
+          "nextRenewalDate": "2027-05-25T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "corroborationDocuments": "ACCOUNTS_FILING",
+          "corroborationReference": null
+        },
+        "extension": {
+          "deletedAt": null
+        }
+      },
+      "relationships": {
+        "start-node": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800ZNZY1XTPESBH22"
+          }
+        },
+        "end-node": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800OTN96B3M38HC30"
+          }
+        }
+      }
+    },
+    {
+      "type": "relationship-records",
+      "id": "335800HFHOYIIEVJR244|LEI|IS_DIRECTLY_CONSOLIDATED_BY|4|f349abf6fb08b14dff3f9c90393c1cd9cdf497d41c6c91a86e4c1102c3d85522|",
+      "attributes": {
+        "validFrom": "2026-08-19T16:00:00Z",
+        "validTo": null,
+        "relationship": {
+          "startNode": {
+            "id": "335800HFHOYIIEVJR244",
+            "type": "LEI"
+          },
+          "endNode": {
+            "id": "335800OTN96B3M38HC30",
+            "type": "LEI"
+          },
+          "type": "IS_DIRECTLY_CONSOLIDATED_BY",
+          "status": "ACTIVE",
+          "periods": [
+            {
+              "startDate": "2022-08-25T18:30:00Z",
+              "type": "RELATIONSHIP_PERIOD"
+            },
+            {
+              "startDate": "2023-03-31T18:30:00Z",
+              "endDate": "2024-03-30T18:30:00Z",
+              "type": "ACCOUNTING_PERIOD"
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2024-11-26T11:29:33Z",
+          "lastUpdateDate": "2026-08-19T07:27:21Z",
+          "status": "PUBLISHED",
+          "nextRenewalDate": "2027-08-18T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "corroborationDocuments": "ACCOUNTS_FILING",
+          "corroborationReference": null
+        },
+        "extension": {
+          "deletedAt": null
+        }
+      },
+      "relationships": {
+        "start-node": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800HFHOYIIEVJR244"
+          }
+        },
+        "end-node": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800OTN96B3M38HC30"
+          }
+        }
+      }
+    },
+    {
+      "type": "relationship-records",
+      "id": "33580084BPFV33CLGG62|LEI|IS_DIRECTLY_CONSOLIDATED_BY|8|23452927fb3257628ee7ca62bf7402b2fc8ee99379698f313f2be5558cd32595|",
+      "attributes": {
+        "validFrom": "2026-08-19T16:00:00Z",
+        "validTo": null,
+        "relationship": {
+          "startNode": {
+            "id": "33580084BPFV33CLGG62",
+            "type": "LEI"
+          },
+          "endNode": {
+            "id": "335800OTN96B3M38HC30",
+            "type": "LEI"
+          },
+          "type": "IS_DIRECTLY_CONSOLIDATED_BY",
+          "status": "ACTIVE",
+          "periods": [
+            {
+              "startDate": "2016-02-25T18:30:00Z",
+              "type": "RELATIONSHIP_PERIOD"
+            },
+            {
+              "startDate": "2025-03-31T18:30:00Z",
+              "endDate": "2026-03-30T18:30:00Z",
+              "type": "ACCOUNTING_PERIOD"
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2024-08-07T10:55:54Z",
+          "lastUpdateDate": "2026-08-18T12:43:22Z",
+          "status": "PUBLISHED",
+          "nextRenewalDate": "2027-08-17T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "corroborationDocuments": "ACCOUNTS_FILING",
+          "corroborationReference": "financials"
+        },
+        "extension": {
+          "deletedAt": null
+        }
+      },
+      "relationships": {
+        "start-node": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/33580084BPFV33CLGG62"
+          }
+        },
+        "end-node": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800OTN96B3M38HC30"
+          }
+        }
+      }
+    },
+    {
+      "type": "relationship-records",
+      "id": "335800JL3JF1DV1RNP37|LEI|IS_DIRECTLY_CONSOLIDATED_BY|12|fb8895493eca01f8acc0d5c8c8e08ba1aef6a36342e7db1459e2ac409090093d|",
+      "attributes": {
+        "validFrom": "2026-08-19T16:00:00Z",
+        "validTo": null,
+        "relationship": {
+          "startNode": {
+            "id": "335800JL3JF1DV1RNP37",
+            "type": "LEI"
+          },
+          "endNode": {
+            "id": "335800OTN96B3M38HC30",
+            "type": "LEI"
+          },
+          "type": "IS_DIRECTLY_CONSOLIDATED_BY",
+          "status": "ACTIVE",
+          "periods": [
+            {
+              "startDate": "2007-10-15T18:30:00Z",
+              "type": "RELATIONSHIP_PERIOD"
+            },
+            {
+              "startDate": "2024-03-31T18:30:00Z",
+              "endDate": "2025-03-30T18:30:00Z",
+              "type": "ACCOUNTING_PERIOD"
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2025-08-26T12:22:59Z",
+          "lastUpdateDate": "2026-08-18T10:50:28Z",
+          "status": "PUBLISHED",
+          "nextRenewalDate": "2027-08-26T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "corroborationDocuments": "ACCOUNTS_FILING",
+          "corroborationReference": null
+        },
+        "extension": {
+          "deletedAt": null
+        }
+      },
+      "relationships": {
+        "start-node": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800JL3JF1DV1RNP37"
+          }
+        },
+        "end-node": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800OTN96B3M38HC30"
+          }
+        }
+      }
+    },
+    {
+      "type": "relationship-records",
+      "id": "335800HNQSKJCZD67530|LEI|IS_DIRECTLY_CONSOLIDATED_BY|2|1cb65ea5f636f09922394cf81ec7029bee4e12887fa7d5c0436976de3d29e302|",
+      "attributes": {
+        "validFrom": "2026-09-10T16:00:00Z",
+        "validTo": null,
+        "relationship": {
+          "startNode": {
+            "id": "335800HNQSKJCZD67530",
+            "type": "LEI"
+          },
+          "endNode": {
+            "id": "335800OTN96B3M38HC30",
+            "type": "LEI"
+          },
+          "type": "IS_DIRECTLY_CONSOLIDATED_BY",
+          "status": "ACTIVE",
+          "periods": [
+            {
+              "startDate": "2022-04-12T18:30:00Z",
+              "type": "RELATIONSHIP_PERIOD"
+            },
+            {
+              "startDate": "2024-03-31T18:30:00Z",
+              "endDate": "2025-03-30T18:30:00Z",
+              "type": "ACCOUNTING_PERIOD"
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2025-09-19T06:14:54Z",
+          "lastUpdateDate": "2026-09-10T07:35:57Z",
+          "status": "PUBLISHED",
+          "nextRenewalDate": "2027-09-19T06:14:53Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "corroborationDocuments": "ACCOUNTS_FILING",
+          "corroborationReference": null
+        },
+        "extension": {
+          "deletedAt": null
+        }
+      },
+      "relationships": {
+        "start-node": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800HNQSKJCZD67530"
+          }
+        },
+        "end-node": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800OTN96B3M38HC30"
+          }
+        }
+      }
+    },
+    {
+      "type": "relationship-records",
+      "id": "335800DPCCBJ72QWDT09|LEI|IS_DIRECTLY_CONSOLIDATED_BY|5|c531bbaa6f79d1f6fee73e85b39b12a9ef7d8c3bc8817dabca96965e825471de|",
+      "attributes": {
+        "validFrom": "2026-06-27T16:00:00Z",
+        "validTo": null,
+        "relationship": {
+          "startNode": {
+            "id": "335800DPCCBJ72QWDT09",
+            "type": "LEI"
+          },
+          "endNode": {
+            "id": "335800OTN96B3M38HC30",
+            "type": "LEI"
+          },
+          "type": "IS_DIRECTLY_CONSOLIDATED_BY",
+          "status": "ACTIVE",
+          "periods": [
+            {
+              "startDate": "2011-12-01T18:30:00Z",
+              "type": "RELATIONSHIP_PERIOD"
+            },
+            {
+              "startDate": "2024-03-31T18:30:00Z",
+              "endDate": "2025-03-30T18:30:00Z",
+              "type": "ACCOUNTING_PERIOD"
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2026-03-18T09:36:11Z",
+          "lastUpdateDate": "2026-03-18T09:36:11Z",
+          "status": "PUBLISHED",
+          "nextRenewalDate": "2027-03-18T09:36:07Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "corroborationDocuments": "ACCOUNTS_FILING",
+          "corroborationReference": null
+        },
+        "extension": {
+          "deletedAt": null
+        }
+      },
+      "relationships": {
+        "start-node": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800DPCCBJ72QWDT09"
+          }
+        },
+        "end-node": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800OTN96B3M38HC30"
+          }
+        }
+      }
+    },
+    {
+      "type": "relationship-records",
+      "id": "33580059V5RRLEX9GD85|LEI|IS_DIRECTLY_CONSOLIDATED_BY|2|8c7d48da1800df1d5cd4770eff9f0cac4ea0369976c8b72548d871526c0d53da|",
+      "attributes": {
+        "validFrom": "2026-06-27T16:00:00Z",
+        "validTo": null,
+        "relationship": {
+          "startNode": {
+            "id": "33580059V5RRLEX9GD85",
+            "type": "LEI"
+          },
+          "endNode": {
+            "id": "335800OTN96B3M38HC30",
+            "type": "LEI"
+          },
+          "type": "IS_DIRECTLY_CONSOLIDATED_BY",
+          "status": "ACTIVE",
+          "periods": [
+            {
+              "startDate": "2021-03-23T18:30:00Z",
+              "type": "RELATIONSHIP_PERIOD"
+            },
+            {
+              "startDate": "2024-03-31T18:30:00Z",
+              "endDate": "2025-03-30T18:30:00Z",
+              "type": "ACCOUNTING_PERIOD"
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2026-05-19T11:00:13Z",
+          "lastUpdateDate": "2026-05-19T11:00:14Z",
+          "status": "PUBLISHED",
+          "nextRenewalDate": "2027-05-20T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "corroborationDocuments": "ACCOUNTS_FILING",
+          "corroborationReference": null
+        },
+        "extension": {
+          "deletedAt": null
+        }
+      },
+      "relationships": {
+        "start-node": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/33580059V5RRLEX9GD85"
+          }
+        },
+        "end-node": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800OTN96B3M38HC30"
+          }
+        }
+      }
+    },
+    {
+      "type": "relationship-records",
+      "id": "335800I9L45KHD1REW22|LEI|IS_DIRECTLY_CONSOLIDATED_BY|1|f5d450346e989ebbb711574242c4c32e5f58b946a0b4389c9f3009569590c8f3|",
+      "attributes": {
+        "validFrom": "2026-06-27T16:00:00Z",
+        "validTo": null,
+        "relationship": {
+          "startNode": {
+            "id": "335800I9L45KHD1REW22",
+            "type": "LEI"
+          },
+          "endNode": {
+            "id": "335800OTN96B3M38HC30",
+            "type": "LEI"
+          },
+          "type": "IS_DIRECTLY_CONSOLIDATED_BY",
+          "status": "ACTIVE",
+          "periods": [
+            {
+              "startDate": "2018-12-20T18:30:00Z",
+              "type": "RELATIONSHIP_PERIOD"
+            },
+            {
+              "startDate": "2024-03-31T18:30:00Z",
+              "endDate": "2025-03-30T18:30:00Z",
+              "type": "ACCOUNTING_PERIOD"
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2026-05-22T07:21:59Z",
+          "lastUpdateDate": "2026-05-22T07:21:59Z",
+          "status": "PUBLISHED",
+          "nextRenewalDate": "2027-05-22T07:21:57Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "corroborationDocuments": "ACCOUNTS_FILING",
+          "corroborationReference": null
+        },
+        "extension": {
+          "deletedAt": null
+        }
+      },
+      "relationships": {
+        "start-node": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800I9L45KHD1REW22"
+          }
+        },
+        "end-node": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800OTN96B3M38HC30"
+          }
+        }
+      }
+    },
+    {
+      "type": "relationship-records",
+      "id": "335800GA6IAYKIVVNK09|LEI|IS_DIRECTLY_CONSOLIDATED_BY|3|f16298937632511244249271044d57d30334e57ede650f9cda300e1ea30e9666|",
+      "attributes": {
+        "validFrom": "2026-06-27T16:00:00Z",
+        "validTo": null,
+        "relationship": {
+          "startNode": {
+            "id": "335800GA6IAYKIVVNK09",
+            "type": "LEI"
+          },
+          "endNode": {
+            "id": "335800OTN96B3M38HC30",
+            "type": "LEI"
+          },
+          "type": "IS_DIRECTLY_CONSOLIDATED_BY",
+          "status": "ACTIVE",
+          "periods": [
+            {
+              "startDate": "2022-05-16T18:30:00Z",
+              "type": "RELATIONSHIP_PERIOD"
+            },
+            {
+              "startDate": "2023-03-31T18:30:00Z",
+              "endDate": "2024-03-30T18:30:00Z",
+              "type": "ACCOUNTING_PERIOD"
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2024-08-20T10:36:22Z",
+          "lastUpdateDate": "2025-09-20T16:56:43Z",
+          "status": "LAPSED",
+          "nextRenewalDate": "2025-09-19T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "corroborationDocuments": "ACCOUNTS_FILING",
+          "corroborationReference": null
+        },
+        "extension": {
+          "deletedAt": null
+        }
+      },
+      "relationships": {
+        "start-node": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800GA6IAYKIVVNK09"
+          }
+        },
+        "end-node": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800OTN96B3M38HC30"
+          }
+        }
+      }
+    },
+    {
+      "type": "relationship-records",
+      "id": "335800BGEOVJ65I48R43|LEI|IS_DIRECTLY_CONSOLIDATED_BY|4|84e7af93f65097547cd3983b8bb4d06437fa58e889bbc6b8066439ff2ec6f79e|",
+      "attributes": {
+        "validFrom": "2026-07-11T16:00:00Z",
+        "validTo": null,
+        "relationship": {
+          "startNode": {
+            "id": "335800BGEOVJ65I48R43",
+            "type": "LEI"
+          },
+          "endNode": {
+            "id": "335800OTN96B3M38HC30",
+            "type": "LEI"
+          },
+          "type": "IS_DIRECTLY_CONSOLIDATED_BY",
+          "status": "ACTIVE",
+          "periods": [
+            {
+              "startDate": "2017-03-21T18:30:00Z",
+              "type": "RELATIONSHIP_PERIOD"
+            },
+            {
+              "startDate": "2023-03-31T18:30:00Z",
+              "endDate": "2024-03-30T18:30:00Z",
+              "type": "ACCOUNTING_PERIOD"
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2025-06-16T11:45:58Z",
+          "lastUpdateDate": "2025-06-16T11:45:58Z",
+          "status": "LAPSED",
+          "nextRenewalDate": "2026-07-09T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "corroborationDocuments": "ACCOUNTS_FILING",
+          "corroborationReference": null
+        },
+        "extension": {
+          "deletedAt": null
+        }
+      },
+      "relationships": {
+        "start-node": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800BGEOVJ65I48R43"
+          }
+        },
+        "end-node": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800OTN96B3M38HC30"
+          }
+        }
+      }
+    },
+    {
+      "type": "relationship-records",
+      "id": "335800R2WFRM6VPCWI89|LEI|IS_DIRECTLY_CONSOLIDATED_BY|5|d61c55cfea6d10a1a171fd149bc8aa8a96a6be6aa8e80b7dbd64ce4a2fd7e337|",
+      "attributes": {
+        "validFrom": "2026-09-16T16:00:00Z",
+        "validTo": null,
+        "relationship": {
+          "startNode": {
+            "id": "335800R2WFRM6VPCWI89",
+            "type": "LEI"
+          },
+          "endNode": {
+            "id": "335800OTN96B3M38HC30",
+            "type": "LEI"
+          },
+          "type": "IS_DIRECTLY_CONSOLIDATED_BY",
+          "status": "ACTIVE",
+          "periods": [
+            {
+              "startDate": "2019-04-04T18:30:00Z",
+              "type": "RELATIONSHIP_PERIOD"
+            },
+            {
+              "startDate": "2024-03-31T18:30:00Z",
+              "endDate": "2025-03-30T18:30:00Z",
+              "type": "ACCOUNTING_PERIOD"
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2025-09-30T12:07:50Z",
+          "lastUpdateDate": "2026-09-15T11:48:40Z",
+          "status": "PUBLISHED",
+          "nextRenewalDate": "2027-11-09T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "corroborationDocuments": "ACCOUNTS_FILING",
+          "corroborationReference": null
+        },
+        "extension": {
+          "deletedAt": null
+        }
+      },
+      "relationships": {
+        "start-node": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800R2WFRM6VPCWI89"
+          }
+        },
+        "end-node": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800OTN96B3M38HC30"
+          }
+        }
+      }
+    },
+    {
+      "type": "relationship-records",
+      "id": "549300YN252N85IFEU88|LEI|IS_DIRECTLY_CONSOLIDATED_BY|8|477b128c01afb1f5276a30a2f13014a81d24748cf788ca9d71150d8944e0fbed|",
+      "attributes": {
+        "validFrom": "2026-11-29T00:00:00Z",
+        "validTo": null,
+        "relationship": {
+          "startNode": {
+            "id": "549300YN252N85IFEU88",
+            "type": "LEI"
+          },
+          "endNode": {
+            "id": "335800OTN96B3M38HC30",
+            "type": "LEI"
+          },
+          "type": "IS_DIRECTLY_CONSOLIDATED_BY",
+          "status": "ACTIVE",
+          "periods": [
+            {
+              "startDate": "2001-02-06T16:00:00Z",
+              "type": "RELATIONSHIP_PERIOD"
+            },
+            {
+              "startDate": "2023-04-01T00:00:00Z",
+              "endDate": "2024-03-31T00:00:00Z",
+              "type": "ACCOUNTING_PERIOD"
+            },
+            {
+              "startDate": "2022-03-31T16:00:00Z",
+              "endDate": "2023-03-30T16:00:00Z",
+              "type": "DOCUMENT_FILING_PERIOD"
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2017-07-31T11:54:57Z",
+          "lastUpdateDate": "2026-11-28T16:15:33Z",
+          "status": "LAPSED",
+          "nextRenewalDate": "2026-11-28T00:00:00Z",
+          "managingLou": "52990034RLKT0WSOAM90",
+          "corroborationLevel": "ENTITY_SUPPLIED_ONLY",
+          "corroborationDocuments": "SUPPORTING_DOCUMENTS",
+          "corroborationReference": "https://www.adanienterprises.com/-/media/Project/Enterprises/Investors/Investor-Downloads/Annual-Report/AEL-2023.pdf"
+        },
+        "extension": {
+          "deletedAt": null
+        }
+      },
+      "relationships": {
+        "start-node": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300YN252N85IFEU88"
+          }
+        },
+        "end-node": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800OTN96B3M38HC30"
+          }
+        }
+      }
+    },
+    {
+      "type": "relationship-records",
+      "id": "335800KJ9C5M4KG7WU36|LEI|IS_DIRECTLY_CONSOLIDATED_BY|5|e45281a49e154a4f586a6eca9d7b649af0d51ee2e3708d7ef19953bbd9742090|",
+      "attributes": {
+        "validFrom": "2026-11-18T16:00:00Z",
+        "validTo": null,
+        "relationship": {
+          "startNode": {
+            "id": "335800KJ9C5M4KG7WU36",
+            "type": "LEI"
+          },
+          "endNode": {
+            "id": "335800OTN96B3M38HC30",
+            "type": "LEI"
+          },
+          "type": "IS_DIRECTLY_CONSOLIDATED_BY",
+          "status": "ACTIVE",
+          "periods": [
+            {
+              "startDate": "2021-12-27T18:30:00Z",
+              "type": "RELATIONSHIP_PERIOD"
+            },
+            {
+              "startDate": "2025-03-31T18:30:00Z",
+              "endDate": "2026-03-30T18:30:00Z",
+              "type": "ACCOUNTING_PERIOD"
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2025-11-29T10:25:37Z",
+          "lastUpdateDate": "2026-11-17T08:41:07Z",
+          "status": "PUBLISHED",
+          "nextRenewalDate": "2028-01-14T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "corroborationDocuments": "ACCOUNTS_FILING",
+          "corroborationReference": null
+        },
+        "extension": {
+          "deletedAt": null
+        }
+      },
+      "relationships": {
+        "start-node": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800KJ9C5M4KG7WU36"
+          }
+        },
+        "end-node": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800OTN96B3M38HC30"
+          }
+        }
+      }
+    },
+    {
+      "type": "relationship-records",
+      "id": "335800U8VCZ4F1PSQ574|LEI|IS_DIRECTLY_CONSOLIDATED_BY|5|613a4da5284c2f143c17d4923f8b3a43644619899d5b6955c3a59a25dd699b15|",
+      "attributes": {
+        "validFrom": "2026-11-21T08:00:00Z",
+        "validTo": null,
+        "relationship": {
+          "startNode": {
+            "id": "335800U8VCZ4F1PSQ574",
+            "type": "LEI"
+          },
+          "endNode": {
+            "id": "335800OTN96B3M38HC30",
+            "type": "LEI"
+          },
+          "type": "IS_DIRECTLY_CONSOLIDATED_BY",
+          "status": "ACTIVE",
+          "periods": [
+            {
+              "startDate": "2021-12-26T18:30:00Z",
+              "type": "RELATIONSHIP_PERIOD"
+            },
+            {
+              "startDate": "2023-03-31T18:30:00Z",
+              "endDate": "2024-03-30T18:30:00Z",
+              "type": "ACCOUNTING_PERIOD"
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2025-12-03T11:48:59Z",
+          "lastUpdateDate": "2026-11-20T11:44:26Z",
+          "status": "PUBLISHED",
+          "nextRenewalDate": "2028-01-12T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "corroborationDocuments": "ACCOUNTS_FILING",
+          "corroborationReference": null
+        },
+        "extension": {
+          "deletedAt": null
+        }
+      },
+      "relationships": {
+        "start-node": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800U8VCZ4F1PSQ574"
+          }
+        },
+        "end-node": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800OTN96B3M38HC30"
+          }
+        }
+      }
+    },
+    {
+      "type": "relationship-records",
+      "id": "3358006NS2PLVFUL1N26|LEI|IS_DIRECTLY_CONSOLIDATED_BY|8|8371c38184aeab2663451171341086ccde808aabca2106cc032ff381fafda75c|",
+      "attributes": {
+        "validFrom": "2026-06-27T16:00:00Z",
+        "validTo": null,
+        "relationship": {
+          "startNode": {
+            "id": "3358006NS2PLVFUL1N26",
+            "type": "LEI"
+          },
+          "endNode": {
+            "id": "335800OTN96B3M38HC30",
+            "type": "LEI"
+          },
+          "type": "IS_DIRECTLY_CONSOLIDATED_BY",
+          "status": "ACTIVE",
+          "periods": [
+            {
+              "startDate": "2019-09-24T18:30:00Z",
+              "type": "RELATIONSHIP_PERIOD"
+            },
+            {
+              "startDate": "2025-03-31T18:30:00Z",
+              "endDate": "2026-03-30T18:30:00Z",
+              "type": "ACCOUNTING_PERIOD"
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2026-06-18T14:49:25Z",
+          "lastUpdateDate": "2026-06-18T14:49:25Z",
+          "status": "PUBLISHED",
+          "nextRenewalDate": "2027-08-07T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "corroborationDocuments": "ACCOUNTS_FILING",
+          "corroborationReference": null
+        },
+        "extension": {
+          "deletedAt": null
+        }
+      },
+      "relationships": {
+        "start-node": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358006NS2PLVFUL1N26"
+          }
+        },
+        "end-node": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800OTN96B3M38HC30"
+          }
+        }
+      }
+    }
+  ]
+}

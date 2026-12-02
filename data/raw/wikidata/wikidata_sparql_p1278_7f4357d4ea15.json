@@ -1,0 +1,42 @@
+{
+  "head": {
+    "vars": [
+      "item",
+      "lei"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "lei": {
+          "type": "literal",
+          "value": "335800WLOU3OFWFTMP43"
+        },
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1655008"
+        }
+      },
+      {
+        "lei": {
+          "type": "literal",
+          "value": "335800TYLGG93MM7PR89"
+        },
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q26989"
+        }
+      },
+      {
+        "lei": {
+          "type": "literal",
+          "value": "5493003UOETFYRONLG31"
+        },
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q908931"
+        }
+      }
+    ]
+  }
+}

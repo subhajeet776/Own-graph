@@ -1,0 +1,2693 @@
+[
+  {
+    "alias_id": "alias_00c032fffa0850fa",
+    "entity_id": "ent_222c20ea6cd55130",
+    "alias_name": "Infosys Austria GmbH",
+    "normalized_name": "infosys austria gmbh",
+    "alias_type": "LEGAL_NAME",
+    "language": "de",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_022ccca079a959f4",
+    "entity_id": "ent_fcd917c1faea5e0e",
+    "alias_name": "Infosys Germany Holding GmBH",
+    "normalized_name": "infosys germany holding gmbh",
+    "alias_type": "LEGAL_NAME",
+    "language": "de",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_024aebdec6c4508d",
+    "entity_id": "ent_4c9d698deed45d85",
+    "alias_name": "HCL SOFTWARE PRODUCTS LIMITED",
+    "normalized_name": "hcl software products limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_02a9efbe2ef053d5",
+    "entity_id": "ent_cc73780847e45706",
+    "alias_name": "MH NATURAL RESOURCES PRIVATE LIMITED",
+    "normalized_name": "mh natural resources private limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_051074f628895564",
+    "entity_id": "ent_6f385fd56dc45da9",
+    "alias_name": "RELIANCE INDUSTRIES (MIDDLE EAST) DMCC",
+    "normalized_name": "reliance industries (middle east) dmcc",
+    "alias_type": "OTHER_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_05134344ce875d08",
+    "entity_id": "ent_c9c22739eb545417",
+    "alias_name": "TATA AIG GENERAL INSURANCE COMPANY LIMITED",
+    "normalized_name": "tata aig general insurance company limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_07b848dc1ff55d09",
+    "entity_id": "ent_b4031cf760945eb1",
+    "alias_name": "DRONAGIRI PANJE EAST INFRA LIMITED",
+    "normalized_name": "dronagiri panje east infra limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_07fc15c38b7051cd",
+    "entity_id": "ent_417c53f729b6565b",
+    "alias_name": "ADANI PETROCHEMICALS LIMITED",
+    "normalized_name": "adani petrochemicals limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_0a47c9a4538c584f",
+    "entity_id": "ent_8ceae0596a915e00",
+    "alias_name": "HCL COMNET LIMITED",
+    "normalized_name": "hcl comnet limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_0ac13b5548235424",
+    "entity_id": "ent_02ef8b875c2f5f87",
+    "alias_name": "MUNDRA ALUMINIUM LIMITED",
+    "normalized_name": "mundra aluminium limited",
+    "alias_type": "OTHER_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_0c3f7315846951e9",
+    "entity_id": "ent_e7866859c96a568f",
+    "alias_name": "INFOSYS LIMITED",
+    "normalized_name": "infosys limited",
+    "alias_type": "OTHER_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_0c6a851332345458",
+    "entity_id": "ent_6a9eff69b0415ca7",
+    "alias_name": "Infosys Services (Thailand) Company Limited",
+    "normalized_name": "infosys services (thailand) company limited",
+    "alias_type": "OTHER_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_0cc1f91a699b568b",
+    "entity_id": "ent_f493a020ae6e5c99",
+    "alias_name": "INFOSYS BPM LIMITED",
+    "normalized_name": "infosys bpm limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_0ce0f03e942354b2",
+    "entity_id": "ent_46169c47f40c51d4",
+    "alias_name": "Tata Consultancy Services Canada Inc.",
+    "normalized_name": "tata consultancy services canada inc.",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_0eb10f2c049652cd",
+    "entity_id": "ent_519af9d6c5535272",
+    "alias_name": "TALABIRA (ODISHA) MINING LIMITED",
+    "normalized_name": "talabira (odisha) mining limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_0fce395feb2e55dc",
+    "entity_id": "ent_48d7dfb9c8735f75",
+    "alias_name": "TATA BUSINESS HUB LIMITED",
+    "normalized_name": "tata business hub limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_0fd82e5a87765d60",
+    "entity_id": "ent_a883928827115b55",
+    "alias_name": "ADANI NEW INDUSTRIES ONE LIMITED",
+    "normalized_name": "adani new industries one limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_10940b9d90ed566e",
+    "entity_id": "ent_ba433a3c13505eb7",
+    "alias_name": "MUMBAI INTERNATIONAL AIRPORT LIMITED",
+    "normalized_name": "mumbai international airport limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_111efdfc3ddf51cc",
+    "entity_id": "ent_97be49c5ba4d5050",
+    "alias_name": "Tata International AG",
+    "normalized_name": "tata international ag",
+    "alias_type": "LEGAL_NAME",
+    "language": "de",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_11938c8a94635ad2",
+    "entity_id": "ent_1f9a6a5902105cdf",
+    "alias_name": "AZHIYUR VENGALAM ROAD PRIVATE LIMITED",
+    "normalized_name": "azhiyur vengalam road private limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_125cd7a93b435aa8",
+    "entity_id": "ent_e6b3df453cd952ea",
+    "alias_name": "NAUYAAN SHIPYARD PRIVATE LIMITED",
+    "normalized_name": "nauyaan shipyard private limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_13c5eb5346195816",
+    "entity_id": "ent_c3c0f4372b235907",
+    "alias_name": "HCL TECHNOLOGIES LIMITED",
+    "normalized_name": "hcl technologies limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_16af7cc39fa15071",
+    "entity_id": "ent_31a28612ff525e6d",
+    "alias_name": "HCL Technologies (Bermuda) Limited",
+    "normalized_name": "hcl technologies (bermuda) limited",
+    "alias_type": "OTHER_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_18d06a491906546b",
+    "entity_id": "ent_57c07d34fc475da8",
+    "alias_name": "DRONAGIRI NAVGHAR SOUTH SECOND INFRA LIMITED",
+    "normalized_name": "dronagiri navghar south second infra limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_197e4b32e7d356a3",
+    "entity_id": "ent_8eae024e38e1507d",
+    "alias_name": "DRONAGIRI DONGRI WEST INFRA LIMITED",
+    "normalized_name": "dronagiri dongri west infra limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_1cf6c5c73d6755b7",
+    "entity_id": "ent_35c1ea6e8f165a7e",
+    "alias_name": "MAHINDRA AEROSTRUCTURES PRIVATE LIMITED",
+    "normalized_name": "mahindra aerostructures private limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_1ef063ca311554d2",
+    "entity_id": "ent_3675decc32a65b26",
+    "alias_name": "INFOSYS PUBLIC SERVICES, INC.",
+    "normalized_name": "infosys public services, inc.",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_1fae760bec48596d",
+    "entity_id": "ent_028ddf189e015819",
+    "alias_name": "ADANI BUNKERING LIMITED",
+    "normalized_name": "adani bunkering limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_20a9753eaa795b42",
+    "entity_id": "ent_f07aee87bb125483",
+    "alias_name": "MAHINDRA STEEL SERVICE CENTRE LIMITED",
+    "normalized_name": "mahindra steel service centre limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_212b0e08fef45f3e",
+    "entity_id": "ent_f359408bf4415f7a",
+    "alias_name": "MAHINDRA OVERSEAS INVESTMENT COMPANY (MAURITIUS) LTD",
+    "normalized_name": "mahindra overseas investment company (mauritius) ltd",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_22679cfb41845f39",
+    "entity_id": "ent_1b5af2acd81e5405",
+    "alias_name": "KURMITAR IRON ORE MINING LIMITED",
+    "normalized_name": "kurmitar iron ore mining limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_23ae6bf3a7665905",
+    "entity_id": "ent_31545089c7a75d90",
+    "alias_name": "INFOSYS NOVA HOLDINGS LLC",
+    "normalized_name": "infosys nova holdings llc",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_23b8468bfc495eea",
+    "entity_id": "ent_bb3605060c46583c",
+    "alias_name": "DRONAGIRI PAGOTE NORTH INFRA LIMITED",
+    "normalized_name": "dronagiri pagote north infra limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_24f55934f2d3523b",
+    "entity_id": "ent_cce7422404325346",
+    "alias_name": "Mahindra and Mahindra South Africa (Pty) Ltd",
+    "normalized_name": "mahindra and mahindra south africa (pty) ltd",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_250f4269f1ed5ee4",
+    "entity_id": "ent_f36a0e2089ea565a",
+    "alias_name": "DRONAGIRI PANJE SOUTH INFRA LIMITED",
+    "normalized_name": "dronagiri panje south infra limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_25f8d2553e96513d",
+    "entity_id": "ent_4e980a2721335bd3",
+    "alias_name": "RELIANCE RETAIL LIMITED",
+    "normalized_name": "reliance retail limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_2710d5ec4d4d5b90",
+    "entity_id": "ent_3202af236e0f5eae",
+    "alias_name": "MAHINDRA MANULIFE INVESTMENT MANAGEMENT PRIVATE LIMITED",
+    "normalized_name": "mahindra manulife investment management private limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_27263abef150564a",
+    "entity_id": "ent_e11834f7df9155bd",
+    "alias_name": "PARSA KENTE COLLIERIES LIMITED",
+    "normalized_name": "parsa kente collieries limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_299f7b25338e5981",
+    "entity_id": "ent_2e7083cb1ec0560a",
+    "alias_name": "TATA INTERNATIONAL LIMITED",
+    "normalized_name": "tata international limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_29f06b6098705dfd",
+    "entity_id": "ent_16eeb1c552785c92",
+    "alias_name": "TRIKAM PROPERTIES LLP",
+    "normalized_name": "trikam properties llp",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_2c8dd418998957dd",
+    "entity_id": "ent_d36bd440cecc5a9e",
+    "alias_name": "MAHINDRA AEROSPACE PRIVATE LIMITED",
+    "normalized_name": "mahindra aerospace private limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_2d4b5dad05c65a8d",
+    "entity_id": "ent_e98c18498be75f62",
+    "alias_name": "HCL TECHNOLOGIES ITALY S.P.A.",
+    "normalized_name": "hcl technologies italy s.p.a.",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_2d74474303c15b64",
+    "entity_id": "ent_c1bbc934c30c5d59",
+    "alias_name": "BILASPUR PATHRAPALI ROAD LIMITED",
+    "normalized_name": "bilaspur pathrapali road limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_2ea10cd58ef05820",
+    "entity_id": "ent_f774b11c0aad5c3c",
+    "alias_name": "SML ISUZU LIMITED",
+    "normalized_name": "sml isuzu limited",
+    "alias_type": "OTHER_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_2ef0a8593cc85ab6",
+    "entity_id": "ent_a4b08323fd695873",
+    "alias_name": "RELIANCE INDUSTRIES LIMITED",
+    "normalized_name": "reliance industries limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_2ef2e8ff6c875872",
+    "entity_id": "ent_84e4a0df971b5ad9",
+    "alias_name": "MAHINDRA AND MAHINDRA FINANCIAL SERVICES LIMITED",
+    "normalized_name": "mahindra and mahindra financial services limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_2f5094dc21045878",
+    "entity_id": "ent_213e87b56bf9577c",
+    "alias_name": "쌍용자동차(주)",
+    "normalized_name": "쌍용자동차(주)",
+    "alias_type": "LEGAL_NAME",
+    "language": "ko",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_3006e55d39495c7e",
+    "entity_id": "ent_f910e2df2bc65f0c",
+    "alias_name": "KALAMBOLI NORTH FIRST INFRA LIMITED",
+    "normalized_name": "kalamboli north first infra limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_3164cc1063ee58e2",
+    "entity_id": "ent_22fffa8cd4da5508",
+    "alias_name": "DRONAGIRI PANJE WEST INFRA LIMITED",
+    "normalized_name": "dronagiri panje west infra limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_31ffde9cf9a75b92",
+    "entity_id": "ent_1237ecb00d6d5475",
+    "alias_name": "Lodestone Management Consultants SRL",
+    "normalized_name": "lodestone management consultants srl",
+    "alias_type": "OTHER_NAME",
+    "language": "ro",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_32618f06d6b6582a",
+    "entity_id": "ent_b375a67d99f95869",
+    "alias_name": "KUTCH COPPER LIMITED",
+    "normalized_name": "kutch copper limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_3693f876af8b5f80",
+    "entity_id": "ent_9278c40a04985295",
+    "alias_name": "DEN NETWORKS LIMITED",
+    "normalized_name": "den networks limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_38234c8f18435cbc",
+    "entity_id": "ent_5e0155d5017a5d6b",
+    "alias_name": "DRONAGIRI NAVGHAR NORTH FIRST INFRA LIMITED",
+    "normalized_name": "dronagiri navghar north first infra limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_384f80979a5458fd",
+    "entity_id": "ent_18133224b63a55c0",
+    "alias_name": "DRONAGIRI PAGOTE EAST INFRA LIMITED",
+    "normalized_name": "dronagiri pagote east infra limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_3a672b46dd885784",
+    "entity_id": "ent_75f1fe9e89ab5d43",
+    "alias_name": "DRONAGIRI FUNDE NORTH INFRA LIMITED",
+    "normalized_name": "dronagiri funde north infra limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_3c369512337b5829",
+    "entity_id": "ent_7f9d82bc2b325f70",
+    "alias_name": "TRIL BENGALURU REAL ESTATE FIVE LIMITED",
+    "normalized_name": "tril bengaluru real estate five limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_3cb96221d46c5807",
+    "entity_id": "ent_bfaebe1c03b65586",
+    "alias_name": "DRONAGIRI NAVGHAR EAST INFRA LIMITED",
+    "normalized_name": "dronagiri navghar east infra limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_3d2d6ef21a5553d5",
+    "entity_id": "ent_fcb2486cc7e05d69",
+    "alias_name": "MAHINDRA LIFESPACE DEVELOPERS LIMITED",
+    "normalized_name": "mahindra lifespace developers limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_3ec1f44a8160523d",
+    "entity_id": "ent_77a6191d00555f87",
+    "alias_name": "HCL TECHNOLOGIES (AUSTRALIA) PTY LTD",
+    "normalized_name": "hcl technologies (australia) pty ltd",
+    "alias_type": "OTHER_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_3f66a24745405246",
+    "entity_id": "ent_32aadf2fb5ee54ce",
+    "alias_name": "GARE PALMA II COLLIERIES LIMITED",
+    "normalized_name": "gare palma ii collieries limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_3f8e178976685051",
+    "entity_id": "ent_760be83f4fb85b1c",
+    "alias_name": "RELIANCE CONSUMER PRODUCTS LIMITED",
+    "normalized_name": "reliance consumer products limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_3fe6b67d5fc8552b",
+    "entity_id": "ent_502b4a16c6005953",
+    "alias_name": "DRONAGIRI DONGRI EAST INFRA LIMITED",
+    "normalized_name": "dronagiri dongri east infra limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_4167ccbd6f0f5443",
+    "entity_id": "ent_51fe28c96fdd5fdd",
+    "alias_name": "Infosys Americas Inc.",
+    "normalized_name": "infosys americas inc.",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_41700ee2ccc253d3",
+    "entity_id": "ent_213e87b56bf9577c",
+    "alias_name": "SSANGYONG MOTOR COMPANY",
+    "normalized_name": "ssangyong motor company",
+    "alias_type": "OTHER_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_41b0a04f73445393",
+    "entity_id": "ent_480ec56fe61c5393",
+    "alias_name": "HCL TECHNOLOGIES COSTA RICA SOCIEDAD DE RESPONSABILIDAD LIMITADA",
+    "normalized_name": "hcl technologies costa rica sociedad de responsabilidad limitada",
+    "alias_type": "LEGAL_NAME",
+    "language": "es",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_41d82cde14a85ba7",
+    "entity_id": "ent_ea397289014a504d",
+    "alias_name": "NBS INTERNATIONAL LIMITED",
+    "normalized_name": "nbs international limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_41fd16830de153dd",
+    "entity_id": "ent_1237ecb00d6d5475",
+    "alias_name": "INFOSYS ROMANIA S.R.L.",
+    "normalized_name": "infosys romania s.r.l.",
+    "alias_type": "LEGAL_NAME",
+    "language": "ro",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_423f042d308d58ee",
+    "entity_id": "ent_58f33bd4daec56ff",
+    "alias_name": "KUTCH COPPER TUBES LIMITED",
+    "normalized_name": "kutch copper tubes limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_43572b55ef40542b",
+    "entity_id": "ent_ce63e82ef714516d",
+    "alias_name": "Infosys Tecnologia Do Brasil Ltda.",
+    "normalized_name": "infosys tecnologia do brasil ltda.",
+    "alias_type": "OTHER_NAME",
+    "language": "pt",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_4385b08687ae5cb5",
+    "entity_id": "ent_a01e9fad13dc5494",
+    "alias_name": "TATA ASSET MANAGEMENT PRIVATE LIMITED",
+    "normalized_name": "tata asset management private limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_43a314795b33519b",
+    "entity_id": "ent_e6c6d6ef38b95ad0",
+    "alias_name": "ADANI AIRPORT HOLDINGS LIMITED",
+    "normalized_name": "adani airport holdings limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_43b0452ff2b15d39",
+    "entity_id": "ent_7c5bf7665d4d5afc",
+    "alias_name": "GODREJ PROPERTIES LIMITED",
+    "normalized_name": "godrej properties limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_44a6fb91383f5b4c",
+    "entity_id": "ent_21f62155aa3e5ebe",
+    "alias_name": "RELIANCE 4IR REALTY DEVELOPMENT LIMITED",
+    "normalized_name": "reliance 4ir realty development limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_478ed6587ee653c0",
+    "entity_id": "ent_222c20ea6cd55130",
+    "alias_name": "Lodestone Management Consultants Gmbh",
+    "normalized_name": "lodestone management consultants gmbh",
+    "alias_type": "OTHER_NAME",
+    "language": "de",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_47b191346c855c8f",
+    "entity_id": "ent_6f385fd56dc45da9",
+    "alias_name": "ريلاينس إندستريز (ميدل إيست) م.د.م.س",
+    "normalized_name": "ريلاينس إندستريز (ميدل إيست) م.د.م.س",
+    "alias_type": "OTHER_NAME",
+    "language": "ar",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_47e7f21d43ce58a2",
+    "entity_id": "ent_48aa4e5e9e4657c1",
+    "alias_name": "MAHINDRA AND MAHINDRA LIMITED",
+    "normalized_name": "mahindra and mahindra limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_4811e8deea555c44",
+    "entity_id": "ent_e27708801ba757be",
+    "alias_name": "ADANI CEMENT INDUSTRIES LIMITED",
+    "normalized_name": "adani cement industries limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_48222c000cfa5032",
+    "entity_id": "ent_9c2ddf89b5b25794",
+    "alias_name": "SANKALP SEMICONDUCTOR PRIVATE LIMITED",
+    "normalized_name": "sankalp semiconductor private limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_48a1ade78ab35c99",
+    "entity_id": "ent_dbf024f025e253f6",
+    "alias_name": "Infosys Technologies (China) Co. Ltd.",
+    "normalized_name": "infosys technologies (china) co. ltd.",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_4951d8d578e05db9",
+    "entity_id": "ent_0dbe45af6bdb5175",
+    "alias_name": "Infosys Technologies (Shanghai) Co. Limited",
+    "normalized_name": "infosys technologies (shanghai) co. limited",
+    "alias_type": "OTHER_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_495e4af70b8b54ac",
+    "entity_id": "ent_6d6c409937cc56b8",
+    "alias_name": "TATA ELECTRONICS PRIVATE LIMITED",
+    "normalized_name": "tata electronics private limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_4962a4e470a65fe3",
+    "entity_id": "ent_b6d72012e4605f60",
+    "alias_name": "Infosys Consulting Holding AG",
+    "normalized_name": "infosys consulting holding ag",
+    "alias_type": "LEGAL_NAME",
+    "language": "fr",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_4a8a13876a0257a2",
+    "entity_id": "ent_c2e9e8c128d751b1",
+    "alias_name": "ITC FIBRE INNOVATIONS LIMITED",
+    "normalized_name": "itc fibre innovations limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_4a9258d935bf5115",
+    "entity_id": "ent_1b5af2acd81e5405",
+    "alias_name": "KURMITAR IRON ORE MINING PRIVATE LIMITED",
+    "normalized_name": "kurmitar iron ore mining private limited",
+    "alias_type": "OTHER_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_4af90bcdc41f59ab",
+    "entity_id": "ent_519af9d6c5535272",
+    "alias_name": "TALABIRA (ODISHA) MINING PRIVATE LIMITED",
+    "normalized_name": "talabira (odisha) mining private limited",
+    "alias_type": "OTHER_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_4b41ace3033c57ff",
+    "entity_id": "ent_d350710d17045e09",
+    "alias_name": "DRONAGIRI PAGOTE NORTH SECOND INFRA LIMITED",
+    "normalized_name": "dronagiri pagote north second infra limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_4bde382bd43053a6",
+    "entity_id": "ent_4a255d89b0bc55d9",
+    "alias_name": "LUCKNOW INTERNATIONAL AIRPORT LIMITED",
+    "normalized_name": "lucknow international airport limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_4c258f2568305a5a",
+    "entity_id": "ent_60537d0088325d40",
+    "alias_name": "MAHINDRA FRUITS PRIVATE LIMITED",
+    "normalized_name": "mahindra fruits private limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_4c2843218b475148",
+    "entity_id": "ent_5344353835595ed7",
+    "alias_name": "RUSSELL CREDIT LIMITED",
+    "normalized_name": "russell credit limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_4ce8eaf9acb65549",
+    "entity_id": "ent_584fc457d0215222",
+    "alias_name": "RELIANCE COMMERCIAL DEALERS LIMITED",
+    "normalized_name": "reliance commercial dealers limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_4f3efadfedfc50e9",
+    "entity_id": "ent_bcfa1c718efd59c0",
+    "alias_name": "KALAMBOLI SOUTH FIRST INFRA LIMITED",
+    "normalized_name": "kalamboli south first infra limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_4fb508a20fa45440",
+    "entity_id": "ent_7ada08faa8315bc7",
+    "alias_name": "RELIANCE CONTENT DISTRIBUTION LIMITED",
+    "normalized_name": "reliance content distribution limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_4fdb237dc8a05ee2",
+    "entity_id": "ent_1d8cfdf6b8f252f7",
+    "alias_name": "ADANI AGRI FRESH LIMITED",
+    "normalized_name": "adani agri fresh limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_5248af02a0485af1",
+    "entity_id": "ent_b6d72012e4605f60",
+    "alias_name": "Lodestone Holding AG",
+    "normalized_name": "lodestone holding ag",
+    "alias_type": "OTHER_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_53eb2e792f265008",
+    "entity_id": "ent_77a6191d00555f87",
+    "alias_name": "HCL AUSTRALIA SERVICES PTY. LIMITED",
+    "normalized_name": "hcl australia services pty. limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_549b42e7776f52d1",
+    "entity_id": "ent_e6426608a0b75a0f",
+    "alias_name": "DRONAGIRI NAVGHAR SOUTH INFRA LIMITED",
+    "normalized_name": "dronagiri navghar south infra limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_54e583d6a7135c26",
+    "entity_id": "ent_c140a50fec0356f3",
+    "alias_name": "AGNEYA SYSTEMS LIMITED",
+    "normalized_name": "agneya systems limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_5524084bd17b596b",
+    "entity_id": "ent_b2d33a19843159af",
+    "alias_name": "RELIANCE CORPORATE IT PARK LIMITED",
+    "normalized_name": "reliance corporate it park limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_57c0c03cfdfa5d3f",
+    "entity_id": "ent_e874645de1e455f3",
+    "alias_name": "TATA INVESTMENT CORPORATION LTD",
+    "normalized_name": "tata investment corporation ltd",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_5bf9b88a869c5975",
+    "entity_id": "ent_969cb3e2cecd527a",
+    "alias_name": "DRONAGIRI DONGRI SOUTH INFRA LIMITED",
+    "normalized_name": "dronagiri dongri south infra limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_5c6cf0839e415d09",
+    "entity_id": "ent_7682c98e212857c0",
+    "alias_name": "HYPERVAULT AI DATA CENTER LIMITED",
+    "normalized_name": "hypervault ai data center limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_5ed3d2bb56a25862",
+    "entity_id": "ent_7933bbb0564759c1",
+    "alias_name": "RELIANCE NEW ENERGY LIMITED",
+    "normalized_name": "reliance new energy limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_5fa3c4ab10e15ca8",
+    "entity_id": "ent_01581067a8f853c7",
+    "alias_name": "HATHWAY CABLE AND DATACOM LIMITED",
+    "normalized_name": "hathway cable and datacom limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_60311dc3a3895742",
+    "entity_id": "ent_5158f42f2f495075",
+    "alias_name": "RELIANCE CLOTHING INDIA PRIVATE LIMITED",
+    "normalized_name": "reliance clothing india private limited",
+    "alias_type": "OTHER_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_6033503cabaf530e",
+    "entity_id": "ent_b6d72012e4605f60",
+    "alias_name": "Lodestone Management Consultants Ltd",
+    "normalized_name": "lodestone management consultants ltd",
+    "alias_type": "OTHER_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_614b2a1bc4cb5515",
+    "entity_id": "ent_05f5f70a87045e58",
+    "alias_name": "BAJAJ FINANCE LIMITED",
+    "normalized_name": "bajaj finance limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_625899d4d00d53ce",
+    "entity_id": "ent_c2acc54f21825c60",
+    "alias_name": "MAHINDRA MSTC RECYCLING PRIVATE LIMITED",
+    "normalized_name": "mahindra mstc recycling private limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_63426b96e5c75a49",
+    "entity_id": "ent_4e38dcf8931158ba",
+    "alias_name": "RELIANCE BRANDS LIMITED",
+    "normalized_name": "reliance brands limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_63abee52835058ed",
+    "entity_id": "ent_a4e34a2135335e7a",
+    "alias_name": "RELIANCE STRATEGIC BUSINESS VENTURES LIMITED",
+    "normalized_name": "reliance strategic business ventures limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_6428f03a08ce5fb1",
+    "entity_id": "ent_be87eb36f25a5a03",
+    "alias_name": "MAHINDRA EPC IRRIGATION LIMITED",
+    "normalized_name": "mahindra epc irrigation limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_66c1829dd4ee59e0",
+    "entity_id": "ent_5c2136b81b735d73",
+    "alias_name": "INFOSYS LIMITED",
+    "normalized_name": "infosys limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_6790183c70d2528f",
+    "entity_id": "ent_800515c672205e00",
+    "alias_name": "NANASA PIDGAON ROAD PRIVATE LIMITED",
+    "normalized_name": "nanasa pidgaon road private limited",
+    "alias_type": "OTHER_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_68f3b48f92655570",
+    "entity_id": "ent_3f3d012f0f61546b",
+    "alias_name": "ULWE WATERFRONT NORTH INFRA LIMITED",
+    "normalized_name": "ulwe waterfront north infra limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_6ab6b78e72c357ea",
+    "entity_id": "ent_58bbe3442489591e",
+    "alias_name": "HCL TECHNOLOGIES HOLDING UK LIMITED",
+    "normalized_name": "hcl technologies holding uk limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_6ab8a19dfebe594c",
+    "entity_id": "ent_75f459193b0353ce",
+    "alias_name": "TATA CONSULTANCY SERVICES LIMITED",
+    "normalized_name": "tata consultancy services limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_6bdb6487f25e5732",
+    "entity_id": "ent_1ad3d5ee6cca5b66",
+    "alias_name": "ULWE WATERFRONT EAST INFRA LIMITED",
+    "normalized_name": "ulwe waterfront east infra limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_6c867fb2d07059a4",
+    "entity_id": "ent_e6b2084fd9d250ca",
+    "alias_name": "JIO PLATFORMS LIMITED",
+    "normalized_name": "jio platforms limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_6daebd98b9795d5c",
+    "entity_id": "ent_12844b3222b75ca6",
+    "alias_name": "MAHANADI MINES AND MINERALS LIMITED",
+    "normalized_name": "mahanadi mines and minerals limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_6f4edef5a710518d",
+    "entity_id": "ent_79aeb7eeea825deb",
+    "alias_name": "ULWE WATERFRONT SOUTH INFRA LIMITED",
+    "normalized_name": "ulwe waterfront south infra limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_7019a4e69a195f11",
+    "entity_id": "ent_ea101a7292c45557",
+    "alias_name": "BENGAL TECH PARK LIMITED",
+    "normalized_name": "bengal tech park limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_7168b4dc3879570b",
+    "entity_id": "ent_664d149b11fd500d",
+    "alias_name": "TATA CAPITAL LIMITED",
+    "normalized_name": "tata capital limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_7199fa738c5e58f0",
+    "entity_id": "ent_3547b285ffa45fe1",
+    "alias_name": "Инфосис Лимитид България",
+    "normalized_name": "инфосис лимитид българия",
+    "alias_type": "LEGAL_NAME",
+    "language": "bg",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_719addf9047c5d68",
+    "entity_id": "ent_c68d13a66cda59e9",
+    "alias_name": "HCL COMNET SYSTEMS & SERVICES LIMITED",
+    "normalized_name": "hcl comnet systems & services limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_72821604ea12521c",
+    "entity_id": "ent_98a405073eea586f",
+    "alias_name": "TATA CONSULTING ENGINEERS LIMITED",
+    "normalized_name": "tata consulting engineers limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_72e4c10b08a358d9",
+    "entity_id": "ent_fd26a67daf9558d4",
+    "alias_name": "EDGEVERVE SYSTEMS LIMITED",
+    "normalized_name": "edgeverve systems limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_75c9d082e6ab5c1e",
+    "entity_id": "ent_c123251bd3dc5bfc",
+    "alias_name": "MUNDRA SYNENERGY LIMITED",
+    "normalized_name": "mundra synenergy limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_775555037b1a514b",
+    "entity_id": "ent_9f59e4d13fdf5934",
+    "alias_name": "TATA AUTOCOMP SYSTEMS LIMITED",
+    "normalized_name": "tata autocomp systems limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_779c34d00ee55a9e",
+    "entity_id": "ent_4b086e6394e35f94",
+    "alias_name": "IMPETIS BIOSCIENCES LIMITED",
+    "normalized_name": "impetis biosciences limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_78292a4d38075919",
+    "entity_id": "ent_3e630d51c2125932",
+    "alias_name": "RELIANCE VENTURES LIMITED",
+    "normalized_name": "reliance ventures limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_790b332f0e7c5a6f",
+    "entity_id": "ent_09df17ce67c0552a",
+    "alias_name": "HARDOI UNNAO ROAD PRIVATE LIMITED",
+    "normalized_name": "hardoi unnao road private limited",
+    "alias_type": "OTHER_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_795b5028874f52de",
+    "entity_id": "ent_b5c6ec0ea60e5b98",
+    "alias_name": "WONGDOODY, INC.",
+    "normalized_name": "wongdoody, inc.",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_7aba66006f0a5a06",
+    "entity_id": "ent_e07867b6810c5912",
+    "alias_name": "MAHINDRA HOLIDAYS & RESORTS INDIA LIMITED",
+    "normalized_name": "mahindra holidays & resorts india limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_7c460b3ea6ba53f6",
+    "entity_id": "ent_5517a37dc603561d",
+    "alias_name": "TATA CONSULTANCY SERVICES DE MEXICO SA DE CV",
+    "normalized_name": "tata consultancy services de mexico sa de cv",
+    "alias_type": "LEGAL_NAME",
+    "language": "es",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_7cc89a691eea59e0",
+    "entity_id": "ent_31a28612ff525e6d",
+    "alias_name": "HCL Technologies Limited",
+    "normalized_name": "hcl technologies limited",
+    "alias_type": "OTHER_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_7ce042a8ff06598d",
+    "entity_id": "ent_8bf365f4d2d65b64",
+    "alias_name": "DRONAGIRI NAVGHAR WEST INFRA LIMITED",
+    "normalized_name": "dronagiri navghar west infra limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_7ce3ade62b9f59a0",
+    "entity_id": "ent_dc30cf99ee40549f",
+    "alias_name": "ADANI NEW INDUSTRIES LIMITED",
+    "normalized_name": "adani new industries limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_7d4ebdf034675c76",
+    "entity_id": "ent_c856bd25fdb25e4f",
+    "alias_name": "DRONAGIRI PAGOTE WEST INFRA LIMITED",
+    "normalized_name": "dronagiri pagote west infra limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_7db5e91ab50651ee",
+    "entity_id": "ent_7b90222ef5115ba7",
+    "alias_name": "AHMEDABAD INTERNATIONAL AIRPORT LIMITED",
+    "normalized_name": "ahmedabad international airport limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_7ec34592e8cb5492",
+    "entity_id": "ent_e7866859c96a568f",
+    "alias_name": "انفوسيس ليتمتد ش ش و",
+    "normalized_name": "انفوسيس ليتمتد ش ش و",
+    "alias_type": "LEGAL_NAME",
+    "language": "ar",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_7f08220717315278",
+    "entity_id": "ent_0fc5bb2c43215eea",
+    "alias_name": "ADANI GLOBAL PTE. LTD.",
+    "normalized_name": "adani global pte. ltd.",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_7fd4d4a299ff578f",
+    "entity_id": "ent_a2f5e46ac65052f6",
+    "alias_name": "RAIGARH NATURAL RESOURCES LIMITED",
+    "normalized_name": "raigarh natural resources limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_823b17faf4885681",
+    "entity_id": "ent_602897d938745fc9",
+    "alias_name": "MUNDRA SOLAR PV LIMITED",
+    "normalized_name": "mundra solar pv limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_8290b70163c15500",
+    "entity_id": "ent_3bc728aa2ab95137",
+    "alias_name": "MAHINDRA FIRST CHOICE WHEELS LIMITED",
+    "normalized_name": "mahindra first choice wheels limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_82eca2a306cf52d5",
+    "entity_id": "ent_22b7d0fa69e453a8",
+    "alias_name": "DRONAGIRI NAVGHAR NORTH INFRA LIMITED",
+    "normalized_name": "dronagiri navghar north infra limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_8424d1b112ac56db",
+    "entity_id": "ent_28d594fca3ce500e",
+    "alias_name": "RELIANCE ETHANE PIPELINE LIMITED",
+    "normalized_name": "reliance ethane pipeline limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_85258998b14f5046",
+    "entity_id": "ent_7cf89b7c26aa527c",
+    "alias_name": "MAHINDRA AGRI SOLUTIONS LIMITED",
+    "normalized_name": "mahindra agri solutions limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_858a9dcff6ea5826",
+    "entity_id": "ent_0d3114aa13a4562d",
+    "alias_name": "DRONAGIRI NAVGHAR SOUTH FIRST INFRA LIMITED",
+    "normalized_name": "dronagiri navghar south first infra limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_85e8007754595720",
+    "entity_id": "ent_a2250cc6f30c53fc",
+    "alias_name": "RELIANCE PROJECTS & PROPERTY MANAGEMENT SERVICES LIMITED",
+    "normalized_name": "reliance projects & property management services limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_873493fcc7775557",
+    "entity_id": "ent_9e2b5aa3b9075471",
+    "alias_name": "ADANI ROAD O&M LIMITED",
+    "normalized_name": "adani road o&m limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_8743b9ebd68e56dd",
+    "entity_id": "ent_eeef0047908c5fde",
+    "alias_name": "MP NATURAL RESOURCES PRIVATE LIMITED",
+    "normalized_name": "mp natural resources private limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_874571407d8958be",
+    "entity_id": "ent_efa54454440f5bd5",
+    "alias_name": "MAHINDRA HOLDINGS LIMITED",
+    "normalized_name": "mahindra holdings limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_882954048153554b",
+    "entity_id": "ent_d83e6c8987535b50",
+    "alias_name": "ULWE WATERFRONT WEST INFRA LIMITED",
+    "normalized_name": "ulwe waterfront west infra limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_88f821d4f8b153fa",
+    "entity_id": "ent_98264472c6c25021",
+    "alias_name": "BRISTLECONE INDIA LIMITED",
+    "normalized_name": "bristlecone india limited",
+    "alias_type": "OTHER_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_8a78c4ceec3c580d",
+    "entity_id": "ent_9f27f1a7e0295cc4",
+    "alias_name": "Infosys Technologies, S. de R.L. de C.V.",
+    "normalized_name": "infosys technologies, s. de r.l. de c.v.",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_8ab924fc70ef5fae",
+    "entity_id": "ent_0f2c8b9142015a08",
+    "alias_name": "ADANI ENTERPRISES LIMITED",
+    "normalized_name": "adani enterprises limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_8be4c3f01cc155a9",
+    "entity_id": "ent_38b789d558bd5b61",
+    "alias_name": "Tata Consultancy Services Limited",
+    "normalized_name": "tata consultancy services limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_8beb008da49f517f",
+    "entity_id": "ent_c37f11ed4781522b",
+    "alias_name": "TATA DIGITAL PRIVATE LIMITED",
+    "normalized_name": "tata digital private limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_8c679cf6c9a65b21",
+    "entity_id": "ent_c7550b33fae959a9",
+    "alias_name": "MAHINDRA AUTO STEEL PRIVATE LIMITED",
+    "normalized_name": "mahindra auto steel private limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_8fe3885efe445fc0",
+    "entity_id": "ent_51db0a4f76395bb5",
+    "alias_name": "E2E INFOWARE PTE LTD",
+    "normalized_name": "e2e infoware pte ltd",
+    "alias_type": "OTHER_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_9005e42666fb5d2b",
+    "entity_id": "ent_98264472c6c25021",
+    "alias_name": "BRISTLECONE INDIA PRIVATE LIMITED",
+    "normalized_name": "bristlecone india private limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_915a850dd8035543",
+    "entity_id": "ent_27735429f7e459b3",
+    "alias_name": "ASTERIA AEROSPACE LIMITED",
+    "normalized_name": "asteria aerospace limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_9470b0e406df5eeb",
+    "entity_id": "ent_d973159b4fcd5c6f",
+    "alias_name": "GOLD FLAKE CORPORATION LIMITED",
+    "normalized_name": "gold flake corporation limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_9512cbf472cd55a3",
+    "entity_id": "ent_6a4e897afdde55e4",
+    "alias_name": "MARVEL SOLREN PRIVATE LIMITED",
+    "normalized_name": "marvel solren private limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_9592b5279ce35618",
+    "entity_id": "ent_47b24382817a596a",
+    "alias_name": "TATA MEDICAL AND DIAGNOSTICS LIMITED",
+    "normalized_name": "tata medical and diagnostics limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_95daef87bb5352d9",
+    "entity_id": "ent_0ec454ce06695b4b",
+    "alias_name": "MAHINDRA INTERTRADE LIMITED",
+    "normalized_name": "mahindra intertrade limited",
+    "alias_type": "OTHER_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_96320a9ed2255c61",
+    "entity_id": "ent_087cc16386be5ed2",
+    "alias_name": "MAHINDRA ELECTRIC AUTOMOBILE LIMITED",
+    "normalized_name": "mahindra electric automobile limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_967c784a43995e64",
+    "entity_id": "ent_aaa5649f40cf59f1",
+    "alias_name": "ULWE NORTH INFRA LIMITED",
+    "normalized_name": "ulwe north infra limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_9714ae4028635d78",
+    "entity_id": "ent_e1708e62d2f15a4b",
+    "alias_name": "BUDAUN HARDOI ROAD PRIVATE LIMITED",
+    "normalized_name": "budaun hardoi road private limited",
+    "alias_type": "OTHER_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_97cc0f26f1fd554b",
+    "entity_id": "ent_18f9c7529f13524d",
+    "alias_name": "PRAYAGRAJ WATER LIMITED",
+    "normalized_name": "prayagraj water limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_984e16ab55605afc",
+    "entity_id": "ent_51db0a4f76395bb5",
+    "alias_name": "Infosys Consulting Pte. Ltd.",
+    "normalized_name": "infosys consulting pte. ltd.",
+    "alias_type": "OTHER_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_99b9ab928d395606",
+    "entity_id": "ent_5526eba2780650a1",
+    "alias_name": "DRONAGIRI BOKADVIRA EAST INFRA LIMITED",
+    "normalized_name": "dronagiri bokadvira east infra limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_9b85f4ee9b7c5528",
+    "entity_id": "ent_b266794ce1875030",
+    "alias_name": "AGRATAS ENERGY STORAGE SOLUTIONS PRIVATE LIMITED",
+    "normalized_name": "agratas energy storage solutions private limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_9c2000df1d2258dd",
+    "entity_id": "ent_505af7341f1f5e9b",
+    "alias_name": "HCL TECHNOLOGIES MEXICO S DE RL DE CV",
+    "normalized_name": "hcl technologies mexico s de rl de cv",
+    "alias_type": "LEGAL_NAME",
+    "language": "es",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_9db7c60d6f0d5bd9",
+    "entity_id": "ent_1c57c1396a6355c5",
+    "alias_name": "TATA COMMUNICATIONS LIMITED",
+    "normalized_name": "tata communications limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_9e25024197145f8c",
+    "entity_id": "ent_ac32738ceb805f07",
+    "alias_name": "JIO INSURANCE BROKING LIMITED",
+    "normalized_name": "jio insurance broking limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_9f7aff184fb35425",
+    "entity_id": "ent_4429de3c4c435100",
+    "alias_name": "TATA ADVANCED SYSTEMS LIMITED",
+    "normalized_name": "tata advanced systems limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_a035dc08249e553f",
+    "entity_id": "ent_3547b285ffa45fe1",
+    "alias_name": "Infosys Limited Bulgaria EOOD",
+    "normalized_name": "infosys limited bulgaria eood",
+    "alias_type": "TRANSLITERATED_NAME",
+    "language": "bg",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_a158a6eb2234571f",
+    "entity_id": "ent_5d9905b0cea05f80",
+    "alias_name": "TATA SONS & CONSULTANCY SERVICES EMPLOYEES WELFARE TRUST",
+    "normalized_name": "tata sons & consultancy services employees welfare trust",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_a22ba75be48b5ef8",
+    "entity_id": "ent_26c53c9b215c51ef",
+    "alias_name": "RAJASTHAN COLLIERIES LIMITED",
+    "normalized_name": "rajasthan collieries limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_a310998c5d7b5427",
+    "entity_id": "ent_02ef8b875c2f5f87",
+    "alias_name": "KALINGA ALUMINA LIMITED",
+    "normalized_name": "kalinga alumina limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_a4a775540e02559a",
+    "entity_id": "ent_1b27dfd5e4a45911",
+    "alias_name": "MAHINDRA LOGISTICS LIMITED",
+    "normalized_name": "mahindra logistics limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_a5c18390bbbd5dda",
+    "entity_id": "ent_73770a1b83fc5f82",
+    "alias_name": "MLL EXPRESS SERVICES PRIVATE LIMITED",
+    "normalized_name": "mll express services private limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_a97a2ac734835d6d",
+    "entity_id": "ent_c516f33230d250ee",
+    "alias_name": "HCL AMERICA INC.",
+    "normalized_name": "hcl america inc.",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_aa0e839665c85865",
+    "entity_id": "ent_983b7c3907775861",
+    "alias_name": "INFOSYS LUXEMBOURG S.À R.L.",
+    "normalized_name": "infosys luxembourg s.à r.l.",
+    "alias_type": "LEGAL_NAME",
+    "language": "fr",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_ab6e37301fb0533e",
+    "entity_id": "ent_3baf729017775683",
+    "alias_name": "BAJAJ FINSERV LIMITED",
+    "normalized_name": "bajaj finserv limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_acafd34bdde95fdd",
+    "entity_id": "ent_4e71126bba9e5f1d",
+    "alias_name": "MAHINDRA INTEGRATED BUSINESS SOLUTIONS PRIVATE LIMITED",
+    "normalized_name": "mahindra integrated business solutions private limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_adacf0d44f515985",
+    "entity_id": "ent_fc44fdcbaf2b53c9",
+    "alias_name": "MANGALURU INTERNATIONAL AIRPORT LIMITED",
+    "normalized_name": "mangaluru international airport limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_ae9765449d85516c",
+    "entity_id": "ent_0dbe45af6bdb5175",
+    "alias_name": "Infosys Technologies (Shanghai) Co. Ltd.",
+    "normalized_name": "infosys technologies (shanghai) co. ltd.",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_af0fedf6d3c65f59",
+    "entity_id": "ent_9c6b6ead4aab53b5",
+    "alias_name": "ADANI COMMODITIES LLP",
+    "normalized_name": "adani commodities llp",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_af502c1f61825adc",
+    "entity_id": "ent_cdf33a7f1ce2537d",
+    "alias_name": "DRONAGIRI FUNDE SOUTH INFRA LIMITED",
+    "normalized_name": "dronagiri funde south infra limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_b015b105edd251c3",
+    "entity_id": "ent_df39054bb2745b51",
+    "alias_name": "RELIANCE POLYESTER LIMITED",
+    "normalized_name": "reliance polyester limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_b0515abf9e935522",
+    "entity_id": "ent_5bfd989f8b4e5d9c",
+    "alias_name": "RELIANCE SIBUR ELASTOMERS PRIVATE LIMITED",
+    "normalized_name": "reliance sibur elastomers private limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_b0542cdca9145630",
+    "entity_id": "ent_42521bc95a11538a",
+    "alias_name": "DRONAGIRI DONGRI NORTH INFRA LIMITED",
+    "normalized_name": "dronagiri dongri north infra limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_b06b8b55bf635975",
+    "entity_id": "ent_4b0da58f683a5044",
+    "alias_name": "UNNAO PRAYAGRAJ ROAD LIMITED",
+    "normalized_name": "unnao prayagraj road limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_b0a22caad2915e28",
+    "entity_id": "ent_13516961d1ec5853",
+    "alias_name": "DRONAGIRI BOKADVIRA SOUTH INFRA LIMITED",
+    "normalized_name": "dronagiri bokadvira south infra limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_b21255fc766c5e72",
+    "entity_id": "ent_7c58b71c36b25911",
+    "alias_name": "KARKINOS HEALTHCARE PRIVATE LIMITED",
+    "normalized_name": "karkinos healthcare private limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_b220407764725c6e",
+    "entity_id": "ent_cce7422404325346",
+    "alias_name": "Mahindra SA",
+    "normalized_name": "mahindra sa",
+    "alias_type": "OTHER_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_b315ac641b8c57ef",
+    "entity_id": "ent_b9a7cb4afa9d5f01",
+    "alias_name": "ALPHA DESIGN TECHNOLOGIES PRIVATE LIMITED",
+    "normalized_name": "alpha design technologies private limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_b3fc2856786f56a8",
+    "entity_id": "ent_c63407cb1f7b5ca6",
+    "alias_name": "SAAVN MEDIA LIMITED",
+    "normalized_name": "saavn media limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_b48977a755575e61",
+    "entity_id": "ent_c0b8f63440375e07",
+    "alias_name": "ITC LIMITED",
+    "normalized_name": "itc limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_b4d529e757c85586",
+    "entity_id": "ent_9b04d2e594585c5c",
+    "alias_name": "MAHINDRA DEFENCE SYSTEMS LIMITED",
+    "normalized_name": "mahindra defence systems limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_b5df6061629c5e5f",
+    "entity_id": "ent_31a28612ff525e6d",
+    "alias_name": "HCL Bermuda Limited",
+    "normalized_name": "hcl bermuda limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_b71457308c7b55db",
+    "entity_id": "ent_ff7acf4fa7a85909",
+    "alias_name": "TATA SONS PRIVATE LIMITED",
+    "normalized_name": "tata sons private limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_b836149ee0c351cf",
+    "entity_id": "ent_bbd8b53104425169",
+    "alias_name": "ADANI TRADECOM LIMITED",
+    "normalized_name": "adani tradecom limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_b86a3d7d409b51b1",
+    "entity_id": "ent_2f8de2d402755cab",
+    "alias_name": "HCL Technologies Germany GmbH",
+    "normalized_name": "hcl technologies germany gmbh",
+    "alias_type": "LEGAL_NAME",
+    "language": "de",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_b88f071747cc5970",
+    "entity_id": "ent_f4a106b279ad5b7e",
+    "alias_name": "KALAMBOLI SOUTH INFRA LIMITED",
+    "normalized_name": "kalamboli south infra limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_ba829228eb565ab8",
+    "entity_id": "ent_dfeb3d21cda85855",
+    "alias_name": "ADANI ROAD TRANSPORT LIMITED",
+    "normalized_name": "adani road transport limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_ba96bba35e3d5ab8",
+    "entity_id": "ent_6f385fd56dc45da9",
+    "alias_name": "ريلاينس إندستريز (ميدل إيست) ش.م.ح",
+    "normalized_name": "ريلاينس إندستريز (ميدل إيست) ش.م.ح",
+    "alias_type": "LEGAL_NAME",
+    "language": "ar",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_bd2853eb88425f28",
+    "entity_id": "ent_b71ec33436fa5b1d",
+    "alias_name": "HCL Technologies Sweden AB",
+    "normalized_name": "hcl technologies sweden ab",
+    "alias_type": "LEGAL_NAME",
+    "language": "sv",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_bd837105fd6f52e0",
+    "entity_id": "ent_b16b488319b45091",
+    "alias_name": "TCS E-SERVE INTERNATIONAL LIMITED",
+    "normalized_name": "tcs e-serve international limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_be4484e8a79f50cb",
+    "entity_id": "ent_b9b1a106818f5fbf",
+    "alias_name": "KALAMBOLI NORTH SECOND INFRA LIMITED",
+    "normalized_name": "kalamboli north second infra limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_bfa844413b8951b6",
+    "entity_id": "ent_e1708e62d2f15a4b",
+    "alias_name": "BUDAUN HARDOI ROAD LIMITED",
+    "normalized_name": "budaun hardoi road limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_bfbfc2a43268516a",
+    "entity_id": "ent_78c6cc822df05fab",
+    "alias_name": "INDIAWIN SPORTS PRIVATE LIMITED",
+    "normalized_name": "indiawin sports private limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_c15fb02410f45b90",
+    "entity_id": "ent_60537d0088325d40",
+    "alias_name": "MAHINDRA GREENYARD PRIVATE LIMITED",
+    "normalized_name": "mahindra greenyard private limited",
+    "alias_type": "OTHER_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_c2594bb50d4a57cc",
+    "entity_id": "ent_517c8494084a5036",
+    "alias_name": "GODREJ AGROVET LIMITED",
+    "normalized_name": "godrej agrovet limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_c328a3e6e5455bdc",
+    "entity_id": "ent_7933bbb0564759c1",
+    "alias_name": "RELIANCE NEW ENERGY SOLAR LIMITED",
+    "normalized_name": "reliance new energy solar limited",
+    "alias_type": "OTHER_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_c37e01aaef3c5653",
+    "entity_id": "ent_85b983f5e09e5037",
+    "alias_name": "ALLUVIAL HEAVY MINERALS LIMITED",
+    "normalized_name": "alluvial heavy minerals limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_c424af5b499958ab",
+    "entity_id": "ent_e79e6127b0275bb3",
+    "alias_name": "EWART INVESTMENTS LIMITED",
+    "normalized_name": "ewart investments limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_c52fa60749535ece",
+    "entity_id": "ent_d7889b68d5ad5e97",
+    "alias_name": "Infosys Technologies (Sweden) AB",
+    "normalized_name": "infosys technologies (sweden) ab",
+    "alias_type": "LEGAL_NAME",
+    "language": "sv",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_c5b64c09da8c5453",
+    "entity_id": "ent_3d91bc455b8c5814",
+    "alias_name": "RELIANCE PETRO MARKETING LIMITED",
+    "normalized_name": "reliance petro marketing limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_c7786645d2295a70",
+    "entity_id": "ent_760be83f4fb85b1c",
+    "alias_name": "TIRA BEAUTY LIMITED",
+    "normalized_name": "tira beauty limited",
+    "alias_type": "OTHER_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_c8722d37a9e156cc",
+    "entity_id": "ent_3fbecf0e10765393",
+    "alias_name": "Infosys Turkey Information Technologies Limited Company",
+    "normalized_name": "infosys turkey information technologies limited company",
+    "alias_type": "TRANSLITERATED_NAME",
+    "language": "tr",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_c91aa81603bc500c",
+    "entity_id": "ent_0ec454ce06695b4b",
+    "alias_name": "MAHINDRA ACCELO LIMITED",
+    "normalized_name": "mahindra accelo limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_c91fec3548915284",
+    "entity_id": "ent_24b8d3e00a03582b",
+    "alias_name": "BAJAJ FINANCIAL SECURITIES LIMITED",
+    "normalized_name": "bajaj financial securities limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_c946fc7c20e05e86",
+    "entity_id": "ent_5f748f704a2d5217",
+    "alias_name": "RELIANCE NEW SOLAR ENERGY LIMITED",
+    "normalized_name": "reliance new solar energy limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_c9c0c4b27bd65b04",
+    "entity_id": "ent_dc30cf99ee40549f",
+    "alias_name": "MUNDRA WINDTECH LIMITED",
+    "normalized_name": "mundra windtech limited",
+    "alias_type": "OTHER_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_cb9c7dbe80fb57ae",
+    "entity_id": "ent_ffb6e40d71285910",
+    "alias_name": "STRAND LIFE SCIENCES PRIVATE LIMITED",
+    "normalized_name": "strand life sciences private limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_cdd3ca7978d65ca0",
+    "entity_id": "ent_1b379c12738a5565",
+    "alias_name": "HCL TECHNOLOGIES UK LIMITED",
+    "normalized_name": "hcl technologies uk limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_cdfcded6448a50bf",
+    "entity_id": "ent_4b0da58f683a5044",
+    "alias_name": "UNNAO PRAYAGRAJ ROAD PRIVATE LIMITED",
+    "normalized_name": "unnao prayagraj road private limited",
+    "alias_type": "OTHER_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_ce32e302285e5a39",
+    "entity_id": "ent_2ef132a8d6d451b7",
+    "alias_name": "RELIANCE SYNGAS LIMITED",
+    "normalized_name": "reliance syngas limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_cec88c18b0f55995",
+    "entity_id": "ent_7faa468625e65014",
+    "alias_name": "DRONAGIRI PAGOTE SOUTH INFRA LIMITED",
+    "normalized_name": "dronagiri pagote south infra limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_cf7003aa2cba5bad",
+    "entity_id": "ent_1aeca8f8f88a5ac3",
+    "alias_name": "RELIANCE GLOBAL ENERGY SERVICES LIMITED",
+    "normalized_name": "reliance global energy services limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_cf8dd074d6fb5f40",
+    "entity_id": "ent_12844b3222b75ca6",
+    "alias_name": "MAHANADI MINES AND MINERALS PRIVATE LIMITED",
+    "normalized_name": "mahanadi mines and minerals private limited",
+    "alias_type": "OTHER_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_cfa08e4554045752",
+    "entity_id": "ent_3fbecf0e10765393",
+    "alias_name": "Infosys Turkey Bilgi Teknolojileri Limited Şirketi",
+    "normalized_name": "infosys turkey bilgi teknolojileri limited şirketi",
+    "alias_type": "LEGAL_NAME",
+    "language": "tr",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_cffbb068b4205a8d",
+    "entity_id": "ent_fd086b02bb2f50d3",
+    "alias_name": "DRONAGIRI PAGOTE NORTH FIRST INFRA LIMITED",
+    "normalized_name": "dronagiri pagote north first infra limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_cffdc1c9d9925f1d",
+    "entity_id": "ent_91e7f9e07bf45534",
+    "alias_name": "HCL Technologies gbs GmbH",
+    "normalized_name": "hcl technologies gbs gmbh",
+    "alias_type": "LEGAL_NAME",
+    "language": "de",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_d133ed92c63153f0",
+    "entity_id": "ent_89717218e0025672",
+    "alias_name": "ADANI WATER LIMITED",
+    "normalized_name": "adani water limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_d1a7b8025c5b5081",
+    "entity_id": "ent_a70d92d479c95333",
+    "alias_name": "ITC INDIVISION LIMITED",
+    "normalized_name": "itc indivision limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_d2524777e96b526a",
+    "entity_id": "ent_028ddf189e015819",
+    "alias_name": "ADANI BUNKERING PRIVATE LIMITED",
+    "normalized_name": "adani bunkering private limited",
+    "alias_type": "OTHER_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_d2c258c74b5d5c14",
+    "entity_id": "ent_983b7c3907775861",
+    "alias_name": "INFOSYS LUXEMBOURG S.A R.L.",
+    "normalized_name": "infosys luxembourg s.a r.l.",
+    "alias_type": "TRANSLITERATED_NAME",
+    "language": "fr",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_d361be2c86cc562c",
+    "entity_id": "ent_ca267564335d5ab3",
+    "alias_name": "GREENACRE HOLDINGS LIMITED",
+    "normalized_name": "greenacre holdings limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_d4091c10e05358a6",
+    "entity_id": "ent_d11174a3acfa5e1c",
+    "alias_name": "SANKHYASUTRA LABS LIMITED",
+    "normalized_name": "sankhyasutra labs limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_d4d3c4e5a85c5940",
+    "entity_id": "ent_18f9c7529f13524d",
+    "alias_name": "PRAYAGRAJ WATER PRIVATE LIMITED",
+    "normalized_name": "prayagraj water private limited",
+    "alias_type": "OTHER_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_d4e63d5355335b77",
+    "entity_id": "ent_92dfa5d6fb885e76",
+    "alias_name": "C-EDGE TECHNOLOGIES LIMITED",
+    "normalized_name": "c-edge technologies limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_d52e61329e925725",
+    "entity_id": "ent_86568f4484625734",
+    "alias_name": "TATA TELESERVICES LIMITED",
+    "normalized_name": "tata teleservices limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_d619f7f702ac5029",
+    "entity_id": "ent_01196f1952915d72",
+    "alias_name": "TATA REALTY AND INFRASTRUCTURE LIMITED",
+    "normalized_name": "tata realty and infrastructure limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_d66bf905b8a257f4",
+    "entity_id": "ent_4a5b379b4bd85f67",
+    "alias_name": "LANDBASE INDIA LIMITED",
+    "normalized_name": "landbase india limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_d9837737ea8f5e5a",
+    "entity_id": "ent_5517a37dc603561d",
+    "alias_name": "TATA CONSULTANCY SERVICES",
+    "normalized_name": "tata consultancy services",
+    "alias_type": "OTHER_NAME",
+    "language": "es",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_d9dd7339137a511b",
+    "entity_id": "ent_82f1ee0486d755fb",
+    "alias_name": "RELIANCE GAS PIPELINES LIMITED",
+    "normalized_name": "reliance gas pipelines limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_d9e6a69b4905593b",
+    "entity_id": "ent_57d56144c6325739",
+    "alias_name": "MODEL ECONOMIC TOWNSHIP LIMITED",
+    "normalized_name": "model economic township limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_dab3118b5b1150e2",
+    "entity_id": "ent_73770a1b83fc5f82",
+    "alias_name": "MERU TRAVEL SOLUTIONS PRIVATE LIMITED",
+    "normalized_name": "meru travel solutions private limited",
+    "alias_type": "OTHER_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_dbd1b7a8f814589b",
+    "entity_id": "ent_cfcacd73f0df5940",
+    "alias_name": "MANCHERIAL REPALLEWADA ROAD PRIVATE LIMITED",
+    "normalized_name": "mancherial repallewada road private limited",
+    "alias_type": "OTHER_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_dc60e038bde35ea9",
+    "entity_id": "ent_ba6d22eddc105361",
+    "alias_name": "ULWE WEST INFRA LIMITED",
+    "normalized_name": "ulwe west infra limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_dc70b1891a1e5379",
+    "entity_id": "ent_d132e3910a4655e9",
+    "alias_name": "GUWAHATI INTERNATIONAL AIRPORT LIMITED",
+    "normalized_name": "guwahati international airport limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_dcc9ec9266a25539",
+    "entity_id": "ent_67e1fa2d3c775c9b",
+    "alias_name": "BAJAJ HOUSING FINANCE LIMITED",
+    "normalized_name": "bajaj housing finance limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_dd0d4025485559f8",
+    "entity_id": "ent_c9d3934df65b5085",
+    "alias_name": "TATA ELXSI LIMITED",
+    "normalized_name": "tata elxsi limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_dd7fdc5b6cce5dee",
+    "entity_id": "ent_ee20fdf6a6675b2a",
+    "alias_name": "PANAYA, INC.",
+    "normalized_name": "panaya, inc.",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_dda4c53cb7c3500b",
+    "entity_id": "ent_351f4fe8551d5799",
+    "alias_name": "DRONAGIRI FUNDE EAST INFRA LIMITED",
+    "normalized_name": "dronagiri funde east infra limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_de1b9b25b52d5ab8",
+    "entity_id": "ent_51db0a4f76395bb5",
+    "alias_name": "LODESTONE MANAGEMENT CONSULTANTS PTE. LTD.",
+    "normalized_name": "lodestone management consultants pte. ltd.",
+    "alias_type": "OTHER_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_de37a384c7615b71",
+    "entity_id": "ent_b9bf6076e3875fd2",
+    "alias_name": "GODREJ INDUSTRIES LIMITED",
+    "normalized_name": "godrej industries limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_deceb593dd3e5424",
+    "entity_id": "ent_37c14359e0c154e4",
+    "alias_name": "DRONAGIRI BOKADVIRA WEST INFRA LIMITED",
+    "normalized_name": "dronagiri bokadvira west infra limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_e039b8b13a3858e7",
+    "entity_id": "ent_ce63e82ef714516d",
+    "alias_name": "INFOSYS CONSULTING LTDA.",
+    "normalized_name": "infosys consulting ltda.",
+    "alias_type": "LEGAL_NAME",
+    "language": "pt",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_e07f7669ea32589d",
+    "entity_id": "ent_31a28612ff525e6d",
+    "alias_name": "HCL Technologies Private Limited",
+    "normalized_name": "hcl technologies private limited",
+    "alias_type": "OTHER_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_e0c4f74512dc53fa",
+    "entity_id": "ent_827c50ed2c0b5763",
+    "alias_name": "DRONAGIRI NAVGHAR NORTH SECOND INFRA LIMITED",
+    "normalized_name": "dronagiri navghar north second infra limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_e1b3d912efd05979",
+    "entity_id": "ent_30b5924f804b5531",
+    "alias_name": "NETWORK18 MEDIA & INVESTMENTS LIMITED",
+    "normalized_name": "network18 media & investments limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_e2dd769376665ffb",
+    "entity_id": "ent_e7866859c96a568f",
+    "alias_name": "INFOSYS LIMITED SPC",
+    "normalized_name": "infosys limited spc",
+    "alias_type": "TRANSLITERATED_NAME",
+    "language": "ar",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_e358368ab3715f2d",
+    "entity_id": "ent_8bd305b7c5d75120",
+    "alias_name": "DRONAGIRI BOKADVIRA NORTH INFRA LIMITED",
+    "normalized_name": "dronagiri bokadvira north infra limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_e3afe476c71d51c0",
+    "entity_id": "ent_e0ba675384f85e40",
+    "alias_name": "RELIANCE DIGITAL HEALTH LIMITED",
+    "normalized_name": "reliance digital health limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_e483ee7c9e4f55f7",
+    "entity_id": "ent_90ac3631af205c1f",
+    "alias_name": "ADANI HEALTH VENTURES LIMITED",
+    "normalized_name": "adani health ventures limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_e4c233df13535991",
+    "entity_id": "ent_685dc7674e495179",
+    "alias_name": "KALAMBOLI NORTH INFRA LIMITED",
+    "normalized_name": "kalamboli north infra limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_e58d1ec659ec5617",
+    "entity_id": "ent_5d07b10a53965333",
+    "alias_name": "INFOSYS CHILE SPA",
+    "normalized_name": "infosys chile spa",
+    "alias_type": "LEGAL_NAME",
+    "language": "es",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_e81115c94a835b1c",
+    "entity_id": "ent_5158f42f2f495075",
+    "alias_name": "RELIANCE CLOTHING INDIA LIMITED",
+    "normalized_name": "reliance clothing india limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_e93903331c705f44",
+    "entity_id": "ent_ae5b2dfeb5235076",
+    "alias_name": "TATA SIA AIRLINES LIMITED",
+    "normalized_name": "tata sia airlines limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_e94dc432ed635e37",
+    "entity_id": "ent_cfcacd73f0df5940",
+    "alias_name": "MANCHERIAL REPALLEWADA ROAD LIMITED",
+    "normalized_name": "mancherial repallewada road limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_ea2a8c4d208e5d68",
+    "entity_id": "ent_6ea426f40e46519a",
+    "alias_name": "GODREJ CAPITAL LIMITED",
+    "normalized_name": "godrej capital limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_ec709858dbe654b9",
+    "entity_id": "ent_1a26b9479f0b57ff",
+    "alias_name": "RELIANCE CHEMICALS AND MATERIALS LIMITED",
+    "normalized_name": "reliance chemicals and materials limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_ec82986e88ba5a6a",
+    "entity_id": "ent_496f7c7a263057ce",
+    "alias_name": "ULWE EAST INFRA LIMITED",
+    "normalized_name": "ulwe east infra limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_ed1d2323a5d15d90",
+    "entity_id": "ent_800515c672205e00",
+    "alias_name": "NANASA PIDGAON ROAD LIMITED",
+    "normalized_name": "nanasa pidgaon road limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_edc4a3682a885341",
+    "entity_id": "ent_a378142981d65898",
+    "alias_name": "RELIANCE BP MOBILITY LIMITED",
+    "normalized_name": "reliance bp mobility limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_ee6d62a0f7985e9d",
+    "entity_id": "ent_776fd27316a45142",
+    "alias_name": "MAHINDRA HZPC PRIVATE LIMITED",
+    "normalized_name": "mahindra hzpc private limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_eedc89d096bc576d",
+    "entity_id": "ent_10c9047943a55ffa",
+    "alias_name": "C3I SUPPORT SERVICES PRIVATE LIMITED",
+    "normalized_name": "c3i support services private limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_ef82da50dd1d55fc",
+    "entity_id": "ent_c1bbc934c30c5d59",
+    "alias_name": "BILASPUR PATHRAPALI ROAD PRIVATE LIMITED",
+    "normalized_name": "bilaspur pathrapali road private limited",
+    "alias_type": "OTHER_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_f048375af0735592",
+    "entity_id": "ent_6c2876415b965cc9",
+    "alias_name": "RELIANCE GAS LIFESTYLE INDIA PRIVATE LIMITED",
+    "normalized_name": "reliance gas lifestyle india private limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_f1851741531e5261",
+    "entity_id": "ent_899391966e0d5e89",
+    "alias_name": "ULWE SOUTH INFRA LIMITED",
+    "normalized_name": "ulwe south infra limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_f1c1718948765575",
+    "entity_id": "ent_0a08c10f068a55de",
+    "alias_name": "NAVI MUMBAI IIA PRIVATE LIMITED",
+    "normalized_name": "navi mumbai iia private limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_f2489845c9925bf5",
+    "entity_id": "ent_f774b11c0aad5c3c",
+    "alias_name": "SML MAHINDRA LIMITED",
+    "normalized_name": "sml mahindra limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_f3420720128255d8",
+    "entity_id": "ent_5a66231f8ac75b34",
+    "alias_name": "DRONAGIRI PAGOTE SOUTH FIRST INFRA LIMITED",
+    "normalized_name": "dronagiri pagote south first infra limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_f35a4afa24d357c4",
+    "entity_id": "ent_76f23ec5792355b0",
+    "alias_name": "TECHNICO AGRI SCIENCES LIMITED",
+    "normalized_name": "technico agri sciences limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_f4bb0a35f1de51c9",
+    "entity_id": "ent_09df17ce67c0552a",
+    "alias_name": "HARDOI UNNAO ROAD LIMITED",
+    "normalized_name": "hardoi unnao road limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_f72478510c5a5049",
+    "entity_id": "ent_51db0a4f76395bb5",
+    "alias_name": "Infosys Singapore Pte. Ltd.",
+    "normalized_name": "infosys singapore pte. ltd.",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_f7a8184094945506",
+    "entity_id": "ent_6a9eff69b0415ca7",
+    "alias_name": "บริษัท อินฟอซิส เซอร์วิสเซส (ประเทศไทย) จำกัด",
+    "normalized_name": "บริษัท อินฟอซิส เซอร์วิสเซส (ประเทศไทย) จํากัด",
+    "alias_type": "LEGAL_NAME",
+    "language": "th",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_f8925c6c612158cc",
+    "entity_id": "ent_5762b3059eef5199",
+    "alias_name": "RELIANCE RETAIL VENTURES LIMITED",
+    "normalized_name": "reliance retail ventures limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_f96438eb0f0e5b00",
+    "entity_id": "ent_b1f768f7ef29510d",
+    "alias_name": "RISE WORLDWIDE LIMITED",
+    "normalized_name": "rise worldwide limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_fa7718594d0f5985",
+    "entity_id": "ent_34f937e72ecd5233",
+    "alias_name": "GENESIS COLORS LIMITED",
+    "normalized_name": "genesis colors limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_fb33bf14c2cc5f98",
+    "entity_id": "ent_2f3c167d650d50fd",
+    "alias_name": "TCS FOUNDATION",
+    "normalized_name": "tcs foundation",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_fbffb0017bfa5c2e",
+    "entity_id": "ent_940a6f509d745284",
+    "alias_name": "MAHINDRA TWO WHEELERS LIMITED",
+    "normalized_name": "mahindra two wheelers limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_fc8475e3fcd15723",
+    "entity_id": "ent_6b51393d90665069",
+    "alias_name": "JHAR MINERAL RESOURCES PRIVATE LIMITED",
+    "normalized_name": "jhar mineral resources private limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_ff08454b9ed95945",
+    "entity_id": "ent_91723233bbe05b87",
+    "alias_name": "JAIPUR INTERNATIONAL AIRPORT LIMITED",
+    "normalized_name": "jaipur international airport limited",
+    "alias_type": "LEGAL_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  },
+  {
+    "alias_id": "alias_fff75889754553b2",
+    "entity_id": "ent_0a08c10f068a55de",
+    "alias_name": "NAVI MUMBAI SEZ PRIVATE LIMITED",
+    "normalized_name": "navi mumbai sez private limited",
+    "alias_type": "OTHER_NAME",
+    "language": "en",
+    "source_system": "GLEIF"
+  }
+]

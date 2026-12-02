@@ -1,0 +1,1898 @@
+{
+  "meta": {
+    "goldenCopy": {
+      "publishDate": "2026-12-01T08:00:00Z"
+    },
+    "pagination": {
+      "currentPage": 2,
+      "perPage": 15,
+      "from": 16,
+      "to": 30,
+      "total": 85,
+      "lastPage": 6
+    }
+  },
+  "links": {
+    "first": "https://api.gleif.org/api/v1/lei-records/5493003UOETFYRONLG31/direct-children?page%5Bnumber%5D=1&page%5Bsize%5D=15",
+    "prev": "https://api.gleif.org/api/v1/lei-records/5493003UOETFYRONLG31/direct-children?page%5Bnumber%5D=1&page%5Bsize%5D=15",
+    "next": "https://api.gleif.org/api/v1/lei-records/5493003UOETFYRONLG31/direct-children?page%5Bnumber%5D=3&page%5Bsize%5D=15",
+    "last": "https://api.gleif.org/api/v1/lei-records/5493003UOETFYRONLG31/direct-children?page%5Bnumber%5D=6&page%5Bsize%5D=15"
+  },
+  "data": [
+    {
+      "type": "lei-records",
+      "id": "335800K1CN3PPS3TGK07",
+      "attributes": {
+        "lei": "335800K1CN3PPS3TGK07",
+        "entity": {
+          "legalName": {
+            "name": "DRONAGIRI NAVGHAR SOUTH FIRST INFRA LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "2ND FLOOR, MAKER CHAMBERS IV, 222, NARIMAN POINT,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "2ND FLOOR, MAKER CHAMBERS IV, 222, NARIMAN POINT,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U70109MH2019PLC320551",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2019-01-31T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2024-03-30T12:20:45Z",
+          "lastUpdateDate": "2026-03-27T11:56:04Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-03-29T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U70109MH2019PLC320551",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U70109MH2019PLC320551",
+        "qcc": "QINQN4QNCH",
+        "gem": null,
+        "spglobal": [
+          "1876573684"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800K1CN3PPS3TGK07/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800K1CN3PPS3TGK07/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800K1CN3PPS3TGK07/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800K1CN3PPS3TGK07/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800K1CN3PPS3TGK07/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800K1CN3PPS3TGK07/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800K1CN3PPS3TGK07/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800K1CN3PPS3TGK07"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800HMDNCJ67UTY610",
+      "attributes": {
+        "lei": "335800HMDNCJ67UTY610",
+        "entity": {
+          "legalName": {
+            "name": "DRONAGIRI NAVGHAR NORTH FIRST INFRA LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "2ND FLOOR, MAKER CHAMBERS IV, 222, NARIMAN POINT,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "2ND FLOOR, MAKER CHAMBERS IV, 222, NARIMAN POINT,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U70200MH2019PLC320340",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2019-01-28T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2024-03-30T12:19:58Z",
+          "lastUpdateDate": "2026-02-11T09:47:45Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-03-29T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U70200MH2019PLC320340",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U70200MH2019PLC320340",
+        "qcc": "QINPK5WNU9",
+        "gem": null,
+        "spglobal": [
+          "1876573541"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800HMDNCJ67UTY610/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800HMDNCJ67UTY610/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800HMDNCJ67UTY610/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800HMDNCJ67UTY610/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800HMDNCJ67UTY610/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800HMDNCJ67UTY610/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800HMDNCJ67UTY610/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800HMDNCJ67UTY610"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800I8XJNDGPA4TR02",
+      "attributes": {
+        "lei": "335800I8XJNDGPA4TR02",
+        "entity": {
+          "legalName": {
+            "name": "DRONAGIRI NAVGHAR WEST INFRA LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "2ND FLOOR, MAKER CHAMBERS IV, 222, NARIMAN POINT,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "2ND FLOOR, MAKER CHAMBERS IV, 222, NARIMAN POINT,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U70109MH2019PLC320353",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2019-01-28T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2024-03-30T12:19:17Z",
+          "lastUpdateDate": "2026-02-10T11:29:58Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-03-29T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U70109MH2019PLC320353",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U70109MH2019PLC320353",
+        "qcc": "QIN0P4VC4J",
+        "gem": null,
+        "spglobal": [
+          "1876573544"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800I8XJNDGPA4TR02/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800I8XJNDGPA4TR02/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800I8XJNDGPA4TR02/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800I8XJNDGPA4TR02/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800I8XJNDGPA4TR02/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800I8XJNDGPA4TR02/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800I8XJNDGPA4TR02/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800I8XJNDGPA4TR02"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "3358007C73A2GC5H9N81",
+      "attributes": {
+        "lei": "3358007C73A2GC5H9N81",
+        "entity": {
+          "legalName": {
+            "name": "DRONAGIRI BOKADVIRA NORTH INFRA LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "6TH FLOOR, MAKER CHAMBERS IV, 222, NARIMAN POINT,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "6TH FLOOR, MAKER CHAMBERS IV, 222, NARIMAN POINT,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U70109MH2019PLC320080",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2019-01-23T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2024-03-30T12:18:35Z",
+          "lastUpdateDate": "2026-03-16T12:29:13Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-03-29T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U70109MH2019PLC320080",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U70109MH2019PLC320080",
+        "qcc": "QIN11U3TK7",
+        "gem": null,
+        "spglobal": [
+          "1876572914"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358007C73A2GC5H9N81/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358007C73A2GC5H9N81/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358007C73A2GC5H9N81/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/3358007C73A2GC5H9N81/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/3358007C73A2GC5H9N81/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/3358007C73A2GC5H9N81/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/3358007C73A2GC5H9N81/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/3358007C73A2GC5H9N81"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "3358006OVLKKMZEKR625",
+      "attributes": {
+        "lei": "3358006OVLKKMZEKR625",
+        "entity": {
+          "legalName": {
+            "name": "DRONAGIRI PAGOTE SOUTH INFRA LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "1ST FLOOR, MAKER CHAMBERS IV, 222, NARIMAN POINT,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "1ST FLOOR, MAKER CHAMBERS IV, 222, NARIMAN POINT,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U70109MH2019PLC320331",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2019-01-28T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2024-03-30T11:20:21Z",
+          "lastUpdateDate": "2026-03-05T11:24:17Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-03-29T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U70109MH2019PLC320331",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U70109MH2019PLC320331",
+        "qcc": "QIN74J2D11",
+        "gem": null,
+        "spglobal": [
+          "1876572782"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358006OVLKKMZEKR625/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358006OVLKKMZEKR625/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358006OVLKKMZEKR625/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/3358006OVLKKMZEKR625/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/3358006OVLKKMZEKR625/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/3358006OVLKKMZEKR625/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/3358006OVLKKMZEKR625/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/3358006OVLKKMZEKR625"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800SM82YVDGIGBT94",
+      "attributes": {
+        "lei": "335800SM82YVDGIGBT94",
+        "entity": {
+          "legalName": {
+            "name": "DRONAGIRI NAVGHAR EAST INFRA LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "2ND FLOOR, MAKER CHAMBERS IV, 222, NARIMAN POINT,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "2ND FLOOR, MAKER CHAMBERS IV, 222, NARIMAN POINT,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U70200MH2019PLC320597",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2019-02-03T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2024-03-30T11:19:30Z",
+          "lastUpdateDate": "2026-02-09T10:29:50Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-03-29T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U70200MH2019PLC320597",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U70200MH2019PLC320597",
+        "qcc": "QIN3YGPK2M",
+        "gem": null,
+        "spglobal": [
+          "1876574082"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800SM82YVDGIGBT94/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800SM82YVDGIGBT94/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800SM82YVDGIGBT94/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800SM82YVDGIGBT94/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800SM82YVDGIGBT94/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800SM82YVDGIGBT94/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800SM82YVDGIGBT94/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800SM82YVDGIGBT94"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800PQCHHFDBFR3K93",
+      "attributes": {
+        "lei": "335800PQCHHFDBFR3K93",
+        "entity": {
+          "legalName": {
+            "name": "ULWE WATERFRONT NORTH INFRA LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "2ND FLOOR, MAKER CHAMBERS IV, 222, NARIMAN POINT,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "2ND FLOOR, MAKER CHAMBERS IV, 222, NARIMAN POINT,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U70109MH2019PLC320299",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2019-01-28T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2024-03-30T11:18:04Z",
+          "lastUpdateDate": "2026-02-17T10:58:41Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-03-29T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U70109MH2019PLC320299",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U70109MH2019PLC320299",
+        "qcc": "QIN4A981FA",
+        "gem": null,
+        "spglobal": [
+          "1876574090"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800PQCHHFDBFR3K93/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800PQCHHFDBFR3K93/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800PQCHHFDBFR3K93/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800PQCHHFDBFR3K93/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800PQCHHFDBFR3K93/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800PQCHHFDBFR3K93/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800PQCHHFDBFR3K93/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800PQCHHFDBFR3K93"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800Q8GUTI2TXC5N96",
+      "attributes": {
+        "lei": "335800Q8GUTI2TXC5N96",
+        "entity": {
+          "legalName": {
+            "name": "ULWE WATERFRONT SOUTH INFRA LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "2ND FLOOR, MAKER CHAMBERS IV, 222, NARIMAN POINT,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "2ND FLOOR, MAKER CHAMBERS IV, 222, NARIMAN POINT,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U70100MH2019PLC319624",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2019-01-14T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2024-03-30T11:17:29Z",
+          "lastUpdateDate": "2026-03-05T11:27:25Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-03-29T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U70100MH2019PLC319624",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U70100MH2019PLC319624",
+        "qcc": "QIN6B95U0H",
+        "gem": null,
+        "spglobal": [
+          "1876574403"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800Q8GUTI2TXC5N96/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800Q8GUTI2TXC5N96/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800Q8GUTI2TXC5N96/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800Q8GUTI2TXC5N96/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800Q8GUTI2TXC5N96/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800Q8GUTI2TXC5N96/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800Q8GUTI2TXC5N96/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800Q8GUTI2TXC5N96"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800CITU35Q3VS2O70",
+      "attributes": {
+        "lei": "335800CITU35Q3VS2O70",
+        "entity": {
+          "legalName": {
+            "name": "KALAMBOLI NORTH INFRA LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "2ND FLOOR, MAKER CHAMBERS IV, 222, NARIMAN POINT,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "2ND FLOOR, MAKER CHAMBERS IV, 222, NARIMAN POINT,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U70109MH2019PLC320130",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2019-01-23T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2024-03-30T11:15:41Z",
+          "lastUpdateDate": "2026-02-13T10:14:02Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-03-29T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U70109MH2019PLC320130",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U70109MH2019PLC320130",
+        "qcc": "QINMTC0VK9",
+        "gem": null,
+        "spglobal": [
+          "1876573167"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800CITU35Q3VS2O70/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800CITU35Q3VS2O70/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800CITU35Q3VS2O70/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800CITU35Q3VS2O70/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800CITU35Q3VS2O70/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800CITU35Q3VS2O70/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800CITU35Q3VS2O70/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800CITU35Q3VS2O70"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800FXSCMYEQ7TKI98",
+      "attributes": {
+        "lei": "335800FXSCMYEQ7TKI98",
+        "entity": {
+          "legalName": {
+            "name": "ULWE WATERFRONT EAST INFRA LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "2ND FLOOR, MAKER CHAMBERS IV, 222, NARIMAN POINT,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "2ND FLOOR, MAKER CHAMBERS IV, 222, NARIMAN POINT,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U70109MH2019PLC320350",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2019-01-28T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2024-03-30T11:14:17Z",
+          "lastUpdateDate": "2026-03-10T05:05:34Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-03-29T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U70109MH2019PLC320350",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U70109MH2019PLC320350",
+        "qcc": "QIN2G52YN0",
+        "gem": null,
+        "spglobal": [
+          "1876573247"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800FXSCMYEQ7TKI98/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800FXSCMYEQ7TKI98/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800FXSCMYEQ7TKI98/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800FXSCMYEQ7TKI98/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800FXSCMYEQ7TKI98/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800FXSCMYEQ7TKI98/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800FXSCMYEQ7TKI98/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800FXSCMYEQ7TKI98"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800W4HK2H8I6LMX39",
+      "attributes": {
+        "lei": "335800W4HK2H8I6LMX39",
+        "entity": {
+          "legalName": {
+            "name": "ULWE WATERFRONT WEST INFRA LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "2ND FLOOR, MAKER CHAMBERS IV, 222, NARIMAN POINT,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "2ND FLOOR, MAKER CHAMBERS IV, 222, NARIMAN POINT,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U70109MH2019PLC320428",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2019-01-29T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2024-03-30T11:13:38Z",
+          "lastUpdateDate": "2026-01-29T07:16:54Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-03-29T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U70109MH2019PLC320428",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U70109MH2019PLC320428",
+        "qcc": "QINR9JJ9YU",
+        "gem": null,
+        "spglobal": [
+          "1876575546"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800W4HK2H8I6LMX39/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800W4HK2H8I6LMX39/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800W4HK2H8I6LMX39/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800W4HK2H8I6LMX39/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800W4HK2H8I6LMX39/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800W4HK2H8I6LMX39/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800W4HK2H8I6LMX39/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800W4HK2H8I6LMX39"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800QRENKOEWMGFB92",
+      "attributes": {
+        "lei": "335800QRENKOEWMGFB92",
+        "entity": {
+          "legalName": {
+            "name": "ULWE NORTH INFRA LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "2ND FLOOR, MAKER CHAMBERS IV, 222, NARIMAN POINT,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "2ND FLOOR, MAKER CHAMBERS IV, 222, NARIMAN POINT,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U70200MH2019PLC320232",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2019-01-27T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2024-03-30T11:13:04Z",
+          "lastUpdateDate": "2026-02-16T08:52:18Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-03-29T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U70200MH2019PLC320232",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U70200MH2019PLC320232",
+        "qcc": "QINK4JT96R",
+        "gem": null,
+        "spglobal": [
+          "1876574004"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800QRENKOEWMGFB92/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800QRENKOEWMGFB92/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800QRENKOEWMGFB92/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800QRENKOEWMGFB92/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800QRENKOEWMGFB92/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800QRENKOEWMGFB92/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800QRENKOEWMGFB92/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800QRENKOEWMGFB92"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "3358004NU7APCTEX4G72",
+      "attributes": {
+        "lei": "3358004NU7APCTEX4G72",
+        "entity": {
+          "legalName": {
+            "name": "ULWE SOUTH INFRA LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "2ND FLOOR, MAKER CHAMBERS IV, 222, NARIMAN POINT,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "2ND FLOOR, MAKER CHAMBERS IV, 222, NARIMAN POINT,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U70109MH2019PLC320246",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2019-01-27T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2024-03-30T11:12:31Z",
+          "lastUpdateDate": "2026-02-11T11:46:17Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-03-29T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U70109MH2019PLC320246",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U70109MH2019PLC320246",
+        "qcc": "QINN1CT28K",
+        "gem": null,
+        "spglobal": [
+          "1876571478"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358004NU7APCTEX4G72/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358004NU7APCTEX4G72/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358004NU7APCTEX4G72/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/3358004NU7APCTEX4G72/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/3358004NU7APCTEX4G72/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/3358004NU7APCTEX4G72/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/3358004NU7APCTEX4G72/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/3358004NU7APCTEX4G72"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800NJJ8U2MGBEDT41",
+      "attributes": {
+        "lei": "335800NJJ8U2MGBEDT41",
+        "entity": {
+          "legalName": {
+            "name": "ULWE EAST INFRA LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "2ND FLOOR, MAKER CHAMBERS IV, 222, NARIMAN POINT,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "2ND FLOOR, MAKER CHAMBERS IV, 222, NARIMAN POINT,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U70200MH2019PLC320598",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2019-02-03T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2024-03-30T11:12:01Z",
+          "lastUpdateDate": "2026-02-21T09:32:53Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-03-29T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U70200MH2019PLC320598",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U70200MH2019PLC320598",
+        "qcc": "QIN3T3KWDU",
+        "gem": null,
+        "spglobal": [
+          "1876574397"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800NJJ8U2MGBEDT41/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800NJJ8U2MGBEDT41/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800NJJ8U2MGBEDT41/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800NJJ8U2MGBEDT41/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800NJJ8U2MGBEDT41/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800NJJ8U2MGBEDT41/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800NJJ8U2MGBEDT41/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800NJJ8U2MGBEDT41"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800FNOX3KMBJ44E40",
+      "attributes": {
+        "lei": "335800FNOX3KMBJ44E40",
+        "entity": {
+          "legalName": {
+            "name": "ULWE WEST INFRA LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "2ND FLOOR, MAKER CHAMBERS IV, 222, NARIMAN POINT,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "2ND FLOOR, MAKER CHAMBERS IV, 222, NARIMAN POINT,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U70100MH2019PLC320585",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2019-02-03T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2024-03-30T11:11:13Z",
+          "lastUpdateDate": "2026-03-11T08:43:16Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-03-29T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U70100MH2019PLC320585",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U70100MH2019PLC320585",
+        "qcc": "QINHGKRA0X",
+        "gem": null,
+        "spglobal": [
+          "1876573940"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800FNOX3KMBJ44E40/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800FNOX3KMBJ44E40/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800FNOX3KMBJ44E40/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800FNOX3KMBJ44E40/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800FNOX3KMBJ44E40/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800FNOX3KMBJ44E40/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800FNOX3KMBJ44E40/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800FNOX3KMBJ44E40"
+      }
+    }
+  ]
+}

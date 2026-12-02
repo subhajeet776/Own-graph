@@ -1,0 +1,26 @@
+{
+  "meta": {
+    "goldenCopy": {
+      "publishDate": "2026-12-01T08:00:00Z"
+    }
+  },
+  "data": {
+    "type": "reporting-exceptions",
+    "id": "5493003UOETFYRONLG31|4|5a9682efea3a7192727baaa780e89ddeee60b08e2a43634f26b1437dc3db7711|DIRECT_ACCOUNTING_CONSOLIDATION_PARENT|",
+    "attributes": {
+      "validFrom": null,
+      "validTo": null,
+      "lei": "5493003UOETFYRONLG31",
+      "category": "DIRECT_ACCOUNTING_CONSOLIDATION_PARENT",
+      "reason": "NON_CONSOLIDATING",
+      "reference": null
+    },
+    "relationships": {
+      "lei-record": {
+        "links": {
+          "related": "https://api.gleif.org/api/v1/lei-records/5493003UOETFYRONLG31"
+        }
+      }
+    }
+  }
+}

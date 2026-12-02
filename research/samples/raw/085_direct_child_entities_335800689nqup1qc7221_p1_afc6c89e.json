@@ -1,0 +1,420 @@
+{
+  "meta": {
+    "goldenCopy": {
+      "publishDate": "2026-12-01T08:00:00Z"
+    },
+    "pagination": {
+      "currentPage": 1,
+      "perPage": 15,
+      "from": 1,
+      "to": 3,
+      "total": 3,
+      "lastPage": 1
+    }
+  },
+  "links": {
+    "first": "https://api.gleif.org/api/v1/lei-records/335800689NQUP1QC7221/direct-children?page%5Bnumber%5D=1&page%5Bsize%5D=15",
+    "last": "https://api.gleif.org/api/v1/lei-records/335800689NQUP1QC7221/direct-children?page%5Bnumber%5D=1&page%5Bsize%5D=15"
+  },
+  "data": [
+    {
+      "type": "lei-records",
+      "id": "335800X9915FQVOGUU87",
+      "attributes": {
+        "lei": "335800X9915FQVOGUU87",
+        "entity": {
+          "legalName": {
+            "name": "GODREJ CAPITAL LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "GODREJ ONE PIROJSHANAGAR,",
+              "EASTERN EXPRESS HIGHWAY,",
+              "VIKHROLI EAST"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400079"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "GODREJ ONE PIROJSHANAGAR,",
+              "EASTERN EXPRESS HIGHWAY,",
+              "VIKHROLI EAST"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400079"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U67100MH2019PLC330262",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2019-09-05T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2021-08-09T10:09:35Z",
+          "lastUpdateDate": "2026-06-22T05:32:20Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-08-08T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U67100MH2019PLC330262",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": "QINFNDW3XC",
+        "gem": null,
+        "spglobal": [
+          "1677917395"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800X9915FQVOGUU87/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800X9915FQVOGUU87/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800X9915FQVOGUU87/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800X9915FQVOGUU87/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800X9915FQVOGUU87/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800X9915FQVOGUU87/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800X9915FQVOGUU87/ultimate-parent"
+          }
+        },
+        "direct-children": {
+          "links": {
+            "relationship-records": "https://api.gleif.org/api/v1/lei-records/335800X9915FQVOGUU87/direct-child-relationships",
+            "related": "https://api.gleif.org/api/v1/lei-records/335800X9915FQVOGUU87/direct-children"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800X9915FQVOGUU87"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800KM3Y5NZWXOE183",
+      "attributes": {
+        "lei": "335800KM3Y5NZWXOE183",
+        "entity": {
+          "legalName": {
+            "name": "GODREJ PROPERTIES LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "GODREJ ONE, 5TH FLOOR, PIROJSHANAGAR,",
+              "EASTERN EXPRESS HIGHWAY, VIKHROLI (EAST)"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400079"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "GODREJ ONE, 5TH FLOOR, PIROJSHANAGAR,",
+              "EASTERN EXPRESS HIGHWAY, VIKHROLI (EAST)"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400079"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "L74120MH1985PLC035308",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "1985-02-07T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2018-04-13T13:08:30Z",
+          "lastUpdateDate": "2026-02-23T14:11:28Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-04-12T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "L74120MH1985PLC035308",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/L74120MH1985PLC035308",
+        "qcc": "QINA63VPB5",
+        "gem": null,
+        "spglobal": [
+          "27958527"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800KM3Y5NZWXOE183/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800KM3Y5NZWXOE183/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800KM3Y5NZWXOE183/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800KM3Y5NZWXOE183/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800KM3Y5NZWXOE183/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800KM3Y5NZWXOE183/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800KM3Y5NZWXOE183/ultimate-parent"
+          }
+        },
+        "direct-children": {
+          "links": {
+            "relationship-records": "https://api.gleif.org/api/v1/lei-records/335800KM3Y5NZWXOE183/direct-child-relationships",
+            "related": "https://api.gleif.org/api/v1/lei-records/335800KM3Y5NZWXOE183/direct-children"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800KM3Y5NZWXOE183"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800RSHGFZI4KP8948",
+      "attributes": {
+        "lei": "335800RSHGFZI4KP8948",
+        "entity": {
+          "legalName": {
+            "name": "GODREJ AGROVET LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "GODREJ ONE, 3RD FLOOR PIROJSHANAGAR, EASTERN EXPRESS HIGHWAY, VIKHROLI(EAST)"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400079"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "GODREJ ONE, 3RD FLOOR PIROJSHANAGAR, EASTERN EXPRESS HIGHWAY, VIKHROLI(EAST)"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400079"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "L15410MH1991PLC135359",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "1991-11-24T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2017-08-31T12:23:37Z",
+          "lastUpdateDate": "2026-07-09T04:19:17Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-08-30T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "L15410MH1991PLC135359",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": "QIN990583Q",
+        "gem": null,
+        "spglobal": [
+          "10530614"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800RSHGFZI4KP8948/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800RSHGFZI4KP8948/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800RSHGFZI4KP8948/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800RSHGFZI4KP8948/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800RSHGFZI4KP8948/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800RSHGFZI4KP8948/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800RSHGFZI4KP8948/ultimate-parent"
+          }
+        },
+        "direct-children": {
+          "links": {
+            "relationship-records": "https://api.gleif.org/api/v1/lei-records/335800RSHGFZI4KP8948/direct-child-relationships",
+            "related": "https://api.gleif.org/api/v1/lei-records/335800RSHGFZI4KP8948/direct-children"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800RSHGFZI4KP8948"
+      }
+    }
+  ]
+}

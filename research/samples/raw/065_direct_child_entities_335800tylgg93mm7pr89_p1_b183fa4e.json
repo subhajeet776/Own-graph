@@ -1,0 +1,2346 @@
+{
+  "meta": {
+    "goldenCopy": {
+      "publishDate": "2026-12-01T08:00:00Z"
+    },
+    "pagination": {
+      "currentPage": 1,
+      "perPage": 15,
+      "from": 1,
+      "to": 15,
+      "total": 23,
+      "lastPage": 2
+    }
+  },
+  "links": {
+    "first": "https://api.gleif.org/api/v1/lei-records/335800TYLGG93MM7PR89/direct-children?page%5Bnumber%5D=1&page%5Bsize%5D=15",
+    "next": "https://api.gleif.org/api/v1/lei-records/335800TYLGG93MM7PR89/direct-children?page%5Bnumber%5D=2&page%5Bsize%5D=15",
+    "last": "https://api.gleif.org/api/v1/lei-records/335800TYLGG93MM7PR89/direct-children?page%5Bnumber%5D=2&page%5Bsize%5D=15"
+  },
+  "data": [
+    {
+      "type": "lei-records",
+      "id": "2549002DRIXWPQNL9Z51",
+      "attributes": {
+        "lei": "2549002DRIXWPQNL9Z51",
+        "entity": {
+          "legalName": {
+            "name": "انفوسيس ليتمتد ش ش و",
+            "language": "ar"
+          },
+          "otherNames": [
+            {
+              "name": "INFOSYS LIMITED",
+              "language": "en",
+              "type": "TRADING_OR_OPERATING_NAME"
+            }
+          ],
+          "transliteratedOtherNames": [
+            {
+              "name": "INFOSYS LIMITED SPC",
+              "language": "ar",
+              "type": "PREFERRED_ASCII_TRANSLITERATED_LEGAL_NAME"
+            }
+          ],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "Muscat Governorate / Bousher / Murtafaat Qurm",
+              "P.O. Box1212"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Muscat",
+            "region": "OM-MA",
+            "country": "OM",
+            "postalCode": "111"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "3rd Floor",
+              "Beach One Building",
+              "Shatti Al Qurum"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Muscat",
+            "region": "OM-MA",
+            "country": "OM",
+            "postalCode": "113"
+          },
+          "registeredAt": {
+            "id": "RA000474",
+            "other": null
+          },
+          "registeredAs": "1588571",
+          "jurisdiction": "OM",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "HA2W",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2024-12-12T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2026-06-12T14:17:21Z",
+          "lastUpdateDate": "2026-06-12T14:17:21Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-06-12T14:17:21Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000474",
+            "other": null
+          },
+          "validatedAs": "1588571",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": "QOM6XUJAXE",
+        "gem": null,
+        "spglobal": [
+          "1996248700"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/2549002DRIXWPQNL9Z51/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/2549002DRIXWPQNL9Z51/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/2549002DRIXWPQNL9Z51/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/2549002DRIXWPQNL9Z51/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/2549002DRIXWPQNL9Z51/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/2549002DRIXWPQNL9Z51/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/2549002DRIXWPQNL9Z51/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/2549002DRIXWPQNL9Z51"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "254900AQXADLDR47JA36",
+      "attributes": {
+        "lei": "254900AQXADLDR47JA36",
+        "entity": {
+          "legalName": {
+            "name": "บริษัท อินฟอซิส เซอร์วิสเซส (ประเทศไทย) จำกัด",
+            "language": "th"
+          },
+          "otherNames": [
+            {
+              "name": "Infosys Services (Thailand) Company Limited",
+              "language": "en",
+              "type": "ALTERNATIVE_LANGUAGE_LEGAL_NAME"
+            }
+          ],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "th",
+            "addressLines": [
+              "319 อาคารจามจุรีสแควร์",
+              "ชั้นที่ 24 ห้องเลขที่ 24016",
+              "ถนนพญาไท"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "กรุงเทพมหานคร",
+            "region": "TH-10",
+            "country": "TH",
+            "postalCode": "10110"
+          },
+          "headquartersAddress": {
+            "language": "th",
+            "addressLines": [
+              "319 อาคารจามจุรีสแควร์",
+              "ชั้นที่ 24 ห้องเลขที่ 24016",
+              "ถนนพญาไท"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "กรุงเทพมหานคร",
+            "region": "TH-10",
+            "country": "TH",
+            "postalCode": "10110"
+          },
+          "registeredAt": {
+            "id": "RA000554",
+            "other": null
+          },
+          "registeredAs": "0105567154126",
+          "jurisdiction": "TH",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "K09K",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2024-07-26T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [
+            {
+              "fieldType": "OtherAddress",
+              "language": "en",
+              "type": "ALTERNATIVE_LANGUAGE_LEGAL_ADDRESS",
+              "addressLines": [
+                "No. 88, The Parq Building,",
+                "Room Number 08-102",
+                "8th Floor, Ratchadaphisek Road,",
+                "Klongtoey Sub-district, Klongtoey District,"
+              ],
+              "city": "Klongtoey District,",
+              "region": "TH-10",
+              "country": "TH",
+              "postalCode": "10110"
+            },
+            {
+              "fieldType": "OtherAddress",
+              "language": "en",
+              "type": "ALTERNATIVE_LANGUAGE_HEADQUARTERS_ADDRESS",
+              "addressLines": [
+                "No. 88, The Parq Building,",
+                "Room Number 08-102",
+                "8th Floor, Ratchadaphisek Road,",
+                "Klongtoey Sub-district,"
+              ],
+              "city": "Klongtoey District,",
+              "region": "TH-10",
+              "country": "TH",
+              "postalCode": "10110"
+            }
+          ],
+          "eventGroups": [
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2025-10-13T00:00:00Z",
+                  "recordedDate": "2025-12-19T14:50:11Z",
+                  "type": "CHANGE_LEGAL_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            },
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2025-10-13T00:00:00Z",
+                  "recordedDate": "2025-12-19T14:50:11Z",
+                  "type": "CHANGE_HQ_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2024-12-26T14:12:10Z",
+          "lastUpdateDate": "2026-11-09T15:23:22Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2026-12-26T14:12:10Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000554",
+            "other": null
+          },
+          "validatedAs": "0105567154126",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": "QTH1KU6R2F",
+        "gem": null,
+        "spglobal": [
+          "1914256492"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900AQXADLDR47JA36/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900AQXADLDR47JA36/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900AQXADLDR47JA36/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/254900AQXADLDR47JA36/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/254900AQXADLDR47JA36/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/254900AQXADLDR47JA36/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/254900AQXADLDR47JA36/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/254900AQXADLDR47JA36"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "254900HBACGKHSLFAJ31",
+      "attributes": {
+        "lei": "254900HBACGKHSLFAJ31",
+        "entity": {
+          "legalName": {
+            "name": "Infosys Turkey Bilgi Teknolojileri Limited Şirketi",
+            "language": "tr"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [
+            {
+              "name": "Infosys Turkey Information Technologies Limited Company",
+              "language": "tr",
+              "type": "PREFERRED_ASCII_TRANSLITERATED_LEGAL_NAME"
+            }
+          ],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "Ferko Signature D:6 No:175",
+              "Esentepe Mahallesi Buyukdere Caddesi Sisli"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Istanbul",
+            "region": "TR-34",
+            "country": "TR",
+            "postalCode": "34394"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "Ferko Signature D:6 No:175",
+              "Esentepe Mahallesi Buyukdere Caddesi Sisli"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Istanbul",
+            "region": "TR-34",
+            "country": "TR",
+            "postalCode": "34394"
+          },
+          "registeredAt": {
+            "id": "RA000560",
+            "other": null
+          },
+          "registeredAs": "0465112248800001",
+          "jurisdiction": "TR",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "R5UT",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2020-12-30T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [
+            {
+              "fieldType": "OtherAddress",
+              "language": "tr",
+              "type": "ALTERNATIVE_LANGUAGE_LEGAL_ADDRESS",
+              "addressLines": [
+                "Ferko Signature Plaza",
+                "Esentep",
+                "Büyükdere Cd. No:175 A Blok",
+                "Şişli"
+              ],
+              "city": "Istanbul",
+              "region": "TR-34",
+              "country": "TR",
+              "postalCode": "34394"
+            },
+            {
+              "fieldType": "OtherAddress",
+              "language": "tr",
+              "type": "ALTERNATIVE_LANGUAGE_HEADQUARTERS_ADDRESS",
+              "addressLines": [
+                "Ferko Signature Plaza",
+                "Esentep",
+                "Büyükdere Cd. No:175 A Blok",
+                "Şişli"
+              ],
+              "city": "Istanbul",
+              "region": "TR-34",
+              "country": "TR",
+              "postalCode": "34394"
+            }
+          ],
+          "eventGroups": [
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "SUPPORTING_DOCUMENTS",
+                  "effectiveDate": "2021-11-17T00:00:00Z",
+                  "recordedDate": "2025-09-25T06:44:37Z",
+                  "type": "CHANGE_LEGAL_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            },
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "SUPPORTING_DOCUMENTS",
+                  "effectiveDate": "2021-11-17T00:00:00Z",
+                  "recordedDate": "2025-09-25T06:44:37Z",
+                  "type": "CHANGE_HQ_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2024-09-20T10:47:41Z",
+          "lastUpdateDate": "2026-09-03T15:07:26Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-09-25T08:57:34Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000560",
+            "other": null
+          },
+          "validatedAs": "0465112248800001",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": null,
+        "gem": null,
+        "spglobal": [
+          "1898324804"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900HBACGKHSLFAJ31/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900HBACGKHSLFAJ31/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900HBACGKHSLFAJ31/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/254900HBACGKHSLFAJ31/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/254900HBACGKHSLFAJ31/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/254900HBACGKHSLFAJ31/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/254900HBACGKHSLFAJ31/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/254900HBACGKHSLFAJ31"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "254900BX9E5W9KJC4W46",
+      "attributes": {
+        "lei": "254900BX9E5W9KJC4W46",
+        "entity": {
+          "legalName": {
+            "name": "INFOSYS CHILE SPA",
+            "language": "es"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "Avenida Apoquindo #5950",
+              "Piso 8 Oficina 119",
+              "Las Condes"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Santiago",
+            "region": "CL-RM",
+            "country": "CL",
+            "postalCode": "7550000"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "Avenida Apoquindo #5950",
+              "Piso 8, Oficina 119",
+              "Las Condes"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Santiago",
+            "region": "CL-RM",
+            "country": "CL",
+            "postalCode": "7550000"
+          },
+          "registeredAt": {
+            "id": "RA000787",
+            "other": null
+          },
+          "registeredAs": "76813065-5",
+          "jurisdiction": "CL",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "KUUZ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2017-11-28T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2022-11-22T06:07:04Z",
+          "lastUpdateDate": "2026-11-13T07:52:14Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-11-22T12:17:06Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000787",
+            "other": null
+          },
+          "validatedAs": "76813065-5",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": null,
+        "gem": null,
+        "spglobal": [
+          "614164332"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900BX9E5W9KJC4W46/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900BX9E5W9KJC4W46/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900BX9E5W9KJC4W46/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/254900BX9E5W9KJC4W46/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/254900BX9E5W9KJC4W46/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/254900BX9E5W9KJC4W46/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/254900BX9E5W9KJC4W46/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/254900BX9E5W9KJC4W46"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "254900RNKSQG8RJMC827",
+      "attributes": {
+        "lei": "254900RNKSQG8RJMC827",
+        "entity": {
+          "legalName": {
+            "name": "INFOSYS CONSULTING LTDA.",
+            "language": "pt"
+          },
+          "otherNames": [
+            {
+              "name": "Infosys Tecnologia Do Brasil Ltda.",
+              "language": "pt",
+              "type": "PREVIOUS_LEGAL_NAME"
+            }
+          ],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "Avenida Engenheiro Luiz Carlos Berrini 105",
+              "Cidade Moncoes",
+              "14 And Cj 142"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Sao Paulo",
+            "region": "BR-SP",
+            "country": "BR",
+            "postalCode": "04571-010"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "Avenida Engenheiro Luiz Carlos Berrini 105",
+              "Cidade Moncoes",
+              "14 And Cj 142"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Sao Paulo",
+            "region": "BR-SP",
+            "country": "BR",
+            "postalCode": "04571-010"
+          },
+          "registeredAt": {
+            "id": "RA000059",
+            "other": null
+          },
+          "registeredAs": "13.875.971/0001-27",
+          "jurisdiction": "BR",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "AL8W",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2011-06-10T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": [
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "SUPPORTING_DOCUMENTS",
+                  "effectiveDate": "2024-11-21T00:00:00Z",
+                  "recordedDate": "2024-11-21T00:00:00Z",
+                  "type": "CHANGE_LEGAL_NAME",
+                  "status": "COMPLETED"
+                }
+              ]
+            },
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "SUPPORTING_DOCUMENTS",
+                  "effectiveDate": "2024-11-18T00:00:00Z",
+                  "recordedDate": "2025-11-07T07:00:15Z",
+                  "type": "CHANGE_LEGAL_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            },
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "SUPPORTING_DOCUMENTS",
+                  "effectiveDate": "2024-11-18T00:00:00Z",
+                  "recordedDate": "2025-11-07T07:00:15Z",
+                  "type": "CHANGE_HQ_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            },
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "SUPPORTING_DOCUMENTS",
+                  "effectiveDate": "2024-04-30T00:00:00Z",
+                  "recordedDate": "2024-11-21T12:28:41Z",
+                  "type": "CHANGE_LEGAL_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            },
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "SUPPORTING_DOCUMENTS",
+                  "effectiveDate": "2024-04-30T00:00:00Z",
+                  "recordedDate": "2024-11-21T12:28:41Z",
+                  "type": "CHANGE_HQ_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2022-11-22T06:06:52Z",
+          "lastUpdateDate": "2026-11-16T13:07:34Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-11-22T12:17:08Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000059",
+            "other": null
+          },
+          "validatedAs": "13.875.971/0001-27",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "br/13875971000127",
+        "qcc": "QBRA2VNN2T",
+        "gem": null,
+        "spglobal": [
+          "633842153"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900RNKSQG8RJMC827/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900RNKSQG8RJMC827/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900RNKSQG8RJMC827/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/254900RNKSQG8RJMC827/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/254900RNKSQG8RJMC827/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/254900RNKSQG8RJMC827/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/254900RNKSQG8RJMC827/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/254900RNKSQG8RJMC827"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "254900UEJOYSV39EMD74",
+      "attributes": {
+        "lei": "254900UEJOYSV39EMD74",
+        "entity": {
+          "legalName": {
+            "name": "Infosys Austria GmbH",
+            "language": "de"
+          },
+          "otherNames": [
+            {
+              "name": "Lodestone Management Consultants Gmbh",
+              "language": "de",
+              "type": "PREVIOUS_LEGAL_NAME"
+            }
+          ],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "Simmeringer Hauptstrasse 24"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Vienna",
+            "region": "AT-9",
+            "country": "AT",
+            "postalCode": "1110"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "Regus Vienna Cityport",
+              "11 Simmeringer Hauptstrasse 24"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Vienna",
+            "region": "AT-9",
+            "country": "AT",
+            "postalCode": "1110"
+          },
+          "registeredAt": {
+            "id": "RA000017",
+            "other": null
+          },
+          "registeredAs": "368136b",
+          "jurisdiction": "AT",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "AXSB",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2011-07-29T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2022-11-22T06:06:51Z",
+          "lastUpdateDate": "2026-11-13T09:22:18Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-11-22T12:17:08Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000017",
+            "other": null
+          },
+          "validatedAs": "368136b",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": "QAT2MD8U5Y",
+        "gem": null,
+        "spglobal": [
+          "1674199199"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900UEJOYSV39EMD74/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900UEJOYSV39EMD74/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900UEJOYSV39EMD74/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/254900UEJOYSV39EMD74/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/254900UEJOYSV39EMD74/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/254900UEJOYSV39EMD74/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/254900UEJOYSV39EMD74/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/254900UEJOYSV39EMD74"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "2549004WB9M6NJJD4110",
+      "attributes": {
+        "lei": "2549004WB9M6NJJD4110",
+        "entity": {
+          "legalName": {
+            "name": "Infosys Technologies (Sweden) AB",
+            "language": "sv"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "Karlavagen 108",
+              "Lift 3",
+              "9th Floor"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Stockholm",
+            "region": "SE-AB",
+            "country": "SE",
+            "postalCode": "115 26"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "Karlavagen 108",
+              "Lift 3",
+              "9th Floor"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Stockholm",
+            "region": "SE-AB",
+            "country": "SE",
+            "postalCode": "115 26"
+          },
+          "registeredAt": {
+            "id": "RA000544",
+            "other": null
+          },
+          "registeredAs": "556779-1040",
+          "jurisdiction": "SE",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "XJHM",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2009-03-05T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2022-11-22T06:06:51Z",
+          "lastUpdateDate": "2026-11-18T19:17:43Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-11-22T12:17:06Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000544",
+            "other": null
+          },
+          "validatedAs": "556779-1040",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "se/556779-1040",
+        "qcc": "QSE123D92M",
+        "gem": null,
+        "spglobal": [
+          "106475233"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/2549004WB9M6NJJD4110/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/2549004WB9M6NJJD4110/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/2549004WB9M6NJJD4110/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/2549004WB9M6NJJD4110/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/2549004WB9M6NJJD4110/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/2549004WB9M6NJJD4110/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/2549004WB9M6NJJD4110/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/2549004WB9M6NJJD4110"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "254900OSBC8GD815MZ19",
+      "attributes": {
+        "lei": "254900OSBC8GD815MZ19",
+        "entity": {
+          "legalName": {
+            "name": "INFOSYS LUXEMBOURG S.À R.L.",
+            "language": "fr"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [
+            {
+              "name": "INFOSYS LUXEMBOURG S.A R.L.",
+              "language": "fr",
+              "type": "PREFERRED_ASCII_TRANSLITERATED_LEGAL_NAME"
+            }
+          ],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "18, Boulevard De Kockelscheuer"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Luxembourg",
+            "region": "LU-LU",
+            "country": "LU",
+            "postalCode": "L-1821"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "18, Boulevard De Kockelscheuer"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Luxembourg",
+            "region": "LU-LU",
+            "country": "LU",
+            "postalCode": "L-1821"
+          },
+          "registeredAt": {
+            "id": "RA000432",
+            "other": null
+          },
+          "registeredAs": "B226573",
+          "jurisdiction": "LU",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DVXS",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2018-08-06T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2022-11-22T06:06:51Z",
+          "lastUpdateDate": "2026-11-19T16:37:42Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-11-22T12:17:08Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000432",
+            "other": null
+          },
+          "validatedAs": "B226573",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": "QLU3HC31D1",
+        "gem": null,
+        "spglobal": [
+          "718579447"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900OSBC8GD815MZ19/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900OSBC8GD815MZ19/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900OSBC8GD815MZ19/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/254900OSBC8GD815MZ19/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/254900OSBC8GD815MZ19/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/254900OSBC8GD815MZ19/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/254900OSBC8GD815MZ19/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/254900OSBC8GD815MZ19"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "254900QIKQ39NYALLA36",
+      "attributes": {
+        "lei": "254900QIKQ39NYALLA36",
+        "entity": {
+          "legalName": {
+            "name": "Инфосис Лимитид България",
+            "language": "bg"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [
+            {
+              "name": "Infosys Limited Bulgaria EOOD",
+              "language": "bg",
+              "type": "PREFERRED_ASCII_TRANSLITERATED_LEGAL_NAME"
+            }
+          ],
+          "legalAddress": {
+            "language": "bg",
+            "addressLines": [
+              "str. Черни връх № 51",
+              "bl. Офис Х Бизнес Гардън",
+              "сграда 2, fl. 2. гр. София, р-н Лозенец"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "София",
+            "region": "BG-22",
+            "country": "BG",
+            "postalCode": "1407"
+          },
+          "headquartersAddress": {
+            "language": "bg",
+            "addressLines": [
+              "str. Черни връх № 51",
+              "bl. Офис Х Бизнес Гардън",
+              "сграда 2, fl. 2. гр. София, р-н Лозенец"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "София",
+            "region": "BG-22",
+            "country": "BG",
+            "postalCode": "1407"
+          },
+          "registeredAt": {
+            "id": "RA000065",
+            "other": null
+          },
+          "registeredAs": "206218171",
+          "jurisdiction": "BG",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "WVIN",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2020-09-08T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [
+            {
+              "fieldType": "OtherAddress",
+              "language": "en",
+              "type": "ALTERNATIVE_LANGUAGE_LEGAL_ADDRESS",
+              "addressLines": [
+                "Str. Cherni Vrah No 51",
+                "Bl. Office X Business Garden",
+                "Building 2, Floor 2. Sofia, Lozenets Blvd"
+              ],
+              "city": "Sofia",
+              "region": "BG-22",
+              "country": "BG",
+              "postalCode": "1407"
+            },
+            {
+              "fieldType": "OtherAddress",
+              "language": "en",
+              "type": "ALTERNATIVE_LANGUAGE_HEADQUARTERS_ADDRESS",
+              "addressLines": [
+                "Str. Cherni Vrah No 51",
+                "Bl. Office X Business Garden",
+                "Building 2, Floor 2. Sofia, Lozenets Blvd"
+              ],
+              "city": "Sofia",
+              "region": "BG-22",
+              "country": "BG",
+              "postalCode": "1407"
+            }
+          ],
+          "eventGroups": [
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "SUPPORTING_DOCUMENTS",
+                  "effectiveDate": "2024-06-26T00:00:00Z",
+                  "recordedDate": "2024-11-15T06:15:33Z",
+                  "type": "CHANGE_HQ_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            },
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "SUPPORTING_DOCUMENTS",
+                  "effectiveDate": "2024-06-25T00:00:00Z",
+                  "recordedDate": "2024-11-15T06:15:33Z",
+                  "type": "CHANGE_LEGAL_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2022-11-22T06:06:51Z",
+          "lastUpdateDate": "2026-11-19T17:42:50Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-11-22T12:17:08Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000065",
+            "other": null
+          },
+          "validatedAs": "206218171",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": "QBGJ2CR47W",
+        "gem": null,
+        "spglobal": [
+          "1816598966"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900QIKQ39NYALLA36/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900QIKQ39NYALLA36/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900QIKQ39NYALLA36/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/254900QIKQ39NYALLA36/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/254900QIKQ39NYALLA36/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/254900QIKQ39NYALLA36/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/254900QIKQ39NYALLA36/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/254900QIKQ39NYALLA36"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "2549008YWXDCO88NKB63",
+      "attributes": {
+        "lei": "2549008YWXDCO88NKB63",
+        "entity": {
+          "legalName": {
+            "name": "Infosys Americas Inc.",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "C/O The Corporation Trust Company",
+              "Corporation Trust Center",
+              "1209 Orange Street,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Wilmington",
+            "region": "US-DE",
+            "country": "US",
+            "postalCode": "19801"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "Corporation Trust Center",
+              "1209 Orange Street,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Wilmington",
+            "region": "US-DE",
+            "country": "US",
+            "postalCode": "19801"
+          },
+          "registeredAt": {
+            "id": "RA000602",
+            "other": null
+          },
+          "registeredAs": "5357335",
+          "jurisdiction": "US-DE",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "XTIQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2013-06-25T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2022-11-22T06:06:50Z",
+          "lastUpdateDate": "2023-11-22T13:30:03Z",
+          "status": "LAPSED",
+          "nextRenewalDate": "2023-11-22T06:06:50Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000602",
+            "other": null
+          },
+          "validatedAs": "5357335",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "us_de/5357335",
+        "qcc": null,
+        "gem": null,
+        "spglobal": [
+          "1816599433"
+        ],
+        "conformityFlag": "NON_CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/2549008YWXDCO88NKB63/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/2549008YWXDCO88NKB63/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/2549008YWXDCO88NKB63/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/2549008YWXDCO88NKB63/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/2549008YWXDCO88NKB63/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/2549008YWXDCO88NKB63/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/2549008YWXDCO88NKB63/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/2549008YWXDCO88NKB63"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "254900WPE7PK1DRK5848",
+      "attributes": {
+        "lei": "254900WPE7PK1DRK5848",
+        "entity": {
+          "legalName": {
+            "name": "Infosys Technologies (China) Co. Ltd.",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "zh",
+            "addressLines": [
+              "410 室",
+              "尚科路366号21号",
+              "川和路55弄",
+              "自由贸易试验区"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "上海",
+            "region": "CN-SH",
+            "country": "CN",
+            "postalCode": "201210"
+          },
+          "headquartersAddress": {
+            "language": "zh",
+            "addressLines": [
+              "410 室",
+              "尚科路366号21号",
+              "川和路55弄",
+              "自由贸易试验区"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "上海",
+            "region": "CN-SH",
+            "country": "CN",
+            "postalCode": "201210"
+          },
+          "registeredAt": {
+            "id": "RA000092",
+            "other": null
+          },
+          "registeredAs": "913101157547751363",
+          "jurisdiction": "CN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "ECAK",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2003-10-10T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [
+            {
+              "fieldType": "OtherAddress",
+              "language": "en",
+              "type": "ALTERNATIVE_LANGUAGE_LEGAL_ADDRESS",
+              "addressLines": [
+                "Room 410",
+                "No. 366 Shangke Road, No. 21",
+                "Lane 55, Chuanhe road",
+                "Pilot Free Trade Zone"
+              ],
+              "city": "Shanghai",
+              "region": "CN-SH",
+              "country": "CN",
+              "postalCode": "201210"
+            },
+            {
+              "fieldType": "OtherAddress",
+              "language": "en",
+              "type": "ALTERNATIVE_LANGUAGE_HEADQUARTERS_ADDRESS",
+              "addressLines": [
+                "Room 410",
+                "No. 366 Shangke Road, No. 21",
+                "Lane 55, Chuanhe road",
+                "Pilot Free Trade Zone"
+              ],
+              "city": "Shanghai",
+              "region": "CN-SH",
+              "country": "CN",
+              "postalCode": "201210"
+            }
+          ],
+          "eventGroups": [
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2025-04-21T00:00:00Z",
+                  "recordedDate": "2026-11-12T06:56:50Z",
+                  "type": "CHANGE_LEGAL_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            },
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2025-04-21T00:00:00Z",
+                  "recordedDate": "2026-11-12T06:56:50Z",
+                  "type": "CHANGE_HQ_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2022-11-22T06:06:50Z",
+          "lastUpdateDate": "2026-11-13T12:22:25Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-11-22T12:17:06Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000092",
+            "other": null
+          },
+          "validatedAs": "913101157547751363",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": "QCNH0YYE2M",
+        "gem": null,
+        "spglobal": [
+          "38309120"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900WPE7PK1DRK5848/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900WPE7PK1DRK5848/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900WPE7PK1DRK5848/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/254900WPE7PK1DRK5848/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/254900WPE7PK1DRK5848/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/254900WPE7PK1DRK5848/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/254900WPE7PK1DRK5848/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/254900WPE7PK1DRK5848"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "254900TJO5JSFA33YK36",
+      "attributes": {
+        "lei": "254900TJO5JSFA33YK36",
+        "entity": {
+          "legalName": {
+            "name": "Infosys Technologies (Shanghai) Co. Ltd.",
+            "language": "en"
+          },
+          "otherNames": [
+            {
+              "name": "Infosys Technologies (Shanghai) Co. Limited",
+              "language": "en",
+              "type": "TRADING_OR_OPERATING_NAME"
+            }
+          ],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "zh",
+            "addressLines": [
+              "401 501室",
+              "E 棟",
+              "東川路 555 號",
+              "科洛尼亞聖瑪麗亞酒店"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "上海",
+            "region": "CN-SH",
+            "country": "CN",
+            "postalCode": "200241"
+          },
+          "headquartersAddress": {
+            "language": "zh",
+            "addressLines": [
+              "401 501室",
+              "E 棟",
+              "東川路 555 號",
+              "科洛尼亞聖瑪麗亞酒店"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "上海",
+            "region": "CN-SH",
+            "country": "CN",
+            "postalCode": "200241"
+          },
+          "registeredAt": {
+            "id": "RA000092",
+            "other": null
+          },
+          "registeredAs": "91310000569580636B",
+          "jurisdiction": "CN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "ECAK",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2011-02-21T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [
+            {
+              "fieldType": "OtherAddress",
+              "language": "en",
+              "type": "ALTERNATIVE_LANGUAGE_LEGAL_ADDRESS",
+              "addressLines": [
+                "Room 401 501",
+                "Building E",
+                "555 Dongchuan Road",
+                "Minhang District"
+              ],
+              "city": "Shanghai",
+              "region": "CN-SH",
+              "country": "CN",
+              "postalCode": "200241"
+            },
+            {
+              "fieldType": "OtherAddress",
+              "language": "en",
+              "type": "ALTERNATIVE_LANGUAGE_HEADQUARTERS_ADDRESS",
+              "addressLines": [
+                "Room 401 501",
+                "Building E",
+                "555 Dongchuan Road",
+                "COLONIA Santa Maria"
+              ],
+              "city": "Shanghai",
+              "region": "CN-SH",
+              "country": "CN",
+              "postalCode": "200241"
+            }
+          ],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2022-11-22T06:06:50Z",
+          "lastUpdateDate": "2026-11-13T09:47:32Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-11-22T12:17:06Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000092",
+            "other": null
+          },
+          "validatedAs": "91310000569580636B",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": "QCNFVR9GWX",
+        "gem": null,
+        "spglobal": [
+          "13698802"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900TJO5JSFA33YK36/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900TJO5JSFA33YK36/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900TJO5JSFA33YK36/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/254900TJO5JSFA33YK36/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/254900TJO5JSFA33YK36/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/254900TJO5JSFA33YK36/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/254900TJO5JSFA33YK36/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/254900TJO5JSFA33YK36"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "25490007CIS5X1AEFX40",
+      "attributes": {
+        "lei": "25490007CIS5X1AEFX40",
+        "entity": {
+          "legalName": {
+            "name": "Infosys Germany Holding GmBH",
+            "language": "de"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "de",
+            "addressLines": [
+              "OpernTurm,Bockenheimer Landstrasse 2-4"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Frankfurt am Main",
+            "region": "DE-BW",
+            "country": "DE",
+            "postalCode": "60306"
+          },
+          "headquartersAddress": {
+            "language": "de",
+            "addressLines": [
+              "OpernTurm,Bockenheimer Landstrasse 2-4"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Frankfurt am Main",
+            "region": "DE-BW",
+            "country": "DE",
+            "postalCode": "60306"
+          },
+          "registeredAt": {
+            "id": "RA000242",
+            "other": null
+          },
+          "registeredAs": "HRB 139589",
+          "jurisdiction": "DE",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "2HBR",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2021-03-22T23:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [
+            {
+              "fieldType": "OtherAddress",
+              "language": "en",
+              "type": "ALTERNATIVE_LANGUAGE_LEGAL_ADDRESS",
+              "addressLines": [
+                "Bockenheimer Landstr. 2-4",
+                "Opern Turm"
+              ],
+              "city": "Frankfurt a.Main",
+              "region": "DE-BW",
+              "country": "DE",
+              "postalCode": "60306"
+            }
+          ],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2022-11-22T05:06:52Z",
+          "lastUpdateDate": "2026-11-16T15:33:38Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-11-22T15:27:20Z",
+          "managingLou": "39120001KULK7200U106",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000242",
+            "other": null
+          },
+          "validatedAs": "HRB 139589",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": "QDEPKNVA14",
+        "gem": null,
+        "spglobal": [
+          "1816583343"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/25490007CIS5X1AEFX40/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/25490007CIS5X1AEFX40/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/25490007CIS5X1AEFX40/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/25490007CIS5X1AEFX40/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/25490007CIS5X1AEFX40/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/25490007CIS5X1AEFX40/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/25490007CIS5X1AEFX40/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/25490007CIS5X1AEFX40"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "254900VF6YH99IPSHL75",
+      "attributes": {
+        "lei": "254900VF6YH99IPSHL75",
+        "entity": {
+          "legalName": {
+            "name": "WONGDOODY, INC.",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "C/O LEGAL INC CORPORATE SERVICES, INC.",
+              "1004 4TH AVE",
+              "STE 3200"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "SEATTLE",
+            "region": "US-WA",
+            "country": "US",
+            "postalCode": "98104"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "1011 WESTERN AVE",
+              "STE 900"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "SEATTLE",
+            "region": "US-WA",
+            "country": "US",
+            "postalCode": "98104"
+          },
+          "registeredAt": {
+            "id": "RA000641",
+            "other": null
+          },
+          "registeredAs": "602 087 646",
+          "jurisdiction": "US-WA",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "NHYA",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2000-12-29T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2022-11-09T02:48:49Z",
+          "lastUpdateDate": "2025-11-10T13:30:00Z",
+          "status": "LAPSED",
+          "nextRenewalDate": "2025-11-09T14:12:43Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000641",
+            "other": null
+          },
+          "validatedAs": "602 087 646",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "us_wa/602087646",
+        "qcc": null,
+        "gem": null,
+        "spglobal": [
+          "4421886"
+        ],
+        "conformityFlag": "NON_CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900VF6YH99IPSHL75/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900VF6YH99IPSHL75/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900VF6YH99IPSHL75/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/254900VF6YH99IPSHL75/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/254900VF6YH99IPSHL75/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/254900VF6YH99IPSHL75/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/254900VF6YH99IPSHL75/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/254900VF6YH99IPSHL75"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "254900NTBGX3K7HW4726",
+      "attributes": {
+        "lei": "254900NTBGX3K7HW4726",
+        "entity": {
+          "legalName": {
+            "name": "INFOSYS ROMANIA S.R.L.",
+            "language": "ro"
+          },
+          "otherNames": [
+            {
+              "name": "Lodestone Management Consultants SRL",
+              "language": "ro",
+              "type": "PREVIOUS_LEGAL_NAME"
+            }
+          ],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "STR. CAL GRIVITEI, NR.82-98, ET.4",
+              "CLADIREA DE BIROURI THE MARK",
+              "SECTOR 1"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "BUCURESTI",
+            "region": "RO-B",
+            "country": "RO",
+            "postalCode": "010735"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "82-98th Calea Grivitei",
+              "The Mark Office Building",
+              "4th Floor, 1st District"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Bucharest",
+            "region": "RO-B",
+            "country": "RO",
+            "postalCode": "010735"
+          },
+          "registeredAt": {
+            "id": "RA000497",
+            "other": null
+          },
+          "registeredAs": "23351043",
+          "jurisdiction": "RO",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "XHN1",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2008-02-26T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": [
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "SUPPORTING_DOCUMENTS",
+                  "effectiveDate": "2024-12-11T00:00:00Z",
+                  "recordedDate": "2025-11-07T07:44:45Z",
+                  "type": "CHANGE_LEGAL_NAME",
+                  "status": "COMPLETED"
+                }
+              ]
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2022-11-09T02:48:49Z",
+          "lastUpdateDate": "2026-10-14T12:12:30Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-11-09T14:12:43Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000497",
+            "other": null
+          },
+          "validatedAs": "23351043",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "ro/23351043",
+        "qcc": "QRORXP8483",
+        "gem": null,
+        "spglobal": [
+          "669837144"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900NTBGX3K7HW4726/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900NTBGX3K7HW4726/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900NTBGX3K7HW4726/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/254900NTBGX3K7HW4726/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/254900NTBGX3K7HW4726/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/254900NTBGX3K7HW4726/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/254900NTBGX3K7HW4726/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/254900NTBGX3K7HW4726"
+      }
+    }
+  ]
+}

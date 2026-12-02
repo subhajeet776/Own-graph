@@ -1,0 +1,2293 @@
+{
+  "meta": {
+    "goldenCopy": {
+      "publishDate": "2026-12-01T08:00:00Z"
+    },
+    "pagination": {
+      "currentPage": 1,
+      "perPage": 20,
+      "from": 1,
+      "to": 17,
+      "total": 17,
+      "lastPage": 1
+    }
+  },
+  "links": {
+    "first": "https://api.gleif.org/api/v1/lei-records?filter%5Bentity.legalName%5D=Infosys+Limited&page%5Bnumber%5D=1&page%5Bsize%5D=20",
+    "last": "https://api.gleif.org/api/v1/lei-records?filter%5Bentity.legalName%5D=Infosys+Limited&page%5Bnumber%5D=1&page%5Bsize%5D=20"
+  },
+  "data": [
+    {
+      "type": "lei-records",
+      "id": "335800TYLGG93MM7PR89",
+      "attributes": {
+        "lei": "335800TYLGG93MM7PR89",
+        "entity": {
+          "legalName": {
+            "name": "INFOSYS LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "ELECTRONICS CITY, HOSUR ROAD,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "BANGALORE",
+            "region": "IN-KA",
+            "country": "IN",
+            "postalCode": "560100"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "ELECTRONICS CITY, HOSUR ROAD,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "BANGALORE",
+            "region": "IN-KA",
+            "country": "IN",
+            "postalCode": "560100"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "L85110KA1981PLC013115",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "1981-07-01T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2017-07-21T06:53:50Z",
+          "lastUpdateDate": "2026-05-30T05:56:36Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-07-20T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "L85110KA1981PLC013115",
+          "otherValidationAuthorities": []
+        },
+        "bic": [
+          "ITLDINB2XXX"
+        ],
+        "mic": null,
+        "ocid": "in/L85110KA1981PLC013115",
+        "qcc": "QINN756A6Y",
+        "gem": null,
+        "spglobal": [
+          "398006"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800TYLGG93MM7PR89/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800TYLGG93MM7PR89/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800TYLGG93MM7PR89/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/335800TYLGG93MM7PR89/direct-parent-reporting-exception"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/335800TYLGG93MM7PR89/ultimate-parent-reporting-exception"
+          }
+        },
+        "direct-children": {
+          "links": {
+            "relationship-records": "https://api.gleif.org/api/v1/lei-records/335800TYLGG93MM7PR89/direct-child-relationships",
+            "related": "https://api.gleif.org/api/v1/lei-records/335800TYLGG93MM7PR89/direct-children"
+          }
+        },
+        "ultimate-children": {
+          "links": {
+            "relationship-records": "https://api.gleif.org/api/v1/lei-records/335800TYLGG93MM7PR89/ultimate-child-relationships",
+            "related": "https://api.gleif.org/api/v1/lei-records/335800TYLGG93MM7PR89/ultimate-children"
+          }
+        },
+        "isins": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800TYLGG93MM7PR89/isins"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800TYLGG93MM7PR89"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "984500B3S06F6E7DEC35",
+      "attributes": {
+        "lei": "984500B3S06F6E7DEC35",
+        "entity": {
+          "legalName": {
+            "name": "CAERUS INFOSYS LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "71-75 Shelton Street"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Covent Garden",
+            "region": "GB-LND",
+            "country": "GB",
+            "postalCode": "WC2H 9JQ"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "71-75 Shelton Street"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Covent Garden",
+            "region": "GB-LND",
+            "country": "GB",
+            "postalCode": "WC2H 9JQ"
+          },
+          "registeredAt": {
+            "id": "RA000585",
+            "other": null
+          },
+          "registeredAs": "06642539",
+          "jurisdiction": "GB",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "H0PO",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2008-07-09T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": [
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "SUPPORTING_DOCUMENTS",
+                  "effectiveDate": "2024-05-08T00:00:00Z",
+                  "recordedDate": "2024-05-21T12:31:50Z",
+                  "type": "CHANGE_HQ_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            },
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "SUPPORTING_DOCUMENTS",
+                  "effectiveDate": "2024-05-08T00:00:00Z",
+                  "recordedDate": "2024-05-21T12:31:50Z",
+                  "type": "CHANGE_LEGAL_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2023-03-17T03:55:20Z",
+          "lastUpdateDate": "2026-01-16T04:16:20Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-03-17T03:55:21Z",
+          "managingLou": "529900T8BM49AURSDO55",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000585",
+            "other": null
+          },
+          "validatedAs": "06642539",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "gb/06642539",
+        "qcc": "QGBCF98PWN",
+        "gem": null,
+        "spglobal": [
+          "657710842"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/984500B3S06F6E7DEC35/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/984500B3S06F6E7DEC35/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/984500B3S06F6E7DEC35/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/984500B3S06F6E7DEC35/direct-parent-reporting-exception"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/984500B3S06F6E7DEC35/ultimate-parent-reporting-exception"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/984500B3S06F6E7DEC35"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "254900J6JU8YQT419F86",
+      "attributes": {
+        "lei": "254900J6JU8YQT419F86",
+        "entity": {
+          "legalName": {
+            "name": "GLOBAL INFOSYS LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "3RD FLOOR BANK HOUSE",
+              "7 ST. JOHN'S ROAD"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "HARROW",
+            "region": "GB-LND",
+            "country": "GB",
+            "postalCode": "HA1 2EY"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "3RD FLOOR BANK HOUSE",
+              "7 ST. JOHN'S ROAD"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "HARROW",
+            "region": "GB-LND",
+            "country": "GB",
+            "postalCode": "HA1 2EY"
+          },
+          "registeredAt": {
+            "id": "RA000585",
+            "other": null
+          },
+          "registeredAs": "03859864",
+          "jurisdiction": "GB",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "H0PO",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "1999-10-15T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2023-01-18T13:50:53Z",
+          "lastUpdateDate": "2026-04-01T13:46:45Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-04-01T00:00:00Z",
+          "managingLou": "213800WAVVOPS85N2205",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000585",
+            "other": null
+          },
+          "validatedAs": "03859864",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "gb/03859864",
+        "qcc": "QGBE6YGY8E",
+        "gem": null,
+        "spglobal": [
+          "698087034"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900J6JU8YQT419F86/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900J6JU8YQT419F86/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900J6JU8YQT419F86/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/254900J6JU8YQT419F86/direct-parent-reporting-exception"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/254900J6JU8YQT419F86/ultimate-parent-reporting-exception"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/254900J6JU8YQT419F86"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800WZC4XXSC969Y89",
+      "attributes": {
+        "lei": "335800WZC4XXSC969Y89",
+        "entity": {
+          "legalName": {
+            "name": "INFOSYS BPM LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "PLOT NOS. 26/3, 26/4, AND 26/6",
+              "ELECTRONICS CITY, HOSUR ROAD,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "BANGALORE",
+            "region": "IN-KA",
+            "country": "IN",
+            "postalCode": "561229"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "PLOT NOS. 26/3, 26/4, AND 26/6",
+              "ELECTRONICS CITY, HOSUR ROAD,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "BANGALORE",
+            "region": "IN-KA",
+            "country": "IN",
+            "postalCode": "561229"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U72200KA2002PLC030310",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2002-04-02T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2017-07-25T14:10:54Z",
+          "lastUpdateDate": "2026-06-04T12:12:12Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-07-24T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U72200KA2002PLC030310",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U72200KA2002PLC030310",
+        "qcc": "QINTMQV463",
+        "gem": null,
+        "spglobal": [
+          "1988732"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800WZC4XXSC969Y89/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800WZC4XXSC969Y89/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800WZC4XXSC969Y89/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800WZC4XXSC969Y89/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800WZC4XXSC969Y89/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800WZC4XXSC969Y89/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800WZC4XXSC969Y89/ultimate-parent"
+          }
+        },
+        "direct-children": {
+          "links": {
+            "relationship-records": "https://api.gleif.org/api/v1/lei-records/335800WZC4XXSC969Y89/direct-child-relationships",
+            "related": "https://api.gleif.org/api/v1/lei-records/335800WZC4XXSC969Y89/direct-children"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800WZC4XXSC969Y89"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "6488001PW3CSICBA6408",
+      "attributes": {
+        "lei": "6488001PW3CSICBA6408",
+        "entity": {
+          "legalName": {
+            "name": "ANVICA INFOSYS PRIVATE LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "SHOP NO. 14, 1ST FLOOR",
+              "RADHEYRA RESIDENCY, HATHIJAN CIRCLE",
+              "Gujarat"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Ahmedabad",
+            "region": null,
+            "country": "IN",
+            "postalCode": "382445"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "SHOP NO. 14, 1ST FLOOR",
+              "RADHEYRA RESIDENCY, HATHIJAN CIRCLE",
+              "Gujarat"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Ahmedabad",
+            "region": null,
+            "country": "IN",
+            "postalCode": "382445"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U72900GJ2019PTC111175",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "YSP9",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2019-12-04T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2026-10-22T08:31:44Z",
+          "lastUpdateDate": "2026-10-22T08:31:44Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-10-22T00:00:00Z",
+          "managingLou": "485100001PLJJ09NZT59",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U72900GJ2019PTC111175",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U72900GJ2019PTC111175",
+        "qcc": "QINRDKSC2B",
+        "gem": null,
+        "spglobal": [
+          "2026591542"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/6488001PW3CSICBA6408/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/6488001PW3CSICBA6408/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/6488001PW3CSICBA6408/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/6488001PW3CSICBA6408/direct-parent-reporting-exception"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/6488001PW3CSICBA6408/ultimate-parent-reporting-exception"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/6488001PW3CSICBA6408"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "648800KM642WY139SE84",
+      "attributes": {
+        "lei": "648800KM642WY139SE84",
+        "entity": {
+          "legalName": {
+            "name": "PERFECT INFOSYS PRIVATE LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "C/O VERDHMAN ENTERPRISES B-1044, 2ND FLOOR"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "DELHI",
+            "region": null,
+            "country": "IN",
+            "postalCode": "110006"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "3th FLOOR, WARD NO.18, Gathila Khera, Opp. Anant Syntex Ltd"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Bhilwara",
+            "region": null,
+            "country": "IN",
+            "postalCode": "311001"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U72400DL1996PTC080295",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "YSP9",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "1996-07-11T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2026-07-18T11:10:41Z",
+          "lastUpdateDate": "2026-07-18T11:10:41Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-07-18T00:00:00Z",
+          "managingLou": "485100001PLJJ09NZT59",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U72400DL1996PTC080295",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U72400DL1996PTC080295",
+        "qcc": "QINGJTUR6W",
+        "gem": null,
+        "spglobal": [
+          "1962150526"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/648800KM642WY139SE84/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/648800KM642WY139SE84/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/648800KM642WY139SE84/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/648800KM642WY139SE84/direct-parent-reporting-exception"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/648800KM642WY139SE84/ultimate-parent-reporting-exception"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/648800KM642WY139SE84"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "98450095H2EDEA73CD10",
+      "attributes": {
+        "lei": "98450095H2EDEA73CD10",
+        "entity": {
+          "legalName": {
+            "name": "SALSAN INFOSYS PRIVATE LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "D-178, Sector-74, Phase-8B, Industrial Area, Chandigarh Sector 55,Rupnagar"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "S.A.S.Nagar (Mohali)",
+            "region": "IN-PB",
+            "country": "IN",
+            "postalCode": "160055"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "D-178, Sector-74, Phase-8B, Industrial Area, Chandigarh Sector 55,Rupnagar"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "S.A.S.Nagar (Mohali)",
+            "region": "IN-PB",
+            "country": "IN",
+            "postalCode": "160055"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U72900PB2021PTC052771",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "YSP9",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2021-02-11T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2026-05-24T04:40:38Z",
+          "lastUpdateDate": "2026-05-24T04:40:38Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-05-24T04:40:40Z",
+          "managingLou": "529900T8BM49AURSDO55",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U72900PB2021PTC052771",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U72900PB2021PTC052771",
+        "qcc": "QIN2XCKCQ9",
+        "gem": null,
+        "spglobal": [
+          "2002237831"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/98450095H2EDEA73CD10/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/98450095H2EDEA73CD10/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/98450095H2EDEA73CD10/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/98450095H2EDEA73CD10/direct-parent-reporting-exception"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/98450095H2EDEA73CD10/ultimate-parent-reporting-exception"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/98450095H2EDEA73CD10"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800VFQJS5769O3913",
+      "attributes": {
+        "lei": "335800VFQJS5769O3913",
+        "entity": {
+          "legalName": {
+            "name": "KVR INFOSYS PRIVATE LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "A-6 EAST KRISHNA NAGAR, NEW DELHI"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "DELHI",
+            "region": "IN-DL",
+            "country": "IN",
+            "postalCode": "110051"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "A-6 EAST KRISHNA NAGAR, NEW DELHI"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "DELHI",
+            "region": "IN-DL",
+            "country": "IN",
+            "postalCode": "110051"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U74899DL1994PTC057880",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "YSP9",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "1994-03-15T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2025-04-25T09:41:11Z",
+          "lastUpdateDate": "2026-05-25T09:21:30Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-05-25T09:21:18Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U74899DL1994PTC057880",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U74899DL1994PTC057880",
+        "qcc": "QINFPG5T51",
+        "gem": null,
+        "spglobal": [
+          "1941157261"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800VFQJS5769O3913/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800VFQJS5769O3913/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800VFQJS5769O3913/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/335800VFQJS5769O3913/direct-parent-reporting-exception"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/335800VFQJS5769O3913/ultimate-parent-reporting-exception"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800VFQJS5769O3913"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "984500DC80E683AF3E24",
+      "attributes": {
+        "lei": "984500DC80E683AF3E24",
+        "entity": {
+          "legalName": {
+            "name": "DSL INFOSYS PRIVATE LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "PLOT NO. IT-20, EPIP IT PARK, RIICO, SITAPURA INDUSTRIAL AREA"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "JAIPUR",
+            "region": "IN-RJ",
+            "country": "IN",
+            "postalCode": "302022"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "PLOT NO. IT-20, EPIP IT PARK, RIICO, SITAPURA INDUSTRIAL AREA"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "JAIPUR",
+            "region": "IN-RJ",
+            "country": "IN",
+            "postalCode": "302022"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U72200RJ1999PTC016067",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "YSP9",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "1999-12-29T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2023-07-17T13:07:34Z",
+          "lastUpdateDate": "2026-09-04T07:41:40Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-09-06T11:56:59Z",
+          "managingLou": "529900T8BM49AURSDO55",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U72200RJ1999PTC016067",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U72200RJ1999PTC016067",
+        "qcc": "QINPV4KF1V",
+        "gem": null,
+        "spglobal": [
+          "1848256820"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/984500DC80E683AF3E24/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/984500DC80E683AF3E24/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/984500DC80E683AF3E24/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/984500DC80E683AF3E24/direct-parent-reporting-exception"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/984500DC80E683AF3E24/ultimate-parent-reporting-exception"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/984500DC80E683AF3E24"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "254900TITG96Z244Z767",
+      "attributes": {
+        "lei": "254900TITG96Z244Z767",
+        "entity": {
+          "legalName": {
+            "name": "Infosys BPM UK Limited",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "14th Floor, 10 Upper Bank Street",
+              "Canary Wharf"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "London",
+            "region": null,
+            "country": "GB",
+            "postalCode": "E14 5NP"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "14th Floor, 10 Upper Bank Street",
+              "Canary Wharf"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "London",
+            "region": null,
+            "country": "GB",
+            "postalCode": "E14 5NP"
+          },
+          "registeredAt": {
+            "id": "RA000585",
+            "other": null
+          },
+          "registeredAs": "13073459",
+          "jurisdiction": "GB",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "H0PO",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2020-12-09T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2022-11-09T02:48:49Z",
+          "lastUpdateDate": "2026-10-13T15:17:30Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-11-09T14:12:43Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000585",
+            "other": null
+          },
+          "validatedAs": "13073459",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "gb/13073459",
+        "qcc": "QGBVK3FGK3",
+        "gem": null,
+        "spglobal": [
+          "1815970374"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900TITG96Z244Z767/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900TITG96Z244Z767/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900TITG96Z244Z767/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/254900TITG96Z244Z767/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/254900TITG96Z244Z767/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/254900TITG96Z244Z767/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/254900TITG96Z244Z767/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/254900TITG96Z244Z767"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "9845008IA7C9886AC780",
+      "attributes": {
+        "lei": "9845008IA7C9886AC780",
+        "entity": {
+          "legalName": {
+            "name": "VALLUVANAD INFOSYS PRIVATE LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "2ND FLOOR, OTTAPALAM SHOPPING COMPLEX, OTTAPALAM POST PALAKKAD"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "OTTAPALAM",
+            "region": null,
+            "country": "IN",
+            "postalCode": "679101"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "2ND FLOOR, OTTAPALAM SHOPPING COMPLEX, OTTAPALAM POST PALAKKAD"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "OTTAPALAM",
+            "region": null,
+            "country": "IN",
+            "postalCode": "679101"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U72200KL2000PTC013691",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "YSP9",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2000-02-18T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": [
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "SUPPORTING_DOCUMENTS",
+                  "effectiveDate": "2026-07-26T21:00:00Z",
+                  "recordedDate": "2026-08-12T11:40:05Z",
+                  "type": "CHANGE_HQ_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            },
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "SUPPORTING_DOCUMENTS",
+                  "effectiveDate": "2026-07-26T21:00:00Z",
+                  "recordedDate": "2026-08-12T11:40:05Z",
+                  "type": "CHANGE_LEGAL_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2022-08-06T07:16:21Z",
+          "lastUpdateDate": "2026-08-12T11:40:05Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-08-12T11:40:05Z",
+          "managingLou": "529900F6BNUR3RJ2WH29",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U72200KL2000PTC013691",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U72200KL2000PTC013691",
+        "qcc": "QIN4N3CKXN",
+        "gem": null,
+        "spglobal": [
+          "1796401941"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/9845008IA7C9886AC780/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/9845008IA7C9886AC780/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/9845008IA7C9886AC780/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/9845008IA7C9886AC780/direct-parent-reporting-exception"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/9845008IA7C9886AC780/ultimate-parent-reporting-exception"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/9845008IA7C9886AC780"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "98450075C7FT0D5CF441",
+      "attributes": {
+        "lei": "98450075C7FT0D5CF441",
+        "entity": {
+          "legalName": {
+            "name": "SA INFOSYS PRIVATE LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "15, INDIA EXCHANGE PLACE 1ST FLOOR"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "KOLKATA",
+            "region": "IN-WB",
+            "country": "IN",
+            "postalCode": "700001"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "B-7, 1ST FLOOR, SAHEED NAGAR"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "BHUBANESWAR",
+            "region": "IN-OD",
+            "country": "IN",
+            "postalCode": "751007"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U72900WB2008PTC125545",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "YSP9",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2008-05-09T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2021-08-16T16:16:16Z",
+          "lastUpdateDate": "2026-09-25T11:29:44Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-09-28T05:44:58Z",
+          "managingLou": "529900T8BM49AURSDO55",
+          "corroborationLevel": "PARTIALLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U72900WB2008PTC125545",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U72900WB2008PTC125545",
+        "qcc": "QINVTWMX55",
+        "gem": null,
+        "spglobal": [
+          "1679636715"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/98450075C7FT0D5CF441/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/98450075C7FT0D5CF441/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/98450075C7FT0D5CF441/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/98450075C7FT0D5CF441/direct-parent-reporting-exception"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/98450075C7FT0D5CF441/ultimate-parent-reporting-exception"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/98450075C7FT0D5CF441"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800DB8Y6I9QW2DE42",
+      "attributes": {
+        "lei": "335800DB8Y6I9QW2DE42",
+        "entity": {
+          "legalName": {
+            "name": "ST INFOSYS PRIVATE LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "13-A",
+              "MAIN ROAD",
+              "MALVIYA NAGAR"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "JAIPUR",
+            "region": "IN-RJ",
+            "country": "IN",
+            "postalCode": "302017"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "13-A",
+              "MAIN ROAD",
+              "MALVIYA NAGAR"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "JAIPUR",
+            "region": "IN-RJ",
+            "country": "IN",
+            "postalCode": "302017"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U72200RJ1998PTC014756",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "YSP9",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "1998-04-06T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2018-06-14T12:21:08Z",
+          "lastUpdateDate": "2026-06-09T06:55:59Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-06-17T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U72200RJ1998PTC014756",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U72200RJ1998PTC014756",
+        "qcc": "QINN5Y56QQ",
+        "gem": null,
+        "spglobal": [
+          "571901449"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800DB8Y6I9QW2DE42/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800DB8Y6I9QW2DE42/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800DB8Y6I9QW2DE42/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/335800DB8Y6I9QW2DE42/direct-parent-reporting-exception"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/335800DB8Y6I9QW2DE42/ultimate-parent-reporting-exception"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800DB8Y6I9QW2DE42"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "315700A3A5GJ1RRC0U58",
+      "attributes": {
+        "lei": "315700A3A5GJ1RRC0U58",
+        "entity": {
+          "legalName": {
+            "name": "Infosys (Czech Republic) Limited s.r.o.",
+            "language": "cs"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "cs",
+            "addressLines": [
+              "Vlněna 526/1"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Brno",
+            "region": "CZ-64",
+            "country": "CZ",
+            "postalCode": "602 00"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "Plot Nos.26/3, 26/4, & 26/6, Hosur Road Electronic city"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Bangalore",
+            "region": "IN-KA",
+            "country": "IN",
+            "postalCode": "560100"
+          },
+          "registeredAt": {
+            "id": "RA000163",
+            "other": null
+          },
+          "registeredAs": "26918757",
+          "jurisdiction": "CZ",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "9HLU",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2004-02-03T23:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": [
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "SUPPORTING_DOCUMENTS",
+                  "validationReference": "https://or.justice.cz/ias/ui/rejstrik-firma.vysledky?subjektId=613312&typ=UPLNY",
+                  "effectiveDate": "2020-02-23T23:00:00Z",
+                  "recordedDate": "2022-08-21T22:00:00Z",
+                  "type": "CHANGE_LEGAL_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2014-02-27T23:00:00Z",
+          "lastUpdateDate": "2026-08-18T11:54:29Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-09-05T23:00:00Z",
+          "managingLou": "315700LK78Z7C0WMIL03",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000163",
+            "other": null
+          },
+          "validatedAs": "26918757",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "cz/26918757",
+        "qcc": "QCZK6S91RE",
+        "gem": null,
+        "spglobal": [
+          "117746985"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/315700A3A5GJ1RRC0U58/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/315700A3A5GJ1RRC0U58/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/315700A3A5GJ1RRC0U58/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/315700A3A5GJ1RRC0U58/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/315700A3A5GJ1RRC0U58/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/315700A3A5GJ1RRC0U58/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/315700A3A5GJ1RRC0U58/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/315700A3A5GJ1RRC0U58"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "254900HBACGKHSLFAJ31",
+      "attributes": {
+        "lei": "254900HBACGKHSLFAJ31",
+        "entity": {
+          "legalName": {
+            "name": "Infosys Turkey Bilgi Teknolojileri Limited Şirketi",
+            "language": "tr"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [
+            {
+              "name": "Infosys Turkey Information Technologies Limited Company",
+              "language": "tr",
+              "type": "PREFERRED_ASCII_TRANSLITERATED_LEGAL_NAME"
+            }
+          ],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "Ferko Signature D:6 No:175",
+              "Esentepe Mahallesi Buyukdere Caddesi Sisli"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Istanbul",
+            "region": "TR-34",
+            "country": "TR",
+            "postalCode": "34394"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "Ferko Signature D:6 No:175",
+              "Esentepe Mahallesi Buyukdere Caddesi Sisli"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Istanbul",
+            "region": "TR-34",
+            "country": "TR",
+            "postalCode": "34394"
+          },
+          "registeredAt": {
+            "id": "RA000560",
+            "other": null
+          },
+          "registeredAs": "0465112248800001",
+          "jurisdiction": "TR",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "R5UT",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2020-12-30T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [
+            {
+              "fieldType": "OtherAddress",
+              "language": "tr",
+              "type": "ALTERNATIVE_LANGUAGE_LEGAL_ADDRESS",
+              "addressLines": [
+                "Ferko Signature Plaza",
+                "Esentep",
+                "Büyükdere Cd. No:175 A Blok",
+                "Şişli"
+              ],
+              "city": "Istanbul",
+              "region": "TR-34",
+              "country": "TR",
+              "postalCode": "34394"
+            },
+            {
+              "fieldType": "OtherAddress",
+              "language": "tr",
+              "type": "ALTERNATIVE_LANGUAGE_HEADQUARTERS_ADDRESS",
+              "addressLines": [
+                "Ferko Signature Plaza",
+                "Esentep",
+                "Büyükdere Cd. No:175 A Blok",
+                "Şişli"
+              ],
+              "city": "Istanbul",
+              "region": "TR-34",
+              "country": "TR",
+              "postalCode": "34394"
+            }
+          ],
+          "eventGroups": [
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "SUPPORTING_DOCUMENTS",
+                  "effectiveDate": "2021-11-17T00:00:00Z",
+                  "recordedDate": "2025-09-25T06:44:37Z",
+                  "type": "CHANGE_LEGAL_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            },
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "SUPPORTING_DOCUMENTS",
+                  "effectiveDate": "2021-11-17T00:00:00Z",
+                  "recordedDate": "2025-09-25T06:44:37Z",
+                  "type": "CHANGE_HQ_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2024-09-20T10:47:41Z",
+          "lastUpdateDate": "2026-09-03T15:07:26Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-09-25T08:57:34Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000560",
+            "other": null
+          },
+          "validatedAs": "0465112248800001",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": null,
+        "gem": null,
+        "spglobal": [
+          "1898324804"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900HBACGKHSLFAJ31/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900HBACGKHSLFAJ31/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900HBACGKHSLFAJ31/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/254900HBACGKHSLFAJ31/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/254900HBACGKHSLFAJ31/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/254900HBACGKHSLFAJ31/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/254900HBACGKHSLFAJ31/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/254900HBACGKHSLFAJ31"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "984500ZBCG1479D6A424",
+      "attributes": {
+        "lei": "984500ZBCG1479D6A424",
+        "entity": {
+          "legalName": {
+            "name": "INFOSYS LIMITED EMPLOYEES GRATUITY FUND TRUST",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "Electronics City",
+              "Hosur Road"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": "c/o INFOSYS LTD",
+            "city": "Banagalore",
+            "region": "IN-KA",
+            "country": "IN",
+            "postalCode": "560100"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "Electronics City",
+              "Hosur Road"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": "c/o INFOSYS LTD",
+            "city": "Banagalore",
+            "region": "IN-KA",
+            "country": "IN",
+            "postalCode": "560100"
+          },
+          "registeredAt": {
+            "id": "RA999999",
+            "other": null
+          },
+          "registeredAs": null,
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "W9FI",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "1989-07-01T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2021-03-24T14:04:22Z",
+          "lastUpdateDate": "2026-11-18T12:54:26Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2028-01-02T10:07:56Z",
+          "managingLou": "529900T8BM49AURSDO55",
+          "corroborationLevel": "ENTITY_SUPPLIED_ONLY",
+          "validatedAt": {
+            "id": "RA999999",
+            "other": null
+          },
+          "validatedAs": null,
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": null,
+        "gem": null,
+        "spglobal": [
+          "711059469"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/984500ZBCG1479D6A424/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/984500ZBCG1479D6A424/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/984500ZBCG1479D6A424/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/984500ZBCG1479D6A424/direct-parent-reporting-exception"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/984500ZBCG1479D6A424/ultimate-parent-reporting-exception"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/984500ZBCG1479D6A424"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "9845002B6B074505A715",
+      "attributes": {
+        "lei": "9845002B6B074505A715",
+        "entity": {
+          "legalName": {
+            "name": "INFOSYS LIMITED EMPLOYEES PROVIDENT FUND TRUST",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "Plot No. 44 & 97A, III Cross",
+              "Electronics City",
+              "Hosur Road"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": "c/o Infosys Technologies Ltd",
+            "city": "Bangalore",
+            "region": "IN-KA",
+            "country": "IN",
+            "postalCode": "560100"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "Plot No. 44 & 97A, III Cross",
+              "Electronics City",
+              "Hosur Road"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": "c/o Infosys Technologies Ltd",
+            "city": "Bangalore",
+            "region": "IN-KA",
+            "country": "IN",
+            "postalCode": "560100"
+          },
+          "registeredAt": {
+            "id": "RA999999",
+            "other": null
+          },
+          "registeredAs": null,
+          "jurisdiction": "IN",
+          "category": "FUND",
+          "legalForm": {
+            "id": "JKJX",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "1996-04-26T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2020-01-03T07:44:27Z",
+          "lastUpdateDate": "2025-12-31T14:12:45Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-01-03T07:44:27Z",
+          "managingLou": "529900T8BM49AURSDO55",
+          "corroborationLevel": "ENTITY_SUPPLIED_ONLY",
+          "validatedAt": {
+            "id": "RA999999",
+            "other": null
+          },
+          "validatedAs": null,
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": null,
+        "gem": null,
+        "spglobal": [
+          "118655224"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/9845002B6B074505A715/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/9845002B6B074505A715/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/9845002B6B074505A715/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/9845002B6B074505A715/direct-parent-reporting-exception"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/9845002B6B074505A715/ultimate-parent-reporting-exception"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/9845002B6B074505A715"
+      }
+    }
+  ]
+}

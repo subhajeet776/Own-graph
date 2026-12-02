@@ -1,0 +1,910 @@
+{
+  "run": {
+    "run_id": "run_81dd8aa3cc625a94",
+    "source_system": "WIKIDATA",
+    "started_at_utc": "2026-12-02T07:10:45Z",
+    "finished_at_utc": "2026-12-02T07:10:45Z",
+    "parameters": {
+      "target_count": 5
+    },
+    "requests_attempted": 0,
+    "requests_succeeded": 0,
+    "cache_hits": 5,
+    "errors": [],
+    "records_ingested": {
+      "targets_queried": 5,
+      "exact_p1278_matches": 3,
+      "secondary_candidate_relationships": 2,
+      "quarantined_unreferenced": 7,
+      "excluded_person_records": 1
+    },
+    "status": "COMPLETED"
+  },
+  "matches": [
+    {
+      "target_name": "Tata Sons",
+      "gleif_lei": "335800YLT7FVL71YN622",
+      "gleif_entity_id": "ent_ff7acf4fa7a85909",
+      "match_method": "NAME_SEARCH_UNCONFIRMED",
+      "auto_merged_with_gleif": false,
+      "matched_qid": null,
+      "candidate_qids": [
+        "Q2377884"
+      ],
+      "candidate_summaries": [
+        {
+          "qid": "Q2377884",
+          "label": "Tata Sons",
+          "description": "Indian holding company"
+        }
+      ],
+      "labels": {
+        "en": "Tata Sons",
+        "hi": "टाटा संस"
+      },
+      "aliases": [],
+      "lei_on_wikidata": null,
+      "official_websites": [
+        "http://tata.com"
+      ],
+      "industries": [],
+      "countries": [
+        {
+          "qid": "Q668",
+          "label": "India"
+        }
+      ],
+      "classifications": [
+        {
+          "qid": "Q219577",
+          "label": "holding company"
+        }
+      ],
+      "statements": [],
+      "notes": "No P1278 LEI property on Wikidata; candidate(s) retrieved via name search and kept unmerged pending human/corroborated verification."
+    },
+    {
+      "target_name": "Tata Consultancy Services",
+      "gleif_lei": "335800ZJKU9GPQRE2U66",
+      "gleif_entity_id": "ent_75f459193b0353ce",
+      "match_method": "AMBIGUOUS_NAME_CANDIDATES",
+      "auto_merged_with_gleif": false,
+      "matched_qid": null,
+      "candidate_qids": [
+        "Q13227919",
+        "Q11282555",
+        "Q131890071"
+      ],
+      "candidate_summaries": [
+        {
+          "qid": "Q13227919",
+          "label": "Tata Consultancy Services",
+          "description": "Information technology consulting company"
+        },
+        {
+          "qid": "Q11282555",
+          "label": "Tata Consultancy Services Japan",
+          "description": null
+        },
+        {
+          "qid": "Q131890071",
+          "label": "Tata Consultancy Services Belgium NV/SA",
+          "description": null
+        }
+      ],
+      "labels": {
+        "en": "Tata Consultancy Services",
+        "hi": "टाटा कंसल्टेंसी सर्विसेज"
+      },
+      "aliases": [
+        "TCS",
+        "TATA CONSULTANCY SERVICES LIMITED (Mumbai)"
+      ],
+      "lei_on_wikidata": null,
+      "official_websites": [
+        "https://www.tcs.com/"
+      ],
+      "industries": [
+        {
+          "qid": "Q1481411",
+          "label": "IT service management"
+        },
+        {
+          "qid": "Q1540863",
+          "label": "information technology consulting"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q668",
+          "label": "India"
+        }
+      ],
+      "classifications": [
+        {
+          "qid": "Q4830453",
+          "label": "business"
+        },
+        {
+          "qid": "Q6881511",
+          "label": "enterprise"
+        },
+        {
+          "qid": "Q891723",
+          "label": "public company"
+        }
+      ],
+      "statements": [
+        {
+          "statement_id": "Q13227919$A5336B80-CA1F-4D96-84BA-EED133FFAC5D",
+          "subject_qid": "Q13227919",
+          "property_id": "P749",
+          "target_qid": "Q331715",
+          "target_label": "Tata Group",
+          "target_instance_of": [
+            "Q778575",
+            "Q161726"
+          ],
+          "rank": "normal",
+          "qualifiers": {},
+          "references": [
+            {
+              "hash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
+              "snaks": {
+                "P143": [
+                  "Q328"
+                ]
+              }
+            }
+          ],
+          "is_referenced": true,
+          "excluded_as_human": false,
+          "mapped_relationship_type": "SUBSIDIARY_OF",
+          "mapped_direction": "Q13227919 -> Q331715",
+          "promotion_status": "SECONDARY_REFERENCED_CANDIDATE",
+          "source_url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q13227919%7CQ1655008%7CQ2377884%7CQ26989%7CQ908931&format=json&props=labels%7Caliases%7Cdescriptions%7Cclaims",
+          "retrieval_timestamp": "2026-12-01T20:09:02Z"
+        },
+        {
+          "statement_id": "Q13227919$8B2D3C99-3449-4889-9840-210FB34604A3",
+          "subject_qid": "Q13227919",
+          "property_id": "P127",
+          "target_qid": "Q331715",
+          "target_label": "Tata Group",
+          "target_instance_of": [
+            "Q778575",
+            "Q161726"
+          ],
+          "rank": "normal",
+          "qualifiers": {},
+          "references": [
+            {
+              "hash": "d4bd87b862b12d99d26e86472d44f26858dee639",
+              "snaks": {
+                "P143": [
+                  "Q8447"
+                ]
+              }
+            }
+          ],
+          "is_referenced": true,
+          "excluded_as_human": false,
+          "mapped_relationship_type": "OWNED_BY",
+          "mapped_direction": "Q13227919 -> Q331715",
+          "promotion_status": "SECONDARY_REFERENCED_CANDIDATE",
+          "source_url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q13227919%7CQ1655008%7CQ2377884%7CQ26989%7CQ908931&format=json&props=labels%7Caliases%7Cdescriptions%7Cclaims",
+          "retrieval_timestamp": "2026-12-01T20:09:02Z"
+        }
+      ],
+      "notes": "No P1278 LEI property on Wikidata; candidate(s) retrieved via name search and kept unmerged pending human/corroborated verification."
+    },
+    {
+      "target_name": "Reliance Industries",
+      "gleif_lei": "5493003UOETFYRONLG31",
+      "gleif_entity_id": "ent_a4b08323fd695873",
+      "match_method": "EXACT_P1278_LEI",
+      "auto_merged_with_gleif": true,
+      "matched_qid": "Q908931",
+      "candidate_qids": [
+        "Q908931"
+      ],
+      "candidate_summaries": [],
+      "labels": {
+        "hi": "रिलायन्स इण्डस्ट्रीज",
+        "en": "Reliance Industries Limited"
+      },
+      "aliases": [
+        "Reliance Industries",
+        "Reliance",
+        "RIL"
+      ],
+      "lei_on_wikidata": "5493003UOETFYRONLG31",
+      "official_websites": [
+        "https://www.ril.com/"
+      ],
+      "industries": [
+        {
+          "qid": "Q862571",
+          "label": "petroleum industry"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q668",
+          "label": "India"
+        }
+      ],
+      "classifications": [
+        {
+          "qid": "Q778575",
+          "label": "conglomerate"
+        }
+      ],
+      "statements": [
+        {
+          "statement_id": "Q908931$8390BB35-E996-4C5A-83C5-9E375A36A112",
+          "subject_qid": "Q908931",
+          "property_id": "P127",
+          "target_qid": "Q298547",
+          "target_label": "Mukesh Ambani",
+          "target_instance_of": [
+            "Q5"
+          ],
+          "rank": "normal",
+          "qualifiers": {},
+          "references": [
+            {
+              "hash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
+              "snaks": {
+                "P143": [
+                  "Q328"
+                ]
+              }
+            }
+          ],
+          "is_referenced": true,
+          "excluded_as_human": true,
+          "mapped_relationship_type": "OWNED_BY",
+          "mapped_direction": "Q908931 -> Q298547",
+          "promotion_status": "EXCLUDED_HUMAN_OWNER",
+          "source_url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q13227919%7CQ1655008%7CQ2377884%7CQ26989%7CQ908931&format=json&props=labels%7Caliases%7Cdescriptions%7Cclaims",
+          "retrieval_timestamp": "2026-12-01T20:09:02Z"
+        },
+        {
+          "statement_id": "Q908931$F6DA90A5-60B8-4B2D-BE79-A4F4F7DFFFD2",
+          "subject_qid": "Q908931",
+          "property_id": "P355",
+          "target_qid": "Q17078993",
+          "target_label": "Network 18",
+          "target_instance_of": [
+            "Q1916382"
+          ],
+          "rank": "normal",
+          "qualifiers": {},
+          "references": [],
+          "is_referenced": false,
+          "excluded_as_human": false,
+          "mapped_relationship_type": "SUBSIDIARY_OF",
+          "mapped_direction": "Q17078993 -> Q908931",
+          "promotion_status": "QUARANTINED_UNREFERENCED",
+          "source_url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q13227919%7CQ1655008%7CQ2377884%7CQ26989%7CQ908931&format=json&props=labels%7Caliases%7Cdescriptions%7Cclaims",
+          "retrieval_timestamp": "2026-12-01T20:09:02Z"
+        },
+        {
+          "statement_id": "Q908931$B39B91DE-390F-4F85-9070-1045900FDB1E",
+          "subject_qid": "Q908931",
+          "property_id": "P355",
+          "target_qid": "Q29123941",
+          "target_label": "Reliance Industries (United States)",
+          "target_instance_of": [
+            "Q4830453"
+          ],
+          "rank": "normal",
+          "qualifiers": {},
+          "references": [],
+          "is_referenced": false,
+          "excluded_as_human": false,
+          "mapped_relationship_type": "SUBSIDIARY_OF",
+          "mapped_direction": "Q29123941 -> Q908931",
+          "promotion_status": "QUARANTINED_UNREFERENCED",
+          "source_url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q13227919%7CQ1655008%7CQ2377884%7CQ26989%7CQ908931&format=json&props=labels%7Caliases%7Cdescriptions%7Cclaims",
+          "retrieval_timestamp": "2026-12-01T20:09:02Z"
+        },
+        {
+          "statement_id": "Q908931$b72b5991-489d-3822-fcb4-4d636b802aa4",
+          "subject_qid": "Q908931",
+          "property_id": "P355",
+          "target_qid": "Q96418672",
+          "target_label": "Jio Platforms",
+          "target_instance_of": [
+            "Q783794"
+          ],
+          "rank": "normal",
+          "qualifiers": {},
+          "references": [],
+          "is_referenced": false,
+          "excluded_as_human": false,
+          "mapped_relationship_type": "SUBSIDIARY_OF",
+          "mapped_direction": "Q96418672 -> Q908931",
+          "promotion_status": "QUARANTINED_UNREFERENCED",
+          "source_url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q13227919%7CQ1655008%7CQ2377884%7CQ26989%7CQ908931&format=json&props=labels%7Caliases%7Cdescriptions%7Cclaims",
+          "retrieval_timestamp": "2026-12-01T20:09:02Z"
+        },
+        {
+          "statement_id": "Q908931$7d882dd7-4865-8887-9328-f4028d90ffd6",
+          "subject_qid": "Q908931",
+          "property_id": "P355",
+          "target_qid": "Q116736440",
+          "target_label": "Indiawin Sports",
+          "target_instance_of": [
+            "Q658255"
+          ],
+          "rank": "normal",
+          "qualifiers": {},
+          "references": [],
+          "is_referenced": false,
+          "excluded_as_human": false,
+          "mapped_relationship_type": "SUBSIDIARY_OF",
+          "mapped_direction": "Q116736440 -> Q908931",
+          "promotion_status": "QUARANTINED_UNREFERENCED",
+          "source_url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q13227919%7CQ1655008%7CQ2377884%7CQ26989%7CQ908931&format=json&props=labels%7Caliases%7Cdescriptions%7Cclaims",
+          "retrieval_timestamp": "2026-12-01T20:09:02Z"
+        }
+      ],
+      "notes": "Unambiguously matched to GLEIF entity via exact P1278 (LEI)."
+    },
+    {
+      "target_name": "Infosys",
+      "gleif_lei": "335800TYLGG93MM7PR89",
+      "gleif_entity_id": "ent_5c2136b81b735d73",
+      "match_method": "EXACT_P1278_LEI",
+      "auto_merged_with_gleif": true,
+      "matched_qid": "Q26989",
+      "candidate_qids": [
+        "Q26989"
+      ],
+      "candidate_summaries": [],
+      "labels": {
+        "hi": "Rensei",
+        "en": "Infosys limited"
+      },
+      "aliases": [
+        "Infy",
+        "Infosys Limitied",
+        "Infosys Technologies Limited",
+        "ITL",
+        "Infosys Ltd",
+        "Infosys Technologies",
+        "Infosys Limited",
+        "Infosys (India)"
+      ],
+      "lei_on_wikidata": "335800TYLGG93MM7PR89",
+      "official_websites": [
+        "https://www.infosys.com/",
+        "http://www.infosys.com/jp"
+      ],
+      "industries": [
+        {
+          "qid": "Q1481411",
+          "label": "IT service management"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q668",
+          "label": "India"
+        }
+      ],
+      "classifications": [
+        {
+          "qid": "Q4830453",
+          "label": "business"
+        },
+        {
+          "qid": "Q161726",
+          "label": "multinational corporation"
+        },
+        {
+          "qid": "Q6881511",
+          "label": "enterprise"
+        },
+        {
+          "qid": "Q891723",
+          "label": "public company"
+        }
+      ],
+      "statements": [],
+      "notes": "Unambiguously matched to GLEIF entity via exact P1278 (LEI)."
+    },
+    {
+      "target_name": "ITC",
+      "gleif_lei": "335800WLOU3OFWFTMP43",
+      "gleif_entity_id": "ent_c0b8f63440375e07",
+      "match_method": "EXACT_P1278_LEI",
+      "auto_merged_with_gleif": true,
+      "matched_qid": "Q1655008",
+      "candidate_qids": [
+        "Q1655008"
+      ],
+      "candidate_summaries": [],
+      "labels": {
+        "hi": "आई टी सी लिमिटेड",
+        "en": "ITC Limited"
+      },
+      "aliases": [
+        "Imperial Tobacco Company of India Limited",
+        "ITC"
+      ],
+      "lei_on_wikidata": "335800WLOU3OFWFTMP43",
+      "official_websites": [
+        "https://www.itcportal.com/"
+      ],
+      "industries": [
+        {
+          "qid": "Q778575",
+          "label": "conglomerate"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q668",
+          "label": "India"
+        }
+      ],
+      "classifications": [
+        {
+          "qid": "Q4830453",
+          "label": "business"
+        },
+        {
+          "qid": "Q6881511",
+          "label": "enterprise"
+        },
+        {
+          "qid": "Q891723",
+          "label": "public company"
+        }
+      ],
+      "statements": [
+        {
+          "statement_id": "Q1655008$2a3e8979-4ba2-c44a-a688-286f74ab6ab3",
+          "subject_qid": "Q1655008",
+          "property_id": "P749",
+          "target_qid": "Q2767170",
+          "target_label": "Life Insurance Corporation of India",
+          "target_instance_of": [
+            "Q2143354",
+            "Q891723"
+          ],
+          "rank": "normal",
+          "qualifiers": {},
+          "references": [],
+          "is_referenced": false,
+          "excluded_as_human": false,
+          "mapped_relationship_type": "SUBSIDIARY_OF",
+          "mapped_direction": "Q1655008 -> Q2767170",
+          "promotion_status": "QUARANTINED_UNREFERENCED",
+          "source_url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q13227919%7CQ1655008%7CQ2377884%7CQ26989%7CQ908931&format=json&props=labels%7Caliases%7Cdescriptions%7Cclaims",
+          "retrieval_timestamp": "2026-12-01T20:09:02Z"
+        },
+        {
+          "statement_id": "Q1655008$e8857391-4a03-2678-0094-dbd47db1f000",
+          "subject_qid": "Q1655008",
+          "property_id": "P355",
+          "target_qid": "Q97750844",
+          "target_label": "Sunrise Foods",
+          "target_instance_of": [
+            "Q6881511",
+            "Q4830453"
+          ],
+          "rank": "normal",
+          "qualifiers": {},
+          "references": [],
+          "is_referenced": false,
+          "excluded_as_human": false,
+          "mapped_relationship_type": "SUBSIDIARY_OF",
+          "mapped_direction": "Q97750844 -> Q1655008",
+          "promotion_status": "QUARANTINED_UNREFERENCED",
+          "source_url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q13227919%7CQ1655008%7CQ2377884%7CQ26989%7CQ908931&format=json&props=labels%7Caliases%7Cdescriptions%7Cclaims",
+          "retrieval_timestamp": "2026-12-01T20:09:02Z"
+        },
+        {
+          "statement_id": "Q1655008$cf63fb03-41ed-1c59-1623-1fead23ab992",
+          "subject_qid": "Q1655008",
+          "property_id": "P355",
+          "target_qid": "Q5128448",
+          "target_label": "Classmate Stationery",
+          "target_instance_of": [
+            "Q4830453"
+          ],
+          "rank": "normal",
+          "qualifiers": {},
+          "references": [],
+          "is_referenced": false,
+          "excluded_as_human": false,
+          "mapped_relationship_type": "SUBSIDIARY_OF",
+          "mapped_direction": "Q5128448 -> Q1655008",
+          "promotion_status": "QUARANTINED_UNREFERENCED",
+          "source_url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q13227919%7CQ1655008%7CQ2377884%7CQ26989%7CQ908931&format=json&props=labels%7Caliases%7Cdescriptions%7Cclaims",
+          "retrieval_timestamp": "2026-12-01T20:09:02Z"
+        }
+      ],
+      "notes": "Unambiguously matched to GLEIF entity via exact P1278 (LEI)."
+    }
+  ],
+  "confirmed_identifiers": [
+    {
+      "identifier_id": "id_8a481f742bd25e17",
+      "entity_id": "ent_a4b08323fd695873",
+      "scheme": "WIKIDATA_QID",
+      "value": "Q908931",
+      "authority": "WIKIDATA",
+      "is_primary": false,
+      "evidence_ids": [
+        "ev_1a49f0fe440f5fb6"
+      ]
+    },
+    {
+      "identifier_id": "id_11a7b590f118551e",
+      "entity_id": "ent_5c2136b81b735d73",
+      "scheme": "WIKIDATA_QID",
+      "value": "Q26989",
+      "authority": "WIKIDATA",
+      "is_primary": false,
+      "evidence_ids": [
+        "ev_1ddae5be82fe58e9"
+      ]
+    },
+    {
+      "identifier_id": "id_a700bc165e3a5b35",
+      "entity_id": "ent_c0b8f63440375e07",
+      "scheme": "WIKIDATA_QID",
+      "value": "Q1655008",
+      "authority": "WIKIDATA",
+      "is_primary": false,
+      "evidence_ids": [
+        "ev_95548a0b4bea5696"
+      ]
+    }
+  ],
+  "secondary_candidate_entities": [
+    {
+      "entity_id": "ent_e928407e98535909",
+      "canonical_name": "Tata Consultancy Services",
+      "entity_type": "OTHER_ORGANIZATION",
+      "jurisdiction": null,
+      "country": null,
+      "entity_status": null,
+      "registration_status": null,
+      "legal_form": null,
+      "industry": null,
+      "official_website": null,
+      "created_at_utc": "2026-12-01T20:09:02Z",
+      "updated_at_utc": "2026-12-01T20:09:02Z"
+    },
+    {
+      "entity_id": "ent_e42bea5fb9df5f54",
+      "canonical_name": "Tata Group",
+      "entity_type": "OTHER_ORGANIZATION",
+      "jurisdiction": null,
+      "country": null,
+      "entity_status": null,
+      "registration_status": null,
+      "legal_form": null,
+      "industry": null,
+      "official_website": null,
+      "created_at_utc": "2026-12-01T20:09:02Z",
+      "updated_at_utc": "2026-12-01T20:09:02Z"
+    }
+  ],
+  "secondary_relationships": [
+    {
+      "relationship_id": "rel_e858d015768350d5",
+      "source_entity_id": "ent_e928407e98535909",
+      "target_entity_id": "ent_e42bea5fb9df5f54",
+      "relationship_type": "SUBSIDIARY_OF",
+      "relationship_basis": "WIKIDATA_P749_PARENT_ORGANIZATION",
+      "relationship_status": "SECONDARY_CANDIDATE",
+      "retrieval_timestamp": "2026-12-01T20:09:02Z",
+      "registration_status": null,
+      "ownership_percentage": null,
+      "validity_start": null,
+      "validity_end": null,
+      "accounting_period_start": null,
+      "accounting_period_end": null,
+      "evidence_ids": [
+        "ev_8f35153008aa5fd2"
+      ],
+      "verification_status": "REFERENCED_SECONDARY"
+    },
+    {
+      "relationship_id": "rel_bbe4c38e42c8533b",
+      "source_entity_id": "ent_e928407e98535909",
+      "target_entity_id": "ent_e42bea5fb9df5f54",
+      "relationship_type": "OWNED_BY",
+      "relationship_basis": "WIKIDATA_P127_OWNED_BY",
+      "relationship_status": "SECONDARY_CANDIDATE",
+      "retrieval_timestamp": "2026-12-01T20:09:02Z",
+      "registration_status": null,
+      "ownership_percentage": null,
+      "validity_start": null,
+      "validity_end": null,
+      "accounting_period_start": null,
+      "accounting_period_end": null,
+      "evidence_ids": [
+        "ev_e263f018a7e251c7"
+      ],
+      "verification_status": "REFERENCED_SECONDARY"
+    }
+  ],
+  "quarantined_unreferenced": [
+    {
+      "statement_id": "Q908931$F6DA90A5-60B8-4B2D-BE79-A4F4F7DFFFD2",
+      "subject_qid": "Q908931",
+      "property_id": "P355",
+      "target_qid": "Q17078993",
+      "target_label": "Network 18",
+      "target_instance_of": [
+        "Q1916382"
+      ],
+      "rank": "normal",
+      "qualifiers": {},
+      "references": [],
+      "is_referenced": false,
+      "excluded_as_human": false,
+      "mapped_relationship_type": "SUBSIDIARY_OF",
+      "mapped_direction": "Q17078993 -> Q908931",
+      "promotion_status": "QUARANTINED_UNREFERENCED",
+      "source_url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q13227919%7CQ1655008%7CQ2377884%7CQ26989%7CQ908931&format=json&props=labels%7Caliases%7Cdescriptions%7Cclaims",
+      "retrieval_timestamp": "2026-12-01T20:09:02Z"
+    },
+    {
+      "statement_id": "Q908931$B39B91DE-390F-4F85-9070-1045900FDB1E",
+      "subject_qid": "Q908931",
+      "property_id": "P355",
+      "target_qid": "Q29123941",
+      "target_label": "Reliance Industries (United States)",
+      "target_instance_of": [
+        "Q4830453"
+      ],
+      "rank": "normal",
+      "qualifiers": {},
+      "references": [],
+      "is_referenced": false,
+      "excluded_as_human": false,
+      "mapped_relationship_type": "SUBSIDIARY_OF",
+      "mapped_direction": "Q29123941 -> Q908931",
+      "promotion_status": "QUARANTINED_UNREFERENCED",
+      "source_url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q13227919%7CQ1655008%7CQ2377884%7CQ26989%7CQ908931&format=json&props=labels%7Caliases%7Cdescriptions%7Cclaims",
+      "retrieval_timestamp": "2026-12-01T20:09:02Z"
+    },
+    {
+      "statement_id": "Q908931$b72b5991-489d-3822-fcb4-4d636b802aa4",
+      "subject_qid": "Q908931",
+      "property_id": "P355",
+      "target_qid": "Q96418672",
+      "target_label": "Jio Platforms",
+      "target_instance_of": [
+        "Q783794"
+      ],
+      "rank": "normal",
+      "qualifiers": {},
+      "references": [],
+      "is_referenced": false,
+      "excluded_as_human": false,
+      "mapped_relationship_type": "SUBSIDIARY_OF",
+      "mapped_direction": "Q96418672 -> Q908931",
+      "promotion_status": "QUARANTINED_UNREFERENCED",
+      "source_url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q13227919%7CQ1655008%7CQ2377884%7CQ26989%7CQ908931&format=json&props=labels%7Caliases%7Cdescriptions%7Cclaims",
+      "retrieval_timestamp": "2026-12-01T20:09:02Z"
+    },
+    {
+      "statement_id": "Q908931$7d882dd7-4865-8887-9328-f4028d90ffd6",
+      "subject_qid": "Q908931",
+      "property_id": "P355",
+      "target_qid": "Q116736440",
+      "target_label": "Indiawin Sports",
+      "target_instance_of": [
+        "Q658255"
+      ],
+      "rank": "normal",
+      "qualifiers": {},
+      "references": [],
+      "is_referenced": false,
+      "excluded_as_human": false,
+      "mapped_relationship_type": "SUBSIDIARY_OF",
+      "mapped_direction": "Q116736440 -> Q908931",
+      "promotion_status": "QUARANTINED_UNREFERENCED",
+      "source_url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q13227919%7CQ1655008%7CQ2377884%7CQ26989%7CQ908931&format=json&props=labels%7Caliases%7Cdescriptions%7Cclaims",
+      "retrieval_timestamp": "2026-12-01T20:09:02Z"
+    },
+    {
+      "statement_id": "Q1655008$2a3e8979-4ba2-c44a-a688-286f74ab6ab3",
+      "subject_qid": "Q1655008",
+      "property_id": "P749",
+      "target_qid": "Q2767170",
+      "target_label": "Life Insurance Corporation of India",
+      "target_instance_of": [
+        "Q2143354",
+        "Q891723"
+      ],
+      "rank": "normal",
+      "qualifiers": {},
+      "references": [],
+      "is_referenced": false,
+      "excluded_as_human": false,
+      "mapped_relationship_type": "SUBSIDIARY_OF",
+      "mapped_direction": "Q1655008 -> Q2767170",
+      "promotion_status": "QUARANTINED_UNREFERENCED",
+      "source_url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q13227919%7CQ1655008%7CQ2377884%7CQ26989%7CQ908931&format=json&props=labels%7Caliases%7Cdescriptions%7Cclaims",
+      "retrieval_timestamp": "2026-12-01T20:09:02Z"
+    },
+    {
+      "statement_id": "Q1655008$e8857391-4a03-2678-0094-dbd47db1f000",
+      "subject_qid": "Q1655008",
+      "property_id": "P355",
+      "target_qid": "Q97750844",
+      "target_label": "Sunrise Foods",
+      "target_instance_of": [
+        "Q6881511",
+        "Q4830453"
+      ],
+      "rank": "normal",
+      "qualifiers": {},
+      "references": [],
+      "is_referenced": false,
+      "excluded_as_human": false,
+      "mapped_relationship_type": "SUBSIDIARY_OF",
+      "mapped_direction": "Q97750844 -> Q1655008",
+      "promotion_status": "QUARANTINED_UNREFERENCED",
+      "source_url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q13227919%7CQ1655008%7CQ2377884%7CQ26989%7CQ908931&format=json&props=labels%7Caliases%7Cdescriptions%7Cclaims",
+      "retrieval_timestamp": "2026-12-01T20:09:02Z"
+    },
+    {
+      "statement_id": "Q1655008$cf63fb03-41ed-1c59-1623-1fead23ab992",
+      "subject_qid": "Q1655008",
+      "property_id": "P355",
+      "target_qid": "Q5128448",
+      "target_label": "Classmate Stationery",
+      "target_instance_of": [
+        "Q4830453"
+      ],
+      "rank": "normal",
+      "qualifiers": {},
+      "references": [],
+      "is_referenced": false,
+      "excluded_as_human": false,
+      "mapped_relationship_type": "SUBSIDIARY_OF",
+      "mapped_direction": "Q5128448 -> Q1655008",
+      "promotion_status": "QUARANTINED_UNREFERENCED",
+      "source_url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q13227919%7CQ1655008%7CQ2377884%7CQ26989%7CQ908931&format=json&props=labels%7Caliases%7Cdescriptions%7Cclaims",
+      "retrieval_timestamp": "2026-12-01T20:09:02Z"
+    }
+  ],
+  "excluded_person_records": [
+    {
+      "statement_id": "Q908931$8390BB35-E996-4C5A-83C5-9E375A36A112",
+      "subject_qid": "Q908931",
+      "property_id": "P127",
+      "target_qid": "Q298547",
+      "target_label": "Mukesh Ambani",
+      "target_instance_of": [
+        "Q5"
+      ],
+      "rank": "normal",
+      "qualifiers": {},
+      "references": [
+        {
+          "hash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
+          "snaks": {
+            "P143": [
+              "Q328"
+            ]
+          }
+        }
+      ],
+      "is_referenced": true,
+      "excluded_as_human": true,
+      "mapped_relationship_type": "OWNED_BY",
+      "mapped_direction": "Q908931 -> Q298547",
+      "promotion_status": "EXCLUDED_HUMAN_OWNER",
+      "source_url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q13227919%7CQ1655008%7CQ2377884%7CQ26989%7CQ908931&format=json&props=labels%7Caliases%7Cdescriptions%7Cclaims",
+      "retrieval_timestamp": "2026-12-01T20:09:02Z"
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "ev_8f35153008aa5fd2",
+      "source_system": "WIKIDATA",
+      "source_record_id": "Q13227919$A5336B80-CA1F-4D96-84BA-EED133FFAC5D",
+      "source_url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q13227919%7CQ1655008%7CQ2377884%7CQ26989%7CQ908931&format=json&props=labels%7Caliases%7Cdescriptions%7Cclaims",
+      "ingestion_run_id": "run_81dd8aa3cc625a94",
+      "retrieval_timestamp": "2026-12-01T20:09:02Z",
+      "corroboration_level": "WIKIDATA_REFERENCED",
+      "corroboration_documents": null,
+      "statement_rank": "normal",
+      "qualifiers": {},
+      "references": [
+        {
+          "hash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
+          "snaks": {
+            "P143": [
+              "Q328"
+            ]
+          }
+        }
+      ],
+      "raw_payload_path": "D:\\OwnGraphs\\data\\raw\\wikidata\\wikidata_primary_b1_5ee8e9ee08a5.json",
+      "notes": "Secondary Wikidata statement (P749); not auto-promoted to GLEIF-verified tier."
+    },
+    {
+      "evidence_id": "ev_e263f018a7e251c7",
+      "source_system": "WIKIDATA",
+      "source_record_id": "Q13227919$8B2D3C99-3449-4889-9840-210FB34604A3",
+      "source_url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q13227919%7CQ1655008%7CQ2377884%7CQ26989%7CQ908931&format=json&props=labels%7Caliases%7Cdescriptions%7Cclaims",
+      "ingestion_run_id": "run_81dd8aa3cc625a94",
+      "retrieval_timestamp": "2026-12-01T20:09:02Z",
+      "corroboration_level": "WIKIDATA_REFERENCED",
+      "corroboration_documents": null,
+      "statement_rank": "normal",
+      "qualifiers": {},
+      "references": [
+        {
+          "hash": "d4bd87b862b12d99d26e86472d44f26858dee639",
+          "snaks": {
+            "P143": [
+              "Q8447"
+            ]
+          }
+        }
+      ],
+      "raw_payload_path": "D:\\OwnGraphs\\data\\raw\\wikidata\\wikidata_primary_b1_5ee8e9ee08a5.json",
+      "notes": "Secondary Wikidata statement (P127); not auto-promoted to GLEIF-verified tier."
+    },
+    {
+      "evidence_id": "ev_1a49f0fe440f5fb6",
+      "source_system": "WIKIDATA",
+      "source_record_id": "Q908931",
+      "source_url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q13227919%7CQ1655008%7CQ2377884%7CQ26989%7CQ908931&format=json&props=labels%7Caliases%7Cdescriptions%7Cclaims",
+      "ingestion_run_id": "run_81dd8aa3cc625a94",
+      "retrieval_timestamp": "2026-12-01T20:09:02Z",
+      "corroboration_level": "EXACT_P1278_LEI_MATCH",
+      "corroboration_documents": null,
+      "statement_rank": null,
+      "qualifiers": {},
+      "references": [],
+      "raw_payload_path": "D:\\OwnGraphs\\data\\raw\\wikidata\\wikidata_primary_b1_5ee8e9ee08a5.json",
+      "notes": null
+    },
+    {
+      "evidence_id": "ev_1ddae5be82fe58e9",
+      "source_system": "WIKIDATA",
+      "source_record_id": "Q26989",
+      "source_url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q13227919%7CQ1655008%7CQ2377884%7CQ26989%7CQ908931&format=json&props=labels%7Caliases%7Cdescriptions%7Cclaims",
+      "ingestion_run_id": "run_81dd8aa3cc625a94",
+      "retrieval_timestamp": "2026-12-01T20:09:02Z",
+      "corroboration_level": "EXACT_P1278_LEI_MATCH",
+      "corroboration_documents": null,
+      "statement_rank": null,
+      "qualifiers": {},
+      "references": [],
+      "raw_payload_path": "D:\\OwnGraphs\\data\\raw\\wikidata\\wikidata_primary_b1_5ee8e9ee08a5.json",
+      "notes": null
+    },
+    {
+      "evidence_id": "ev_95548a0b4bea5696",
+      "source_system": "WIKIDATA",
+      "source_record_id": "Q1655008",
+      "source_url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q13227919%7CQ1655008%7CQ2377884%7CQ26989%7CQ908931&format=json&props=labels%7Caliases%7Cdescriptions%7Cclaims",
+      "ingestion_run_id": "run_81dd8aa3cc625a94",
+      "retrieval_timestamp": "2026-12-01T20:09:02Z",
+      "corroboration_level": "EXACT_P1278_LEI_MATCH",
+      "corroboration_documents": null,
+      "statement_rank": null,
+      "qualifiers": {},
+      "references": [],
+      "raw_payload_path": "D:\\OwnGraphs\\data\\raw\\wikidata\\wikidata_primary_b1_5ee8e9ee08a5.json",
+      "notes": null
+    }
+  ]
+}

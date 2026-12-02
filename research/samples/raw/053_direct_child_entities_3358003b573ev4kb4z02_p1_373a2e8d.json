@@ -1,0 +1,2038 @@
+{
+  "meta": {
+    "goldenCopy": {
+      "publishDate": "2026-12-01T08:00:00Z"
+    },
+    "pagination": {
+      "currentPage": 1,
+      "perPage": 15,
+      "from": 1,
+      "to": 15,
+      "total": 29,
+      "lastPage": 2
+    }
+  },
+  "links": {
+    "first": "https://api.gleif.org/api/v1/lei-records/3358003B573EV4KB4Z02/direct-children?page%5Bnumber%5D=1&page%5Bsize%5D=15",
+    "next": "https://api.gleif.org/api/v1/lei-records/3358003B573EV4KB4Z02/direct-children?page%5Bnumber%5D=2&page%5Bsize%5D=15",
+    "last": "https://api.gleif.org/api/v1/lei-records/3358003B573EV4KB4Z02/direct-children?page%5Bnumber%5D=2&page%5Bsize%5D=15"
+  },
+  "data": [
+    {
+      "type": "lei-records",
+      "id": "3358007PVG16JMS78B02",
+      "attributes": {
+        "lei": "3358007PVG16JMS78B02",
+        "entity": {
+          "legalName": {
+            "name": "MAHINDRA ELECTRIC AUTOMOBILE LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "MAHINDRA TOWER, PANDURANG BUDHKAR MARG, NR. DOORDARSHAN KENDRA, WORLI"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400018"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "MAHINDRA TOWER, PANDURANG BUDHKAR MARG, NR. DOORDARSHAN KENDRA, WORLI"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400018"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U34103MH2022PLC392623",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2022-10-24T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2022-12-20T06:00:55Z",
+          "lastUpdateDate": "2026-10-23T10:46:04Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-12-19T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U34103MH2022PLC392623",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U34103MH2022PLC392623",
+        "qcc": "QINJ7D36K7",
+        "gem": null,
+        "spglobal": [
+          "1818852226"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358007PVG16JMS78B02/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358007PVG16JMS78B02/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358007PVG16JMS78B02/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/3358007PVG16JMS78B02/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/3358007PVG16JMS78B02/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/3358007PVG16JMS78B02/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/3358007PVG16JMS78B02/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/3358007PVG16JMS78B02"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800XWN4CWOBF4GH09",
+      "attributes": {
+        "lei": "335800XWN4CWOBF4GH09",
+        "entity": {
+          "legalName": {
+            "name": "NBS INTERNATIONAL LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "10 STONE BLDG., SHOP NO.1, OPP CHOWPATTY SEA FACE,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400007"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "10 STONE BLDG., SHOP NO.1, OPP CHOWPATTY SEA FACE,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400007"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U18101MH1995PLC095482",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "1995-12-18T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2022-09-22T12:29:27Z",
+          "lastUpdateDate": "2026-08-07T08:06:23Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-09-21T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U18101MH1995PLC095482",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U18101MH1995PLC095482",
+        "qcc": "QINU9EY6K5",
+        "gem": null,
+        "spglobal": [
+          "32631220"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800XWN4CWOBF4GH09/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800XWN4CWOBF4GH09/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800XWN4CWOBF4GH09/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800XWN4CWOBF4GH09/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800XWN4CWOBF4GH09/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800XWN4CWOBF4GH09/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800XWN4CWOBF4GH09/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800XWN4CWOBF4GH09"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800T6S9RA9RU5DY03",
+      "attributes": {
+        "lei": "335800T6S9RA9RU5DY03",
+        "entity": {
+          "legalName": {
+            "name": "MLL EXPRESS SERVICES PRIVATE LIMITED",
+            "language": "en"
+          },
+          "otherNames": [
+            {
+              "name": "MERU TRAVEL SOLUTIONS PRIVATE LIMITED",
+              "language": "en",
+              "type": "PREVIOUS_LEGAL_NAME"
+            }
+          ],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "MAHINDRA TOWERS, P. K. KURNE CHOWK, WORLI, MUMBAI CITY, MUMBAI, MAHARASHTRA, INDIA,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Mumbai",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400018"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "MAHINDRA TOWERS, P. K. KURNE CHOWK, WORLI, MUMBAI CITY, MUMBAI, MAHARASHTRA, INDIA,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Mumbai",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400018"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U63040MH2006PTC165956",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "YSP9",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2006-12-03T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": [
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2024-05-28T18:30:00Z",
+                  "recordedDate": "2024-05-28T18:30:00Z",
+                  "type": "CHANGE_HQ_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            },
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2023-05-01T18:30:00Z",
+                  "recordedDate": "2023-05-01T18:30:00Z",
+                  "type": "CHANGE_LEGAL_NAME",
+                  "status": "COMPLETED"
+                }
+              ]
+            },
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2023-05-01T18:30:00Z",
+                  "recordedDate": "2023-05-01T18:30:00Z",
+                  "type": "CHANGE_LEGAL_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            },
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2023-05-01T18:30:00Z",
+                  "recordedDate": "2023-05-01T18:30:00Z",
+                  "type": "CHANGE_HQ_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2022-05-12T10:16:41Z",
+          "lastUpdateDate": "2026-04-08T05:37:14Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-05-28T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U63040MH2006PTC165956",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U63040MH2006PTC165956",
+        "qcc": "QIN5D1UVHM",
+        "gem": null,
+        "spglobal": [
+          "61146047"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800T6S9RA9RU5DY03/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800T6S9RA9RU5DY03/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800T6S9RA9RU5DY03/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800T6S9RA9RU5DY03/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800T6S9RA9RU5DY03/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800T6S9RA9RU5DY03/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800T6S9RA9RU5DY03/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800T6S9RA9RU5DY03"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800525X76CCBTP362",
+      "attributes": {
+        "lei": "335800525X76CCBTP362",
+        "entity": {
+          "legalName": {
+            "name": "MAHINDRA FIRST CHOICE WHEELS LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "GATEWAY BUILDING APOLLO BUNDER"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400001"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "GATEWAY BUILDING APOLLO BUNDER"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400001"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U64200MH1994PLC083996",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "1994-12-21T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2021-10-04T13:18:48Z",
+          "lastUpdateDate": "2026-09-10T07:15:37Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-10-03T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U64200MH1994PLC083996",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U64200MH1994PLC083996",
+        "qcc": "QINPETNX9R",
+        "gem": null,
+        "spglobal": [
+          "50205088"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800525X76CCBTP362/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800525X76CCBTP362/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800525X76CCBTP362/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800525X76CCBTP362/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800525X76CCBTP362/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800525X76CCBTP362/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800525X76CCBTP362/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800525X76CCBTP362"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800CASS5KT1AXH128",
+      "attributes": {
+        "lei": "335800CASS5KT1AXH128",
+        "entity": {
+          "legalName": {
+            "name": "MAHINDRA AEROSPACE PRIVATE LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "MAHINDRA TOWERS, P. K. KURNE CHOWK WORLI"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400018"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "PLOT NO.251 P 252 P 265 P, NARASAPURA INDUSTRIAL AREA, NARASAPURA,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "KOLAR",
+            "region": "IN-KA",
+            "country": "IN",
+            "postalCode": "563133"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U63033MH2008PTC179520",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "YSP9",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2008-02-27T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2021-09-03T14:57:09Z",
+          "lastUpdateDate": "2026-07-10T05:00:57Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-09-02T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U63033MH2008PTC179520",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U63033MH2008PTC179520",
+        "qcc": "QINS5FQ7AK",
+        "gem": null,
+        "spglobal": [
+          "127137008"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800CASS5KT1AXH128/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800CASS5KT1AXH128/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800CASS5KT1AXH128/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800CASS5KT1AXH128/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800CASS5KT1AXH128/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800CASS5KT1AXH128/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800CASS5KT1AXH128/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800CASS5KT1AXH128"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800P9VFGSD6K8DG68",
+      "attributes": {
+        "lei": "335800P9VFGSD6K8DG68",
+        "entity": {
+          "legalName": {
+            "name": "MAHINDRA TWO WHEELERS LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "Mahindra Towers, P. K. Kurne Chowk",
+              "Worli"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Mumbai",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400018"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "D1 Block, Plot. No. 18/2 (part)",
+              "Chinchwad MIDC"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Pune",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "411019"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U35911MH2008PLC185462",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2008-08-05T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2021-04-07T10:32:46Z",
+          "lastUpdateDate": "2025-04-22T17:12:29Z",
+          "status": "LAPSED",
+          "nextRenewalDate": "2025-04-22T16:20:16Z",
+          "managingLou": "529900T8BM49AURSDO55",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U35911MH2008PLC185462",
+          "otherValidationAuthorities": [
+            {
+              "validatedAt": {
+                "id": "RA000754"
+              },
+              "validatedAs": "27AAFCM6870J1Z0"
+            }
+          ]
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U35911MH2008PLC185462",
+        "qcc": "QINX4PFUK4",
+        "gem": null,
+        "spglobal": [
+          "62039781"
+        ],
+        "conformityFlag": "NON_CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800P9VFGSD6K8DG68/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800P9VFGSD6K8DG68/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800P9VFGSD6K8DG68/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800P9VFGSD6K8DG68/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800P9VFGSD6K8DG68/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800P9VFGSD6K8DG68/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800P9VFGSD6K8DG68/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800P9VFGSD6K8DG68"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800347J2QDJW6N415",
+      "attributes": {
+        "lei": "335800347J2QDJW6N415",
+        "entity": {
+          "legalName": {
+            "name": "MAHINDRA INTEGRATED BUSINESS SOLUTIONS PRIVATE LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "MAHINDRA TOWERS",
+              "P. K. KURNE CHOWK,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400018"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "MAHINDRA INFORMATION TECHNOLOGY CENTRE BUILDING,",
+              "5TH FLOOR, OPP MAHINDRA AND MAHINDRA YELLOW GATE,",
+              "AKURLI ROAD, KANDIVALI EAST,",
+              "MUMBAI SUBURBAN"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400101"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U73100MH2011PTC212468",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "YSP9",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2011-01-17T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": [
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2022-03-16T18:30:00Z",
+                  "recordedDate": "2022-03-16T18:30:00Z",
+                  "type": "CHANGE_HQ_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2021-04-06T14:00:05Z",
+          "lastUpdateDate": "2026-02-06T09:25:14Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-04-05T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U73100MH2011PTC212468",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": "QIN2BDG032",
+        "gem": null,
+        "spglobal": [
+          "427192648"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800347J2QDJW6N415/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800347J2QDJW6N415/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800347J2QDJW6N415/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800347J2QDJW6N415/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800347J2QDJW6N415/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800347J2QDJW6N415/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800347J2QDJW6N415/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800347J2QDJW6N415"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800YWK7M3Y84JR928",
+      "attributes": {
+        "lei": "335800YWK7M3Y84JR928",
+        "entity": {
+          "legalName": {
+            "name": "MAHINDRA EPC IRRIGATION LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "PLOT NO. H-109,",
+              "MIDC AMBAD,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "NASHIK",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "422010"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "PLOT NO. H-109,",
+              "MIDC AMBAD,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "NASHIK",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "422010"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "L25200MH1981PLC025731",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "1981-11-27T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2021-03-19T05:55:11Z",
+          "lastUpdateDate": "2026-02-02T13:45:00Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-03-18T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "L25200MH1981PLC025731",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/L25200MH1981PLC025731",
+        "qcc": "QINGYS59J1",
+        "gem": null,
+        "spglobal": [
+          "20342931"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800YWK7M3Y84JR928/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800YWK7M3Y84JR928/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800YWK7M3Y84JR928/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800YWK7M3Y84JR928/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800YWK7M3Y84JR928/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800YWK7M3Y84JR928/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800YWK7M3Y84JR928/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800YWK7M3Y84JR928"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800JDODUYB1AYHU57",
+      "attributes": {
+        "lei": "335800JDODUYB1AYHU57",
+        "entity": {
+          "legalName": {
+            "name": "MAHINDRA HOLIDAYS & RESORTS INDIA LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "MAHINDRA TOWERS, 1ST FLOOR, A WING DR. G. M. BHOSLE MARG, P. K. KURNE CHOWK, WORLI,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400018"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "MAHINDRA TOWERS, 1ST FLOOR, A WING DR. G. M. BHOSLE MARG, P. K. KURNE CHOWK, WORLI,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400018"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "L55101MH1996PLC405715",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "1996-09-19T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": [
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2023-08-06T18:30:00Z",
+                  "recordedDate": "2023-08-06T18:30:00Z",
+                  "type": "CHANGE_LEGAL_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            },
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2023-08-06T18:30:00Z",
+                  "recordedDate": "2023-08-06T18:30:00Z",
+                  "type": "CHANGE_HQ_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2020-08-11T09:59:14Z",
+          "lastUpdateDate": "2026-08-03T12:29:40Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-08-11T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "L55101MH1996PLC405715",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": "QIN6MS0TJU",
+        "gem": null,
+        "spglobal": [
+          "9663717"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800JDODUYB1AYHU57/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800JDODUYB1AYHU57/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800JDODUYB1AYHU57/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800JDODUYB1AYHU57/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800JDODUYB1AYHU57/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800JDODUYB1AYHU57/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800JDODUYB1AYHU57/ultimate-parent"
+          }
+        },
+        "direct-children": {
+          "links": {
+            "relationship-records": "https://api.gleif.org/api/v1/lei-records/335800JDODUYB1AYHU57/direct-child-relationships",
+            "related": "https://api.gleif.org/api/v1/lei-records/335800JDODUYB1AYHU57/direct-children"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800JDODUYB1AYHU57"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "3358008IFRZH8PH7NI43",
+      "attributes": {
+        "lei": "3358008IFRZH8PH7NI43",
+        "entity": {
+          "legalName": {
+            "name": "MAHINDRA DEFENCE SYSTEMS LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "MAHINDRA TOWERS DR GM BHOSALE MARG PK KHURNE CHOWK WORLI"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400018"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "MAHINDRA TOWERS DR GM BHOSALE MARG PK KHURNE CHOWK WORLI"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400018"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U75220MH2012PLC233889",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2012-07-29T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2020-07-21T08:57:10Z",
+          "lastUpdateDate": "2026-07-03T04:49:09Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-07-20T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U75220MH2012PLC233889",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U75220MH2012PLC233889",
+        "qcc": "QINMV6CA5F",
+        "gem": null,
+        "spglobal": [
+          "228253256"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358008IFRZH8PH7NI43/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358008IFRZH8PH7NI43/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358008IFRZH8PH7NI43/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/3358008IFRZH8PH7NI43/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/3358008IFRZH8PH7NI43/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/3358008IFRZH8PH7NI43/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/3358008IFRZH8PH7NI43/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/3358008IFRZH8PH7NI43"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "254900D1TVT99C3CSE74",
+      "attributes": {
+        "lei": "254900D1TVT99C3CSE74",
+        "entity": {
+          "legalName": {
+            "name": "Mahindra and Mahindra South Africa (Pty) Ltd",
+            "language": "en"
+          },
+          "otherNames": [
+            {
+              "name": "Mahindra SA",
+              "language": "en",
+              "type": "TRADING_OR_OPERATING_NAME"
+            }
+          ],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "SOUTHDOWNS RIDGE OFFICE PARK BLOCK",
+              "CRN JOHN VORSTER AND NELLMAPIUS DRI",
+              "SOUTHDOWNS"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "CENTURION",
+            "region": "ZA-GP",
+            "country": "ZA",
+            "postalCode": "0169"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "PO BOX 69079",
+              "HIGHVELD PARK"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "CENTURION",
+            "region": "ZA-GP",
+            "country": "ZA",
+            "postalCode": "0169"
+          },
+          "registeredAt": {
+            "id": "RA000531",
+            "other": null
+          },
+          "registeredAs": "1996/016456/07",
+          "jurisdiction": "ZA",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "GQVQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "1996-11-22T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2020-04-21T18:10:22Z",
+          "lastUpdateDate": "2025-07-02T07:00:37Z",
+          "status": "LAPSED",
+          "nextRenewalDate": "2023-06-01T16:14:50Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000531",
+            "other": null
+          },
+          "validatedAs": "1996/016456/07",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "za/1996-016456-07",
+        "qcc": null,
+        "gem": null,
+        "spglobal": [
+          "32985917"
+        ],
+        "conformityFlag": "NON_CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900D1TVT99C3CSE74/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900D1TVT99C3CSE74/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900D1TVT99C3CSE74/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/254900D1TVT99C3CSE74/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/254900D1TVT99C3CSE74/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/254900D1TVT99C3CSE74/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/254900D1TVT99C3CSE74/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/254900D1TVT99C3CSE74"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "33580034H9D1A7RNVZ76",
+      "attributes": {
+        "lei": "33580034H9D1A7RNVZ76",
+        "entity": {
+          "legalName": {
+            "name": "MAHINDRA MANULIFE INVESTMENT MANAGEMENT PRIVATE LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "UNIT NO. 204, 2ND FLOOR, AMITI BUILDING, PIRAMAL AGASTYA CORPORATE PARK LBS ROAD, KAMANI JUNCTION, K"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400070"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "UNIT NO. 204, 2ND FLOOR, AMITI BUILDING, PIRAMAL AGASTYA CORPORATE PARK LBS ROAD, KAMANI JUNCTION, K"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400070"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U65900MH2013PTC244758",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "YSP9",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2013-06-19T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2020-02-27T12:55:33Z",
+          "lastUpdateDate": "2026-06-26T05:37:06Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-02-26T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U65900MH2013PTC244758",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U65900MH2013PTC244758",
+        "qcc": "QINH3309YU",
+        "gem": null,
+        "spglobal": [
+          "381804267"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/33580034H9D1A7RNVZ76/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/33580034H9D1A7RNVZ76/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/33580034H9D1A7RNVZ76/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/33580034H9D1A7RNVZ76/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/33580034H9D1A7RNVZ76/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/33580034H9D1A7RNVZ76/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/33580034H9D1A7RNVZ76/ultimate-parent"
+          }
+        },
+        "managed-funds": {
+          "links": {
+            "relationship-records": "https://api.gleif.org/api/v1/lei-records/33580034H9D1A7RNVZ76/managed-fund-relationships",
+            "related": "https://api.gleif.org/api/v1/lei-records/33580034H9D1A7RNVZ76/managed-funds"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/33580034H9D1A7RNVZ76"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800B3DMF9XUWO6A05",
+      "attributes": {
+        "lei": "335800B3DMF9XUWO6A05",
+        "entity": {
+          "legalName": {
+            "name": "MAHINDRA LOGISTICS LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "MAHINDRA TOWERS, P. K. KURNE CHOWK WORLI,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400018"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "MAHINDRA TOWERS, P. K. KURNE CHOWK WORLI,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400018"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "L63000MH2007PLC173466",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2007-08-23T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2019-12-19T12:30:12Z",
+          "lastUpdateDate": "2026-11-04T05:56:18Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-12-18T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "L63000MH2007PLC173466",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": "QIN5SM9D0J",
+        "gem": null,
+        "spglobal": [
+          "46883720"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800B3DMF9XUWO6A05/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800B3DMF9XUWO6A05/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800B3DMF9XUWO6A05/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800B3DMF9XUWO6A05/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800B3DMF9XUWO6A05/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800B3DMF9XUWO6A05/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800B3DMF9XUWO6A05/ultimate-parent"
+          }
+        },
+        "direct-children": {
+          "links": {
+            "relationship-records": "https://api.gleif.org/api/v1/lei-records/335800B3DMF9XUWO6A05/direct-child-relationships",
+            "related": "https://api.gleif.org/api/v1/lei-records/335800B3DMF9XUWO6A05/direct-children"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800B3DMF9XUWO6A05"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800K4UQ8AHUZQAA91",
+      "attributes": {
+        "lei": "335800K4UQ8AHUZQAA91",
+        "entity": {
+          "legalName": {
+            "name": "MAHINDRA HOLDINGS LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "MAHINDRA TOWERS, P. K. KURNE CHOWK, WORLI, MUMBAI CITY, MUMBAI, MAHARASHTRA, INDIA,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400018"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "MAHINDRA TOWERS, P. K. KURNE CHOWK, WORLI, MUMBAI CITY, MUMBAI, MAHARASHTRA, INDIA,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400018"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U65993MH2007PLC175649",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2007-11-01T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2019-08-05T12:27:40Z",
+          "lastUpdateDate": "2026-07-21T09:01:43Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-08-04T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U65993MH2007PLC175649",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U65993MH2007PLC175649",
+        "qcc": "QINP2NP127",
+        "gem": null,
+        "spglobal": [
+          "62032417"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800K4UQ8AHUZQAA91/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800K4UQ8AHUZQAA91/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800K4UQ8AHUZQAA91/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800K4UQ8AHUZQAA91/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800K4UQ8AHUZQAA91/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800K4UQ8AHUZQAA91/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800K4UQ8AHUZQAA91/ultimate-parent"
+          }
+        },
+        "direct-children": {
+          "links": {
+            "relationship-records": "https://api.gleif.org/api/v1/lei-records/335800K4UQ8AHUZQAA91/direct-child-relationships",
+            "related": "https://api.gleif.org/api/v1/lei-records/335800K4UQ8AHUZQAA91/direct-children"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800K4UQ8AHUZQAA91"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "3358008DJ7B1666HLA54",
+      "attributes": {
+        "lei": "3358008DJ7B1666HLA54",
+        "entity": {
+          "legalName": {
+            "name": "MAHINDRA HZPC PRIVATE LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "MAHINDRA TOWERS, NEAR DOORDARSHAN KENDRA PANDURANG BUDHKAR MARG, WORLI"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400018"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "MAHINDRA TOWERS, NEAR DOORDARSHAN KENDRA PANDURANG BUDHKAR MARG, WORLI"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400018"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U01403MH2013PTC242474",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "YSP9",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2013-04-24T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2018-09-06T12:43:09Z",
+          "lastUpdateDate": "2026-07-30T09:10:09Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-09-05T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U01403MH2013PTC242474",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U01403MH2013PTC242474",
+        "qcc": "QIN9XJ3M2K",
+        "gem": null,
+        "spglobal": [
+          "537896027"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358008DJ7B1666HLA54/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358008DJ7B1666HLA54/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358008DJ7B1666HLA54/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/3358008DJ7B1666HLA54/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/3358008DJ7B1666HLA54/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/3358008DJ7B1666HLA54/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/3358008DJ7B1666HLA54/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/3358008DJ7B1666HLA54"
+      }
+    }
+  ]
+}

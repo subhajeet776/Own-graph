@@ -1,0 +1,2145 @@
+{
+  "meta": {
+    "goldenCopy": {
+      "publishDate": "2026-12-01T08:00:00Z"
+    },
+    "pagination": {
+      "currentPage": 3,
+      "perPage": 15,
+      "from": 31,
+      "to": 45,
+      "total": 47,
+      "lastPage": 4
+    }
+  },
+  "links": {
+    "first": "https://api.gleif.org/api/v1/lei-records/335800OTN96B3M38HC30/direct-children?page%5Bnumber%5D=1&page%5Bsize%5D=15",
+    "prev": "https://api.gleif.org/api/v1/lei-records/335800OTN96B3M38HC30/direct-children?page%5Bnumber%5D=2&page%5Bsize%5D=15",
+    "next": "https://api.gleif.org/api/v1/lei-records/335800OTN96B3M38HC30/direct-children?page%5Bnumber%5D=4&page%5Bsize%5D=15",
+    "last": "https://api.gleif.org/api/v1/lei-records/335800OTN96B3M38HC30/direct-children?page%5Bnumber%5D=4&page%5Bsize%5D=15"
+  },
+  "data": [
+    {
+      "type": "lei-records",
+      "id": "335800IOAKJZVRWKC876",
+      "attributes": {
+        "lei": "335800IOAKJZVRWKC876",
+        "entity": {
+          "legalName": {
+            "name": "NANASA PIDGAON ROAD LIMITED",
+            "language": "en"
+          },
+          "otherNames": [
+            {
+              "name": "NANASA PIDGAON ROAD PRIVATE LIMITED",
+              "language": "en",
+              "type": "PREVIOUS_LEGAL_NAME"
+            }
+          ],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "ADANI CORPORATE HOUSE, SHANTIGRAM, NEAR VAISHNO DEVI CIRCLE, S. G. HIGHWAY, KHODIYAR"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "AHMEDABAD",
+            "region": "IN-GJ",
+            "country": "IN",
+            "postalCode": "382421"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "ADANI CORPORATE HOUSE, SHANTIGRAM, NEAR VAISHNO DEVI CIRCLE, S. G. HIGHWAY, KHODIYAR"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "AHMEDABAD",
+            "region": "IN-GJ",
+            "country": "IN",
+            "postalCode": "382421"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U74999GJ2020PTC113544",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2020-05-07T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": [
+            {
+              "groupType": "CHANGE_LEGAL_FORM_AND_NAME",
+              "events": [
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2026-09-01T18:30:00Z",
+                  "recordedDate": "2026-09-01T18:30:00Z",
+                  "type": "CHANGE_LEGAL_NAME",
+                  "status": "COMPLETED"
+                },
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2026-09-01T18:30:00Z",
+                  "recordedDate": "2026-09-01T18:30:00Z",
+                  "type": "CHANGE_LEGAL_FORM",
+                  "status": "COMPLETED"
+                }
+              ]
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2020-09-04T09:45:48Z",
+          "lastUpdateDate": "2026-09-02T10:19:58Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-09-08T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U74999GJ2020PTC113544",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U74999GJ2020PTC113544",
+        "qcc": "QINM460MX8",
+        "gem": null,
+        "spglobal": [
+          "688427605"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800IOAKJZVRWKC876/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800IOAKJZVRWKC876/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800IOAKJZVRWKC876/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800IOAKJZVRWKC876/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800IOAKJZVRWKC876/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800IOAKJZVRWKC876/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800IOAKJZVRWKC876/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800IOAKJZVRWKC876"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "33580084BPFV33CLGG62",
+      "attributes": {
+        "lei": "33580084BPFV33CLGG62",
+        "entity": {
+          "legalName": {
+            "name": "TALABIRA (ODISHA) MINING LIMITED",
+            "language": "en"
+          },
+          "otherNames": [
+            {
+              "name": "TALABIRA (ODISHA) MINING PRIVATE LIMITED",
+              "language": "en",
+              "type": "PREVIOUS_LEGAL_NAME"
+            }
+          ],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "ADANI CORPORATE HOUSE, SHANTIGRAM, NEAR VAISHNO DEVI CIRCLE, S. G. HIGHWAY, KHODIYAR, AHMEDABAD"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "AHMEDABAD",
+            "region": "IN-GJ",
+            "country": "IN",
+            "postalCode": "382421"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "ADANI CORPORATE HOUSE, SHANTIGRAM, NEAR VAISHNO DEVI CIRCLE, S. G. HIGHWAY, KHODIYAR, AHMEDABAD"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "AHMEDABAD",
+            "region": "IN-GJ",
+            "country": "IN",
+            "postalCode": "382421"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U14200GJ2016PLC086246",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "YSP9",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2016-02-25T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": [
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2026-08-17T18:30:00Z",
+                  "recordedDate": "2026-08-17T18:30:00Z",
+                  "type": "CHANGE_LEGAL_NAME",
+                  "status": "COMPLETED"
+                }
+              ]
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2020-08-25T12:25:14Z",
+          "lastUpdateDate": "2026-08-18T12:43:22Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-08-17T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U14200GJ2016PLC086246",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": "QINJ5QKK7X",
+        "gem": null,
+        "spglobal": [
+          "531521837"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/33580084BPFV33CLGG62/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/33580084BPFV33CLGG62/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/33580084BPFV33CLGG62/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/33580084BPFV33CLGG62/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/33580084BPFV33CLGG62/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/33580084BPFV33CLGG62/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/33580084BPFV33CLGG62/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/33580084BPFV33CLGG62"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800CW17HDH8DK4116",
+      "attributes": {
+        "lei": "335800CW17HDH8DK4116",
+        "entity": {
+          "legalName": {
+            "name": "ADANI AIRPORT HOLDINGS LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "ADANI CORPORATE HOUSE,",
+              "SHANTIGRAM, NEAR VAISHNO DEVI CIRCLE,",
+              "S. G. HIGHWAY,",
+              "KHODIYAR,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "AHMEDABAD",
+            "region": "IN-GJ",
+            "country": "IN",
+            "postalCode": "382421"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "ADANI CORPORATE HOUSE,",
+              "SHANTIGRAM, NEAR VAISHNO DEVI CIRCLE,",
+              "S. G. HIGHWAY,",
+              "KHODIYAR,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "AHMEDABAD",
+            "region": "IN-GJ",
+            "country": "IN",
+            "postalCode": "382421"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U62100GJ2019PLC109395",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2019-08-01T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2020-08-13T14:31:39Z",
+          "lastUpdateDate": "2026-06-18T15:59:32Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-08-12T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U62100GJ2019PLC109395",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U62100GJ2019PLC109395",
+        "qcc": "QIN54RGH93",
+        "gem": null,
+        "spglobal": [
+          "654445243"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800CW17HDH8DK4116/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800CW17HDH8DK4116/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800CW17HDH8DK4116/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800CW17HDH8DK4116/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800CW17HDH8DK4116/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800CW17HDH8DK4116/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800CW17HDH8DK4116/ultimate-parent"
+          }
+        },
+        "direct-children": {
+          "links": {
+            "relationship-records": "https://api.gleif.org/api/v1/lei-records/335800CW17HDH8DK4116/direct-child-relationships",
+            "related": "https://api.gleif.org/api/v1/lei-records/335800CW17HDH8DK4116/direct-children"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800CW17HDH8DK4116"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "3358006NS2PLVFUL1N26",
+      "attributes": {
+        "lei": "3358006NS2PLVFUL1N26",
+        "entity": {
+          "legalName": {
+            "name": "MANGALURU INTERNATIONAL AIRPORT LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "ADANI CORPORATE HOUSE,",
+              "SHANTIGRAM, NEAR VAISHNO DEVI CIRCLE,",
+              "S. G. HIGHWAY,",
+              "KHODIYAR,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "AHMEDABAD",
+            "region": "IN-GJ",
+            "country": "IN",
+            "postalCode": "382421"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "ADANI CORPORATE HOUSE,",
+              "SHANTIGRAM, NEAR VAISHNO DEVI CIRCLE,",
+              "S. G. HIGHWAY,",
+              "KHODIYAR,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "AHMEDABAD",
+            "region": "IN-GJ",
+            "country": "IN",
+            "postalCode": "382421"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U63030GJ2019PLC110062",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2019-09-24T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2020-08-08T07:55:54Z",
+          "lastUpdateDate": "2026-06-18T14:49:34Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-08-07T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U63030GJ2019PLC110062",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U63030GJ2019PLC110062",
+        "qcc": "QINMPJV4BT",
+        "gem": null,
+        "spglobal": [
+          "671263572"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358006NS2PLVFUL1N26/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358006NS2PLVFUL1N26/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358006NS2PLVFUL1N26/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/3358006NS2PLVFUL1N26/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/3358006NS2PLVFUL1N26/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/3358006NS2PLVFUL1N26/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/3358006NS2PLVFUL1N26/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/3358006NS2PLVFUL1N26"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800CYLV2GGLTPKB37",
+      "attributes": {
+        "lei": "335800CYLV2GGLTPKB37",
+        "entity": {
+          "legalName": {
+            "name": "LUCKNOW INTERNATIONAL AIRPORT LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "ADANI CORPORATE HOUSE,",
+              "SHANTIGRAM, NEAR VAISHNO DEVI CIRCLE,",
+              "S. G. HIGHWAY,",
+              "KHODIYAR,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "AHMEDABAD",
+            "region": "IN-GJ",
+            "country": "IN",
+            "postalCode": "382421"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "ADANI CORPORATE HOUSE,",
+              "SHANTIGRAM, NEAR VAISHNO DEVI CIRCLE,",
+              "S. G. HIGHWAY,",
+              "KHODIYAR,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "AHMEDABAD",
+            "region": "IN-GJ",
+            "country": "IN",
+            "postalCode": "382421"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U63030GJ2019PLC109814",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2019-09-05T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2020-08-08T07:53:06Z",
+          "lastUpdateDate": "2026-06-11T10:35:51Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-08-07T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U63030GJ2019PLC109814",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U63030GJ2019PLC109814",
+        "qcc": "QINYWYFW98",
+        "gem": null,
+        "spglobal": [
+          "671263329"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800CYLV2GGLTPKB37/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800CYLV2GGLTPKB37/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800CYLV2GGLTPKB37/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800CYLV2GGLTPKB37/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800CYLV2GGLTPKB37/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800CYLV2GGLTPKB37/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800CYLV2GGLTPKB37/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800CYLV2GGLTPKB37"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800CH41IKPQLC4G43",
+      "attributes": {
+        "lei": "335800CH41IKPQLC4G43",
+        "entity": {
+          "legalName": {
+            "name": "AHMEDABAD INTERNATIONAL AIRPORT LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "ADANI CORPORATE HOUSE,",
+              "SHANTIGRAM, NEAR VAISHNO DEVI CIRCLE,",
+              "S. G. HIGHWAY,",
+              "KHODIYAR,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "AHMEDABAD",
+            "region": "IN-GJ",
+            "country": "IN",
+            "postalCode": "382421"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "ADANI CORPORATE HOUSE,",
+              "SHANTIGRAM, NEAR VAISHNO DEVI CIRCLE,",
+              "S. G. HIGHWAY,",
+              "KHODIYAR,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "AHMEDABAD",
+            "region": "IN-GJ",
+            "country": "IN",
+            "postalCode": "382421"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U63030GJ2019PLC110076",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2019-09-25T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2020-08-08T07:52:13Z",
+          "lastUpdateDate": "2026-06-10T06:40:51Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-08-07T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U63030GJ2019PLC110076",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U63030GJ2019PLC110076",
+        "qcc": "QIN7WMEQ4S",
+        "gem": null,
+        "spglobal": [
+          "671256569"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800CH41IKPQLC4G43/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800CH41IKPQLC4G43/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800CH41IKPQLC4G43/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800CH41IKPQLC4G43/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800CH41IKPQLC4G43/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800CH41IKPQLC4G43/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800CH41IKPQLC4G43/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800CH41IKPQLC4G43"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800OJLQL6RESPR318",
+      "attributes": {
+        "lei": "335800OJLQL6RESPR318",
+        "entity": {
+          "legalName": {
+            "name": "ADANI ROAD TRANSPORT LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "ADANI CORPORATE HOUSE",
+              "SHANTIGRAM, NEAR VAISHNO DEVI CIRCLE",
+              "S. G. HIGHWAY, KHODIYAR"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "AHMEDABAD",
+            "region": "IN-GJ",
+            "country": "IN",
+            "postalCode": "382421"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "ADANI CORPORATE HOUSE",
+              "SHANTIGRAM, NEAR VAISHNO DEVI CIRCLE",
+              "S. G. HIGHWAY, KHODIYAR"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "AHMEDABAD",
+            "region": "IN-GJ",
+            "country": "IN",
+            "postalCode": "382421"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U74993GJ2018PLC101340",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2018-03-15T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2020-02-27T13:04:42Z",
+          "lastUpdateDate": "2026-02-13T06:49:04Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-03-09T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U74993GJ2018PLC101340",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U74993GJ2018PLC101340",
+        "qcc": "QINTHQEH98",
+        "gem": null,
+        "spglobal": [
+          "641910505"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800OJLQL6RESPR318/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800OJLQL6RESPR318/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800OJLQL6RESPR318/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800OJLQL6RESPR318/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800OJLQL6RESPR318/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800OJLQL6RESPR318/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800OJLQL6RESPR318/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800OJLQL6RESPR318"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800R2WFRM6VPCWI89",
+      "attributes": {
+        "lei": "335800R2WFRM6VPCWI89",
+        "entity": {
+          "legalName": {
+            "name": "MANCHERIAL REPALLEWADA ROAD LIMITED",
+            "language": "en"
+          },
+          "otherNames": [
+            {
+              "name": "MANCHERIAL REPALLEWADA ROAD PRIVATE LIMITED",
+              "language": "en",
+              "type": "PREVIOUS_LEGAL_NAME"
+            }
+          ],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "ADANI CORPORATE HOUSE, SHANTIGRAM, NEAR VAISHNO DEVI CIRCLE, S. G. HIGHWAY, KHODIYAR"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "AHMEDABAD",
+            "region": "IN-GJ",
+            "country": "IN",
+            "postalCode": "382421"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "ADANI CORPORATE HOUSE, SHANTIGRAM, NEAR VAISHNO DEVI CIRCLE, S. G. HIGHWAY, KHODIYAR"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "AHMEDABAD",
+            "region": "IN-GJ",
+            "country": "IN",
+            "postalCode": "382421"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U45209GJ2019PLC107501",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2019-04-04T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": [
+            {
+              "groupType": "CHANGE_LEGAL_FORM_AND_NAME",
+              "events": [
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2026-09-14T18:30:00Z",
+                  "recordedDate": "2026-09-14T18:30:00Z",
+                  "type": "CHANGE_LEGAL_NAME",
+                  "status": "COMPLETED"
+                },
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2026-09-14T18:30:00Z",
+                  "recordedDate": "2026-09-14T18:30:00Z",
+                  "type": "CHANGE_LEGAL_FORM",
+                  "status": "COMPLETED"
+                }
+              ]
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2019-10-25T12:18:20Z",
+          "lastUpdateDate": "2026-09-15T11:48:40Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-11-09T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U45209GJ2019PLC107501",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": "QINB0NAV3M",
+        "gem": null,
+        "spglobal": [
+          "614175575"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800R2WFRM6VPCWI89/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800R2WFRM6VPCWI89/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800R2WFRM6VPCWI89/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800R2WFRM6VPCWI89/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800R2WFRM6VPCWI89/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800R2WFRM6VPCWI89/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800R2WFRM6VPCWI89/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800R2WFRM6VPCWI89"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800I898UU7VWFPL57",
+      "attributes": {
+        "lei": "335800I898UU7VWFPL57",
+        "entity": {
+          "legalName": {
+            "name": "PRAYAGRAJ WATER LIMITED",
+            "language": "en"
+          },
+          "otherNames": [
+            {
+              "name": "PRAYAGRAJ WATER PRIVATE LIMITED",
+              "language": "en",
+              "type": "PREVIOUS_LEGAL_NAME"
+            }
+          ],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "ADANI CORPORATE HOUSE, SHANTIGRAM, NEAR VAISHNO DEVI CIRCLE",
+              "S. G. HIGHWAY, KHODIYAR"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "AHMEDABAD",
+            "region": "IN-GJ",
+            "country": "IN",
+            "postalCode": "382421"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "ADANI CORPORATE HOUSE, SHANTIGRAM, NEAR VAISHNO DEVI CIRCLE",
+              "S. G. HIGHWAY, KHODIYAR"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "AHMEDABAD",
+            "region": "IN-GJ",
+            "country": "IN",
+            "postalCode": "382421"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U41000GJ2018PLC105778",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2018-12-25T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": [
+            {
+              "groupType": "CHANGE_LEGAL_FORM_AND_NAME",
+              "events": [
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2026-05-14T18:30:00Z",
+                  "recordedDate": "2026-05-14T18:30:00Z",
+                  "type": "CHANGE_LEGAL_NAME",
+                  "status": "COMPLETED"
+                },
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2026-05-14T18:30:00Z",
+                  "recordedDate": "2026-05-14T18:30:00Z",
+                  "type": "CHANGE_LEGAL_FORM",
+                  "status": "COMPLETED"
+                }
+              ]
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2019-04-30T12:06:58Z",
+          "lastUpdateDate": "2026-05-15T12:30:33Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-06-21T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U41000GJ2018PLC105778",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": "QIN9N0WS02",
+        "gem": null,
+        "spglobal": [
+          "603082258"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800I898UU7VWFPL57/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800I898UU7VWFPL57/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800I898UU7VWFPL57/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800I898UU7VWFPL57/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800I898UU7VWFPL57/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800I898UU7VWFPL57/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800I898UU7VWFPL57/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800I898UU7VWFPL57"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "33580087PNU21RTRJH61",
+      "attributes": {
+        "lei": "33580087PNU21RTRJH61",
+        "entity": {
+          "legalName": {
+            "name": "ADANI AGRI FRESH LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "ADANI CORPORATE HOUSE, SHANTIGRAM",
+              "NR. VAISHNO DEVI CIRCLE, S.G. HIGHWAY",
+              "KHODIYAR"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "AHMEDABAD",
+            "region": "IN-GJ",
+            "country": "IN",
+            "postalCode": "382421"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "ADANI CORPORATE HOUSE, SHANTIGRAM",
+              "NR. VAISHNO DEVI CIRCLE, S.G. HIGHWAY",
+              "KHODIYAR"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "AHMEDABAD",
+            "region": "IN-GJ",
+            "country": "IN",
+            "postalCode": "382421"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U63022GJ2004PLC045143",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2004-12-13T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2019-03-12T06:43:47Z",
+          "lastUpdateDate": "2026-05-11T09:45:35Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-05-11T09:45:23Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U63022GJ2004PLC045143",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U63022GJ2004PLC045143",
+        "qcc": "QINHM6YDES",
+        "gem": null,
+        "spglobal": [
+          "36310475"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/33580087PNU21RTRJH61/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/33580087PNU21RTRJH61/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/33580087PNU21RTRJH61/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/33580087PNU21RTRJH61/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/33580087PNU21RTRJH61/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/33580087PNU21RTRJH61/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/33580087PNU21RTRJH61/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/33580087PNU21RTRJH61"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "3358009XR4TEG935W439",
+      "attributes": {
+        "lei": "3358009XR4TEG935W439",
+        "entity": {
+          "legalName": {
+            "name": "ALPHA DESIGN TECHNOLOGIES PRIVATE LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "PLOT NO. 535/540 4TH PHASE PEENYA INDUSTRIAL AREA PEENYA SMALL INDUSTRIES, BANGALORE"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "BANGALORE",
+            "region": "IN-KA",
+            "country": "IN",
+            "postalCode": "560058"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "PLOT NO. 535/540 4TH PHASE PEENYA INDUSTRIAL AREA PEENYA SMALL INDUSTRIES, BANGALORE"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "BANGALORE",
+            "region": "IN-KA",
+            "country": "IN",
+            "postalCode": "560058"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U74140KA2003PTC032191",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "YSP9",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2003-07-01T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": [
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2026-09-08T18:30:00Z",
+                  "recordedDate": "2026-09-08T18:30:00Z",
+                  "type": "CHANGE_LEGAL_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            },
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2026-09-08T18:30:00Z",
+                  "recordedDate": "2026-09-08T18:30:00Z",
+                  "type": "CHANGE_HQ_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            },
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2025-09-22T18:30:00Z",
+                  "recordedDate": "2025-09-22T18:30:00Z",
+                  "type": "CHANGE_LEGAL_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            },
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2025-09-22T18:30:00Z",
+                  "recordedDate": "2025-09-22T18:30:00Z",
+                  "type": "CHANGE_HQ_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            },
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2024-10-24T18:30:00Z",
+                  "recordedDate": "2024-10-24T18:30:00Z",
+                  "type": "CHANGE_LEGAL_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            },
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2024-10-24T18:30:00Z",
+                  "recordedDate": "2024-10-24T18:30:00Z",
+                  "type": "CHANGE_HQ_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2018-11-02T12:29:45Z",
+          "lastUpdateDate": "2026-09-09T07:56:11Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-11-02T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U74140KA2003PTC032191",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U74140KA2003PTC032191",
+        "qcc": "QINN1N2QQY",
+        "gem": null,
+        "spglobal": [
+          "275690834"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358009XR4TEG935W439/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358009XR4TEG935W439/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358009XR4TEG935W439/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/3358009XR4TEG935W439/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/3358009XR4TEG935W439/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/3358009XR4TEG935W439/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/3358009XR4TEG935W439/ultimate-parent"
+          }
+        },
+        "direct-children": {
+          "links": {
+            "relationship-records": "https://api.gleif.org/api/v1/lei-records/3358009XR4TEG935W439/direct-child-relationships",
+            "related": "https://api.gleif.org/api/v1/lei-records/3358009XR4TEG935W439/direct-children"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/3358009XR4TEG935W439"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800JL3JF1DV1RNP37",
+      "attributes": {
+        "lei": "335800JL3JF1DV1RNP37",
+        "entity": {
+          "legalName": {
+            "name": "PARSA KENTE COLLIERIES LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "S-20, SECOND FLOOR, MAHIMA TRINITI PLOT NO. 05 SWEJ FARM, NEW SANGANER ROAD, SODALA"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "JAIPUR",
+            "region": "IN-RJ",
+            "country": "IN",
+            "postalCode": "302019"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "S-20, SECOND FLOOR, MAHIMA TRINITI PLOT NO. 05 SWEJ FARM, NEW SANGANER ROAD, SODALA"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "JAIPUR",
+            "region": "IN-RJ",
+            "country": "IN",
+            "postalCode": "302019"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U10200RJ2007PLC025173",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2007-10-15T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2018-08-27T12:18:48Z",
+          "lastUpdateDate": "2026-08-18T10:50:28Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-08-26T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U10200RJ2007PLC025173",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U10200RJ2007PLC025173",
+        "qcc": "QIN5AA2WHF",
+        "gem": null,
+        "spglobal": [
+          "83345495"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800JL3JF1DV1RNP37/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800JL3JF1DV1RNP37/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800JL3JF1DV1RNP37/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800JL3JF1DV1RNP37/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800JL3JF1DV1RNP37/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800JL3JF1DV1RNP37/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800JL3JF1DV1RNP37/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800JL3JF1DV1RNP37"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "3358007EYZ5BPHJRDL82",
+      "attributes": {
+        "lei": "3358007EYZ5BPHJRDL82",
+        "entity": {
+          "legalName": {
+            "name": "MUMBAI INTERNATIONAL AIRPORT LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "OFFICE OF THE AIRPORT DIRECTOR,",
+              "TERMINAL 1B",
+              "CSI AIRPORT",
+              "SANTACRUZ - EAST"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400099"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "OFFICE OF THE AIRPORT DIRECTOR,",
+              "TERMINAL 1B",
+              "CSI AIRPORT",
+              "SANTACRUZ - EAST"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400099"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U45200MH2006PLC160164",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2006-03-01T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2018-07-27T13:26:57Z",
+          "lastUpdateDate": "2026-06-26T05:37:06Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-07-26T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U45200MH2006PLC160164",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": "QINR3E1U69",
+        "gem": null,
+        "spglobal": [
+          "36339701"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358007EYZ5BPHJRDL82/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358007EYZ5BPHJRDL82/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358007EYZ5BPHJRDL82/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/3358007EYZ5BPHJRDL82/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/3358007EYZ5BPHJRDL82/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/3358007EYZ5BPHJRDL82/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/3358007EYZ5BPHJRDL82/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/3358007EYZ5BPHJRDL82"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800OMI3MIMNS6J465",
+      "attributes": {
+        "lei": "335800OMI3MIMNS6J465",
+        "entity": {
+          "legalName": {
+            "name": "BILASPUR PATHRAPALI ROAD LIMITED",
+            "language": "en"
+          },
+          "otherNames": [
+            {
+              "name": "BILASPUR PATHRAPALI ROAD PRIVATE LIMITED",
+              "language": "en",
+              "type": "PREVIOUS_LEGAL_NAME"
+            }
+          ],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "ADANI CORPORATE HOUSE SHANTIGRAM, NR VAISHNODEVI CIRCLE S G HIGHWAY, KHODIYAR KHODIYAR"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "AHMEDABAD",
+            "region": "IN-GJ",
+            "country": "IN",
+            "postalCode": "382421"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "ADANI CORPORATE HOUSE SHANTIGRAM, NR VAISHNODEVI CIRCLE S G HIGHWAY, KHODIYAR KHODIYAR"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "AHMEDABAD",
+            "region": "IN-GJ",
+            "country": "IN",
+            "postalCode": "382421"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U45500GJ2018PTC101970",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "YSP9",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2018-04-19T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": [
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2026-03-16T18:30:00Z",
+                  "recordedDate": "2026-03-16T18:30:00Z",
+                  "type": "CHANGE_LEGAL_NAME",
+                  "status": "COMPLETED"
+                }
+              ]
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2018-07-24T13:00:43Z",
+          "lastUpdateDate": "2026-07-02T01:17:17Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-07-27T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U45500GJ2018PTC101970",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U45500GJ2018PTC101970",
+        "qcc": "QIN7DUBW21",
+        "gem": null,
+        "spglobal": [
+          "575879581"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800OMI3MIMNS6J465/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800OMI3MIMNS6J465/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800OMI3MIMNS6J465/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800OMI3MIMNS6J465/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800OMI3MIMNS6J465/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800OMI3MIMNS6J465/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800OMI3MIMNS6J465/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800OMI3MIMNS6J465"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "549300YN252N85IFEU88",
+      "attributes": {
+        "lei": "549300YN252N85IFEU88",
+        "entity": {
+          "legalName": {
+            "name": "ADANI GLOBAL PTE. LTD.",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "3 ANSON ROAD"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": "#22-01 SPRINGLEAF TOWER",
+            "mailRouting": null,
+            "city": "SINGAPORE",
+            "region": "SG-01",
+            "country": "SG",
+            "postalCode": "079909"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "3 ANSON ROAD"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": "#22-01 SPRINGLEAF TOWER",
+            "mailRouting": null,
+            "city": "SINGAPORE",
+            "region": "SG-01",
+            "country": "SG",
+            "postalCode": "079909"
+          },
+          "registeredAt": {
+            "id": "RA000523",
+            "other": null
+          },
+          "registeredAs": "200003047N",
+          "jurisdiction": "SG",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "IWZF",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2000-04-08T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2017-12-19T21:31:00Z",
+          "lastUpdateDate": "2026-11-28T16:15:33Z",
+          "status": "LAPSED",
+          "nextRenewalDate": "2026-11-28T00:00:00Z",
+          "managingLou": "52990034RLKT0WSOAM90",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000523",
+            "other": null
+          },
+          "validatedAs": "200003047N",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "sg/200003047N",
+        "qcc": "QSGKGCAQH9",
+        "gem": "E100001000902",
+        "spglobal": [
+          "22799546"
+        ],
+        "conformityFlag": "NON_CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300YN252N85IFEU88/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300YN252N85IFEU88/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300YN252N85IFEU88/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/549300YN252N85IFEU88/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/549300YN252N85IFEU88/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/549300YN252N85IFEU88/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/549300YN252N85IFEU88/ultimate-parent"
+          }
+        },
+        "direct-children": {
+          "links": {
+            "relationship-records": "https://api.gleif.org/api/v1/lei-records/549300YN252N85IFEU88/direct-child-relationships",
+            "related": "https://api.gleif.org/api/v1/lei-records/549300YN252N85IFEU88/direct-children"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/549300YN252N85IFEU88"
+      }
+    }
+  ]
+}

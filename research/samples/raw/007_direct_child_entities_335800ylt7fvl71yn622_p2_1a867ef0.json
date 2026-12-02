@@ -1,0 +1,1030 @@
+{
+  "meta": {
+    "goldenCopy": {
+      "publishDate": "2026-12-01T08:00:00Z"
+    },
+    "pagination": {
+      "currentPage": 2,
+      "perPage": 15,
+      "from": 16,
+      "to": 22,
+      "total": 22,
+      "lastPage": 2
+    }
+  },
+  "links": {
+    "first": "https://api.gleif.org/api/v1/lei-records/335800YLT7FVL71YN622/direct-children?page%5Bnumber%5D=1&page%5Bsize%5D=15",
+    "prev": "https://api.gleif.org/api/v1/lei-records/335800YLT7FVL71YN622/direct-children?page%5Bnumber%5D=1&page%5Bsize%5D=15",
+    "last": "https://api.gleif.org/api/v1/lei-records/335800YLT7FVL71YN622/direct-children?page%5Bnumber%5D=2&page%5Bsize%5D=15"
+  },
+  "data": [
+    {
+      "type": "lei-records",
+      "id": "335800MYCFOZT39NSA29",
+      "attributes": {
+        "lei": "335800MYCFOZT39NSA29",
+        "entity": {
+          "legalName": {
+            "name": "TATA SIA AIRLINES LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "INTELLION EDGE, TOWER A, 9TH & 10TH FLOOR",
+              "SOUTH PERIPHERAL ROAD, SECTOR-72, GURUGRAM, HARYANA -"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "GURUGRAM",
+            "region": "IN-HR",
+            "country": "IN",
+            "postalCode": "122101"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "INTELLION EDGE, TOWER A, 9TH & 10TH FLOOR",
+              "SOUTH PERIPHERAL ROAD, SECTOR-72, GURUGRAM, HARYANA -"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "GURUGRAM",
+            "region": "IN-HR",
+            "country": "IN",
+            "postalCode": "122101"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U62200HR2013PLC111543",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2013-11-04T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": [
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2024-01-23T18:30:00Z",
+                  "recordedDate": "2024-01-23T18:30:00Z",
+                  "type": "CHANGE_LEGAL_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            },
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2024-01-23T18:30:00Z",
+                  "recordedDate": "2024-01-23T18:30:00Z",
+                  "type": "CHANGE_HQ_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2018-01-18T13:15:24Z",
+          "lastUpdateDate": "2025-02-10T16:45:03Z",
+          "status": "LAPSED",
+          "nextRenewalDate": "2025-02-09T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U62200HR2013PLC111543",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": "QINS7TMAC5",
+        "gem": null,
+        "spglobal": [
+          "250242279"
+        ],
+        "conformityFlag": "NON_CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800MYCFOZT39NSA29/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800MYCFOZT39NSA29/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800MYCFOZT39NSA29/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800MYCFOZT39NSA29/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800MYCFOZT39NSA29/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800MYCFOZT39NSA29/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800MYCFOZT39NSA29/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800MYCFOZT39NSA29"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800H4K2JMMFX2VY06",
+      "attributes": {
+        "lei": "335800H4K2JMMFX2VY06",
+        "entity": {
+          "legalName": {
+            "name": "TATA AUTOCOMP SYSTEMS LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "TACO HOUSE, PLOT NO. 20/B, F. P. NO. 85, V. G. DAMLE PATH, OFF. LAW COLLEGE ROAD, ERANDWANE,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "PUNE",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "411004"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "TACO HOUSE, PLOT NO. 20/B, F. P. NO. 85, V. G. DAMLE PATH, OFF. LAW COLLEGE ROAD, ERANDWANE,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "PUNE",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "411004"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U30204PN1995PLC158999",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "1995-10-16T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2017-10-27T09:02:20Z",
+          "lastUpdateDate": "2026-10-07T12:11:42Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-10-27T05:16:34Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U30204PN1995PLC158999",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": "QIN38FHCJ6",
+        "gem": null,
+        "spglobal": [
+          "12934137"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800H4K2JMMFX2VY06/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800H4K2JMMFX2VY06/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800H4K2JMMFX2VY06/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800H4K2JMMFX2VY06/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800H4K2JMMFX2VY06/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800H4K2JMMFX2VY06/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800H4K2JMMFX2VY06/ultimate-parent"
+          }
+        },
+        "direct-children": {
+          "links": {
+            "relationship-records": "https://api.gleif.org/api/v1/lei-records/335800H4K2JMMFX2VY06/direct-child-relationships",
+            "related": "https://api.gleif.org/api/v1/lei-records/335800H4K2JMMFX2VY06/direct-children"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800H4K2JMMFX2VY06"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800HK1I7Z9G1E1H87",
+      "attributes": {
+        "lei": "335800HK1I7Z9G1E1H87",
+        "entity": {
+          "legalName": {
+            "name": "TATA ADVANCED SYSTEMS LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "HARDWARE PARK, PLOT NO. 21, SY NO. 1/1 IMARAT KANCHA, RAVIRYALA VILLAGE MAHESHWARAM MANDAL"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "HYDERABAD",
+            "region": "IN-TS",
+            "country": "IN",
+            "postalCode": "501218"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "HARDWARE PARK, PLOT NO. 21, SY NO. 1/1 IMARAT KANCHA, RAVIRYALA VILLAGE MAHESHWARAM MANDAL"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "HYDERABAD",
+            "region": "IN-TS",
+            "country": "IN",
+            "postalCode": "501218"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U72900TG2006PLC077939",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2006-09-18T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2017-10-03T09:16:16Z",
+          "lastUpdateDate": "2026-08-14T13:35:12Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-10-06T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U72900TG2006PLC077939",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U72900TG2006PLC077939",
+        "qcc": "QIN5CVNEWK",
+        "gem": null,
+        "spglobal": [
+          "41272252"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800HK1I7Z9G1E1H87/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800HK1I7Z9G1E1H87/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800HK1I7Z9G1E1H87/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800HK1I7Z9G1E1H87/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800HK1I7Z9G1E1H87/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800HK1I7Z9G1E1H87/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800HK1I7Z9G1E1H87/ultimate-parent"
+          }
+        },
+        "direct-children": {
+          "links": {
+            "relationship-records": "https://api.gleif.org/api/v1/lei-records/335800HK1I7Z9G1E1H87/direct-child-relationships",
+            "related": "https://api.gleif.org/api/v1/lei-records/335800HK1I7Z9G1E1H87/direct-children"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800HK1I7Z9G1E1H87"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800OWLDKWXSI48N33",
+      "attributes": {
+        "lei": "335800OWLDKWXSI48N33",
+        "entity": {
+          "legalName": {
+            "name": "TATA ELXSI LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "ITPL ROAD WHITEFIELD ROAD"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "BENGALURU",
+            "region": "IN-KA",
+            "country": "IN",
+            "postalCode": "560048"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "ITPL ROAD WHITEFIELD ROAD"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "BENGALURU",
+            "region": "IN-KA",
+            "country": "IN",
+            "postalCode": "560048"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "L85110KA1989PLC009968",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "1989-03-29T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": [
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2022-07-31T18:30:00Z",
+                  "recordedDate": "2022-07-31T18:30:00Z",
+                  "type": "CHANGE_LEGAL_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            },
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2022-07-31T18:30:00Z",
+                  "recordedDate": "2022-07-31T18:30:00Z",
+                  "type": "CHANGE_HQ_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2017-09-22T11:21:10Z",
+          "lastUpdateDate": "2026-07-30T04:28:05Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-09-21T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "L85110KA1989PLC009968",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/L85110KA1989PLC009968",
+        "qcc": "QIN9VV3AGY",
+        "gem": null,
+        "spglobal": [
+          "882941"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800OWLDKWXSI48N33/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800OWLDKWXSI48N33/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800OWLDKWXSI48N33/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800OWLDKWXSI48N33/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800OWLDKWXSI48N33/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800OWLDKWXSI48N33/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800OWLDKWXSI48N33/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800OWLDKWXSI48N33"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800ZJKU9GPQRE2U66",
+      "attributes": {
+        "lei": "335800ZJKU9GPQRE2U66",
+        "entity": {
+          "legalName": {
+            "name": "TATA CONSULTANCY SERVICES LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "9TH FLOOR, NIRMAL BUILDING NARIMAN POINT"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "9TH FLOOR, NIRMAL BUILDING NARIMAN POINT"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "L22210MH1995PLC084781",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "1995-01-18T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2017-07-28T11:02:20Z",
+          "lastUpdateDate": "2026-07-09T00:40:09Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-07-27T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "L22210MH1995PLC084781",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/L22210MH1995PLC084781",
+        "qcc": "QINPS5E193",
+        "gem": null,
+        "spglobal": [
+          "6411769"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66/ultimate-parent"
+          }
+        },
+        "direct-children": {
+          "links": {
+            "relationship-records": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66/direct-child-relationships",
+            "related": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66/direct-children"
+          }
+        },
+        "branches": {
+          "links": {
+            "relationship-records": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66/branch-relationships",
+            "related": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66/branches"
+          }
+        },
+        "isins": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66/isins"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "3358002W3OFYH6ZY5F54",
+      "attributes": {
+        "lei": "3358002W3OFYH6ZY5F54",
+        "entity": {
+          "legalName": {
+            "name": "TATA INTERNATIONAL LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "24TH FLOOR, VIOS TOWER",
+              "NEW CUFFE PARADE, OFF EASTERN FREEWAY,",
+              "SEWRI-CHEMBUR ROAD,",
+              "WADALA,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400037"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "24TH FLOOR, VIOS TOWER",
+              "NEW CUFFE PARADE, OFF EASTERN FREEWAY,",
+              "SEWRI-CHEMBUR ROAD,",
+              "WADALA,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400037"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U51900MH1962PLC012528",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "1962-11-29T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": [
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2022-07-07T18:30:00Z",
+                  "recordedDate": "2022-07-07T18:30:00Z",
+                  "type": "CHANGE_LEGAL_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            },
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2022-07-07T18:30:00Z",
+                  "recordedDate": "2022-07-07T18:30:00Z",
+                  "type": "CHANGE_HQ_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2017-07-26T10:43:54Z",
+          "lastUpdateDate": "2026-06-09T14:40:55Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-07-26T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U51900MH1962PLC012528",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U51900MH1962PLC012528",
+        "qcc": "QINSA2NDWW",
+        "gem": null,
+        "spglobal": [
+          "22560859"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358002W3OFYH6ZY5F54/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358002W3OFYH6ZY5F54/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358002W3OFYH6ZY5F54/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/3358002W3OFYH6ZY5F54/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/3358002W3OFYH6ZY5F54/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/3358002W3OFYH6ZY5F54/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/3358002W3OFYH6ZY5F54/ultimate-parent"
+          }
+        },
+        "direct-children": {
+          "links": {
+            "relationship-records": "https://api.gleif.org/api/v1/lei-records/3358002W3OFYH6ZY5F54/direct-child-relationships",
+            "related": "https://api.gleif.org/api/v1/lei-records/3358002W3OFYH6ZY5F54/direct-children"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/3358002W3OFYH6ZY5F54"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "3358004PBWAYF65RLI81",
+      "attributes": {
+        "lei": "3358004PBWAYF65RLI81",
+        "entity": {
+          "legalName": {
+            "name": "TATA COMMUNICATIONS LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "VSB",
+              "MAHATMA GANDHI ROAD",
+              "FORT"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400001"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "VSB",
+              "MAHATMA GANDHI ROAD",
+              "FORT"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400001"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "L64200MH1986PLC039266",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "1986-03-18T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2017-07-21T11:29:07Z",
+          "lastUpdateDate": "2026-06-10T07:24:27Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-07-20T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "L64200MH1986PLC039266",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/L64200MH1986PLC039266",
+        "qcc": "QINKM0AVBT",
+        "gem": null,
+        "spglobal": [
+          "526200"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358004PBWAYF65RLI81/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358004PBWAYF65RLI81/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358004PBWAYF65RLI81/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/3358004PBWAYF65RLI81/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/3358004PBWAYF65RLI81/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/3358004PBWAYF65RLI81/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/3358004PBWAYF65RLI81/ultimate-parent"
+          }
+        },
+        "direct-children": {
+          "links": {
+            "relationship-records": "https://api.gleif.org/api/v1/lei-records/3358004PBWAYF65RLI81/direct-child-relationships",
+            "related": "https://api.gleif.org/api/v1/lei-records/3358004PBWAYF65RLI81/direct-children"
+          }
+        },
+        "isins": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358004PBWAYF65RLI81/isins"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/3358004PBWAYF65RLI81"
+      }
+    }
+  ]
+}

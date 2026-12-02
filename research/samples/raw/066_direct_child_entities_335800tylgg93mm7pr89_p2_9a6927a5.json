@@ -1,0 +1,1173 @@
+{
+  "meta": {
+    "goldenCopy": {
+      "publishDate": "2026-12-01T08:00:00Z"
+    },
+    "pagination": {
+      "currentPage": 2,
+      "perPage": 15,
+      "from": 16,
+      "to": 23,
+      "total": 23,
+      "lastPage": 2
+    }
+  },
+  "links": {
+    "first": "https://api.gleif.org/api/v1/lei-records/335800TYLGG93MM7PR89/direct-children?page%5Bnumber%5D=1&page%5Bsize%5D=15",
+    "prev": "https://api.gleif.org/api/v1/lei-records/335800TYLGG93MM7PR89/direct-children?page%5Bnumber%5D=1&page%5Bsize%5D=15",
+    "last": "https://api.gleif.org/api/v1/lei-records/335800TYLGG93MM7PR89/direct-children?page%5Bnumber%5D=2&page%5Bsize%5D=15"
+  },
+  "data": [
+    {
+      "type": "lei-records",
+      "id": "254900LC6ZE81ZIP3B20",
+      "attributes": {
+        "lei": "254900LC6ZE81ZIP3B20",
+        "entity": {
+          "legalName": {
+            "name": "PANAYA, INC.",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "C/O CORPORATION SERVICE COMPANY",
+              "251 LITTLE FALLS DRIVE"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "WILMINGTON",
+            "region": "US-DE",
+            "country": "US",
+            "postalCode": "19808"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "Continental Plaza, 411 Hackensack Ave",
+              "7th Floor"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Hackensack",
+            "region": "US-NJ",
+            "country": "US",
+            "postalCode": "07601-6301"
+          },
+          "registeredAt": {
+            "id": "RA000602",
+            "other": null
+          },
+          "registeredAs": "4088322",
+          "jurisdiction": "US-DE",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "XTIQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2006-01-03T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": [
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "SUPPORTING_DOCUMENTS",
+                  "effectiveDate": "2022-05-10T00:00:00Z",
+                  "recordedDate": "2024-10-30T08:47:48Z",
+                  "type": "CHANGE_HQ_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2022-11-09T02:48:47Z",
+          "lastUpdateDate": "2026-10-14T15:02:31Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-11-09T14:12:43Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000602",
+            "other": null
+          },
+          "validatedAs": "4088322",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "us_de/4088322",
+        "qcc": null,
+        "gem": null,
+        "spglobal": [
+          "340757742"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900LC6ZE81ZIP3B20/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900LC6ZE81ZIP3B20/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900LC6ZE81ZIP3B20/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/254900LC6ZE81ZIP3B20/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/254900LC6ZE81ZIP3B20/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/254900LC6ZE81ZIP3B20/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/254900LC6ZE81ZIP3B20/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/254900LC6ZE81ZIP3B20"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "2549005ENAW0GZFDR988",
+      "attributes": {
+        "lei": "2549005ENAW0GZFDR988",
+        "entity": {
+          "legalName": {
+            "name": "INFOSYS NOVA HOLDINGS LLC",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "C/O THE CORPORATION TRUST COMPANY",
+              "CORPORATION TRUST CENTER",
+              "1209 ORANGE ST"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "WILMINGTON",
+            "region": "US-DE",
+            "country": "US",
+            "postalCode": "19801"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "2400 N. Glenville Drive",
+              "Suite C150"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Richardson",
+            "region": "US-TX",
+            "country": "US",
+            "postalCode": "75082"
+          },
+          "registeredAt": {
+            "id": "RA000602",
+            "other": null
+          },
+          "registeredAs": "5679965",
+          "jurisdiction": "US-DE",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "HZEH",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2015-01-23T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": [
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "SUPPORTING_DOCUMENTS",
+                  "effectiveDate": "2024-12-22T00:00:00Z",
+                  "recordedDate": "2025-11-07T06:24:02Z",
+                  "type": "CHANGE_LEGAL_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            },
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "SUPPORTING_DOCUMENTS",
+                  "effectiveDate": "2024-12-22T00:00:00Z",
+                  "recordedDate": "2025-11-07T06:24:02Z",
+                  "type": "CHANGE_HQ_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2022-11-09T02:48:46Z",
+          "lastUpdateDate": "2026-10-23T19:02:21Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-11-09T14:12:38Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000602",
+            "other": null
+          },
+          "validatedAs": "5679965",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "us_de/5679965",
+        "qcc": null,
+        "gem": null,
+        "spglobal": [
+          "691963340"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/2549005ENAW0GZFDR988/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/2549005ENAW0GZFDR988/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/2549005ENAW0GZFDR988/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/2549005ENAW0GZFDR988/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/2549005ENAW0GZFDR988/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/2549005ENAW0GZFDR988/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/2549005ENAW0GZFDR988/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/2549005ENAW0GZFDR988"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "254900DTDSYSUWTDRZ04",
+      "attributes": {
+        "lei": "254900DTDSYSUWTDRZ04",
+        "entity": {
+          "legalName": {
+            "name": "INFOSYS PUBLIC SERVICES, INC.",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "C/O THE CORPORATION TRUST COMPANY",
+              "CORPORATION TRUST CENTER",
+              "1209 ORANGE ST"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "WILMINGTON",
+            "region": "US-DE",
+            "country": "US",
+            "postalCode": "19801"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "Suite # 505",
+              "Three Irving Center",
+              "800 King Farm Blvd",
+              "Ste 505"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Rockville",
+            "region": "US-MD",
+            "country": "US",
+            "postalCode": "20850"
+          },
+          "registeredAt": {
+            "id": "RA000602",
+            "other": null
+          },
+          "registeredAs": "4736214",
+          "jurisdiction": "US-DE",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "XTIQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2009-10-09T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2022-11-09T02:48:46Z",
+          "lastUpdateDate": "2026-10-14T17:12:22Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-11-09T14:12:38Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000602",
+            "other": null
+          },
+          "validatedAs": "4736214",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "us_de/4736214",
+        "qcc": null,
+        "gem": null,
+        "spglobal": [
+          "107914985"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900DTDSYSUWTDRZ04/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900DTDSYSUWTDRZ04/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900DTDSYSUWTDRZ04/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/254900DTDSYSUWTDRZ04/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/254900DTDSYSUWTDRZ04/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/254900DTDSYSUWTDRZ04/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/254900DTDSYSUWTDRZ04/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/254900DTDSYSUWTDRZ04"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "254900CQRUY3YNAVV168",
+      "attributes": {
+        "lei": "254900CQRUY3YNAVV168",
+        "entity": {
+          "legalName": {
+            "name": "Infosys Technologies, S. de R.L. de C.V.",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "BLVD. GUSTAVO DIAZ ORDAZ #130, P18",
+              "COLONIA SANTA MARIA"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MONTERREY",
+            "region": "MX-NLE",
+            "country": "MX",
+            "postalCode": "64650"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "BLVD. GUSTAVO DIAZ ORDAZ #130, P18",
+              "COLONIA SANTA MARIA"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MONTERREY",
+            "region": "MX-NLE",
+            "country": "MX",
+            "postalCode": "64650"
+          },
+          "registeredAt": {
+            "id": "RA888888",
+            "other": "Registro Publico De La Propiedad Y Del Comercio Del Estado De Nuevo Leon"
+          },
+          "registeredAs": null,
+          "jurisdiction": "MX",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "XLVZ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2007-06-20T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2022-11-09T02:48:46Z",
+          "lastUpdateDate": "2026-10-16T18:07:34Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-11-09T14:12:38Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "ENTITY_SUPPLIED_ONLY",
+          "validatedAt": {
+            "id": "RA888888",
+            "other": "Registro Publico De La Propiedad Y Del Comercio Del Estado De Nuevo Leon"
+          },
+          "validatedAs": null,
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": null,
+        "gem": null,
+        "spglobal": [
+          "37182819"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900CQRUY3YNAVV168/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900CQRUY3YNAVV168/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900CQRUY3YNAVV168/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/254900CQRUY3YNAVV168/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/254900CQRUY3YNAVV168/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/254900CQRUY3YNAVV168/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/254900CQRUY3YNAVV168/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/254900CQRUY3YNAVV168"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "254900N5V8N3HKAAK531",
+      "attributes": {
+        "lei": "254900N5V8N3HKAAK531",
+        "entity": {
+          "legalName": {
+            "name": "Infosys Singapore Pte. Ltd.",
+            "language": "en"
+          },
+          "otherNames": [
+            {
+              "name": "Infosys Consulting Pte. Ltd.",
+              "language": "en",
+              "type": "PREVIOUS_LEGAL_NAME"
+            },
+            {
+              "name": "LODESTONE MANAGEMENT CONSULTANTS PTE. LTD.",
+              "language": "en",
+              "type": "PREVIOUS_LEGAL_NAME"
+            },
+            {
+              "name": "E2E INFOWARE PTE LTD",
+              "language": "en",
+              "type": "PREVIOUS_LEGAL_NAME"
+            }
+          ],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "9 Temasek Boulevard",
+              "#43-01",
+              "Suntec Tower Two"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Singapore",
+            "region": "SG-01",
+            "country": "SG",
+            "postalCode": "038989"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "9 Temasek Boulevard",
+              "#43-01",
+              "Suntec Tower Two"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Singapore",
+            "region": "SG-01",
+            "country": "SG",
+            "postalCode": "038989"
+          },
+          "registeredAt": {
+            "id": "RA000523",
+            "other": null
+          },
+          "registeredAs": "200009030D",
+          "jurisdiction": "SG",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "IWZF",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2000-10-21T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": [
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "REGULATORY_FILING",
+                  "effectiveDate": "2023-03-07T00:00:00Z",
+                  "recordedDate": "2023-09-08T07:15:24Z",
+                  "type": "CHANGE_LEGAL_NAME",
+                  "status": "COMPLETED"
+                }
+              ]
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2022-09-15T09:39:51Z",
+          "lastUpdateDate": "2026-08-14T14:42:35Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-08-15T09:39:51Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000523",
+            "other": null
+          },
+          "validatedAs": "200009030D",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "sg/200009030D",
+        "qcc": "QSG7KNEESP",
+        "gem": null,
+        "spglobal": [
+          "434078097"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900N5V8N3HKAAK531/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900N5V8N3HKAAK531/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900N5V8N3HKAAK531/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/254900N5V8N3HKAAK531/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/254900N5V8N3HKAAK531/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/254900N5V8N3HKAAK531/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/254900N5V8N3HKAAK531/ultimate-parent"
+          }
+        },
+        "direct-children": {
+          "links": {
+            "relationship-records": "https://api.gleif.org/api/v1/lei-records/254900N5V8N3HKAAK531/direct-child-relationships",
+            "related": "https://api.gleif.org/api/v1/lei-records/254900N5V8N3HKAAK531/direct-children"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/254900N5V8N3HKAAK531"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800U8VWX77FWTLT45",
+      "attributes": {
+        "lei": "335800U8VWX77FWTLT45",
+        "entity": {
+          "legalName": {
+            "name": "EDGEVERVE SYSTEMS LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "PLOT NO. 44, ELECTRONIC CITY, HOSUR MAIN ROAD,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "BANGALORE",
+            "region": "IN-KA",
+            "country": "IN",
+            "postalCode": "560100"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "PLOT NO. 44, ELECTRONIC CITY, HOSUR MAIN ROAD,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "BANGALORE",
+            "region": "IN-KA",
+            "country": "IN",
+            "postalCode": "560100"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U72200KA2014PLC073660",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2014-02-13T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2019-09-27T11:07:28Z",
+          "lastUpdateDate": "2026-07-31T04:23:42Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-09-26T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U72200KA2014PLC073660",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U72200KA2014PLC073660",
+        "qcc": "QINDSYMC21",
+        "gem": null,
+        "spglobal": [
+          "263770565"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800U8VWX77FWTLT45/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800U8VWX77FWTLT45/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800U8VWX77FWTLT45/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800U8VWX77FWTLT45/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800U8VWX77FWTLT45/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800U8VWX77FWTLT45/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800U8VWX77FWTLT45/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800U8VWX77FWTLT45"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "25490052MBLYX9LV5W28",
+      "attributes": {
+        "lei": "25490052MBLYX9LV5W28",
+        "entity": {
+          "legalName": {
+            "name": "Infosys Consulting Holding AG",
+            "language": "fr"
+          },
+          "otherNames": [
+            {
+              "name": "Lodestone Holding AG",
+              "language": "en",
+              "type": "PREVIOUS_LEGAL_NAME"
+            },
+            {
+              "name": "Lodestone Management Consultants Ltd",
+              "language": "en",
+              "type": "PREVIOUS_LEGAL_NAME"
+            }
+          ],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "The Circle 9"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Kloten",
+            "region": "CH-ZH",
+            "country": "CH",
+            "postalCode": "8302"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "The Circle 9"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Kloten",
+            "region": "CH-ZH",
+            "country": "CH",
+            "postalCode": "8302"
+          },
+          "registeredAt": {
+            "id": "RA000549",
+            "other": null
+          },
+          "registeredAs": "CHE-112.483.410",
+          "jurisdiction": "CH",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "MVII",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2006-06-26T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": [
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "SUPPORTING_DOCUMENTS",
+                  "effectiveDate": "2025-11-25T00:00:00Z",
+                  "recordedDate": "2026-06-02T07:56:53Z",
+                  "type": "CHANGE_LEGAL_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            },
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "SUPPORTING_DOCUMENTS",
+                  "effectiveDate": "2025-11-25T00:00:00Z",
+                  "recordedDate": "2026-06-02T07:56:53Z",
+                  "type": "CHANGE_HQ_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            },
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "SUPPORTING_DOCUMENTS",
+                  "effectiveDate": "2025-07-02T00:00:00Z",
+                  "recordedDate": "2025-07-02T00:00:00Z",
+                  "type": "CHANGE_LEGAL_NAME",
+                  "status": "COMPLETED"
+                }
+              ]
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2018-08-09T13:41:35Z",
+          "lastUpdateDate": "2026-06-03T13:32:27Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-06-09T13:41:35Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000549",
+            "other": null
+          },
+          "validatedAs": "CHE-112.483.410",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": "QCHW4D9A7C",
+        "gem": null,
+        "spglobal": [
+          "109366161"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/25490052MBLYX9LV5W28/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/25490052MBLYX9LV5W28/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/25490052MBLYX9LV5W28/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/25490052MBLYX9LV5W28/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/25490052MBLYX9LV5W28/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/25490052MBLYX9LV5W28/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/25490052MBLYX9LV5W28/ultimate-parent"
+          }
+        },
+        "direct-children": {
+          "links": {
+            "relationship-records": "https://api.gleif.org/api/v1/lei-records/25490052MBLYX9LV5W28/direct-child-relationships",
+            "related": "https://api.gleif.org/api/v1/lei-records/25490052MBLYX9LV5W28/direct-children"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/25490052MBLYX9LV5W28"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800WZC4XXSC969Y89",
+      "attributes": {
+        "lei": "335800WZC4XXSC969Y89",
+        "entity": {
+          "legalName": {
+            "name": "INFOSYS BPM LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "PLOT NOS. 26/3, 26/4, AND 26/6",
+              "ELECTRONICS CITY, HOSUR ROAD,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "BANGALORE",
+            "region": "IN-KA",
+            "country": "IN",
+            "postalCode": "561229"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "PLOT NOS. 26/3, 26/4, AND 26/6",
+              "ELECTRONICS CITY, HOSUR ROAD,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "BANGALORE",
+            "region": "IN-KA",
+            "country": "IN",
+            "postalCode": "561229"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U72200KA2002PLC030310",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2002-04-02T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2017-07-25T14:10:54Z",
+          "lastUpdateDate": "2026-06-04T12:12:12Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-07-24T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U72200KA2002PLC030310",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U72200KA2002PLC030310",
+        "qcc": "QINTMQV463",
+        "gem": null,
+        "spglobal": [
+          "1988732"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800WZC4XXSC969Y89/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800WZC4XXSC969Y89/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800WZC4XXSC969Y89/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800WZC4XXSC969Y89/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800WZC4XXSC969Y89/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800WZC4XXSC969Y89/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800WZC4XXSC969Y89/ultimate-parent"
+          }
+        },
+        "direct-children": {
+          "links": {
+            "relationship-records": "https://api.gleif.org/api/v1/lei-records/335800WZC4XXSC969Y89/direct-child-relationships",
+            "related": "https://api.gleif.org/api/v1/lei-records/335800WZC4XXSC969Y89/direct-children"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800WZC4XXSC969Y89"
+      }
+    }
+  ]
+}

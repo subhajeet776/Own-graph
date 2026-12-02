@@ -1,0 +1,73 @@
+{
+  "searchinfo": {
+    "search": "Tata Consultancy Services"
+  },
+  "search": [
+    {
+      "id": "Q13227919",
+      "title": "Q13227919",
+      "pageid": 14844397,
+      "concepturi": "http://www.wikidata.org/entity/Q13227919",
+      "repository": "wikidata",
+      "url": "//www.wikidata.org/wiki/Q13227919",
+      "display": {
+        "label": {
+          "value": "Tata Consultancy Services",
+          "language": "en"
+        },
+        "description": {
+          "value": "Information technology consulting company",
+          "language": "en"
+        }
+      },
+      "label": "Tata Consultancy Services",
+      "description": "Information technology consulting company",
+      "match": {
+        "type": "label",
+        "language": "en",
+        "text": "Tata Consultancy Services"
+      }
+    },
+    {
+      "id": "Q11282555",
+      "title": "Q11282555",
+      "pageid": 12423564,
+      "concepturi": "http://www.wikidata.org/entity/Q11282555",
+      "repository": "wikidata",
+      "url": "//www.wikidata.org/wiki/Q11282555",
+      "display": {
+        "label": {
+          "value": "Tata Consultancy Services Japan",
+          "language": "en"
+        }
+      },
+      "label": "Tata Consultancy Services Japan",
+      "match": {
+        "type": "label",
+        "language": "en",
+        "text": "Tata Consultancy Services Japan"
+      }
+    },
+    {
+      "id": "Q131890071",
+      "title": "Q131890071",
+      "pageid": 125776553,
+      "concepturi": "http://www.wikidata.org/entity/Q131890071",
+      "repository": "wikidata",
+      "url": "//www.wikidata.org/wiki/Q131890071",
+      "display": {
+        "label": {
+          "value": "Tata Consultancy Services Belgium NV/SA",
+          "language": "mul"
+        }
+      },
+      "label": "Tata Consultancy Services Belgium NV/SA",
+      "match": {
+        "type": "label",
+        "language": "mul",
+        "text": "Tata Consultancy Services Belgium NV/SA"
+      }
+    }
+  ],
+  "success": 1
+}

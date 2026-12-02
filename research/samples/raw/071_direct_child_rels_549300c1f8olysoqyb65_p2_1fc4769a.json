@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "goldenCopy": {
+      "publishDate": "2026-12-01T08:00:00Z"
+    },
+    "pagination": {
+      "currentPage": 2,
+      "perPage": 15,
+      "from": 16,
+      "to": 16,
+      "total": 16,
+      "lastPage": 2
+    }
+  },
+  "links": {
+    "first": "https://api.gleif.org/api/v1/lei-records/549300C1F8OLYSOQYB65/direct-child-relationships?page%5Bnumber%5D=1&page%5Bsize%5D=15",
+    "prev": "https://api.gleif.org/api/v1/lei-records/549300C1F8OLYSOQYB65/direct-child-relationships?page%5Bnumber%5D=1&page%5Bsize%5D=15",
+    "last": "https://api.gleif.org/api/v1/lei-records/549300C1F8OLYSOQYB65/direct-child-relationships?page%5Bnumber%5D=2&page%5Bsize%5D=15"
+  },
+  "data": [
+    {
+      "type": "relationship-records",
+      "id": "984500D29CFCAAB98417|LEI|IS_DIRECTLY_CONSOLIDATED_BY|0|bbf3188b458e26974cc7133d0bd9de5cf39b73277d942d756ac586a4acd476d4|",
+      "attributes": {
+        "validFrom": "2026-05-08T16:00:00Z",
+        "validTo": null,
+        "relationship": {
+          "startNode": {
+            "id": "984500D29CFCAAB98417",
+            "type": "LEI"
+          },
+          "endNode": {
+            "id": "549300C1F8OLYSOQYB65",
+            "type": "LEI"
+          },
+          "type": "IS_DIRECTLY_CONSOLIDATED_BY",
+          "status": "ACTIVE",
+          "periods": [
+            {
+              "startDate": "2025-04-01T00:00:00Z",
+              "endDate": "2026-03-31T00:00:00Z",
+              "type": "ACCOUNTING_PERIOD"
+            },
+            {
+              "startDate": "2024-02-11T00:00:00Z",
+              "type": "RELATIONSHIP_PERIOD"
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2026-05-08T10:57:34Z",
+          "lastUpdateDate": "2026-05-08T10:57:34Z",
+          "status": "PUBLISHED",
+          "nextRenewalDate": "2027-05-08T10:57:37Z",
+          "managingLou": "529900T8BM49AURSDO55",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "corroborationDocuments": "ACCOUNTS_FILING",
+          "corroborationReference": null
+        },
+        "extension": {
+          "deletedAt": null
+        }
+      },
+      "relationships": {
+        "start-node": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/984500D29CFCAAB98417"
+          }
+        },
+        "end-node": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300C1F8OLYSOQYB65"
+          }
+        }
+      }
+    }
+  ]
+}

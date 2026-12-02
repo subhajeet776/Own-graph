@@ -1,0 +1,149 @@
+{
+  "meta": {
+    "goldenCopy": {
+      "publishDate": "2026-12-01T08:00:00Z"
+    }
+  },
+  "data": {
+    "type": "lei-records",
+    "id": "335800ZJKU9GPQRE2U66",
+    "attributes": {
+      "lei": "335800ZJKU9GPQRE2U66",
+      "entity": {
+        "legalName": {
+          "name": "TATA CONSULTANCY SERVICES LIMITED",
+          "language": "en"
+        },
+        "otherNames": [],
+        "transliteratedOtherNames": [],
+        "legalAddress": {
+          "language": "en",
+          "addressLines": [
+            "9TH FLOOR, NIRMAL BUILDING NARIMAN POINT"
+          ],
+          "addressNumber": null,
+          "addressNumberWithinBuilding": null,
+          "mailRouting": null,
+          "city": "MUMBAI",
+          "region": "IN-MH",
+          "country": "IN",
+          "postalCode": "400021"
+        },
+        "headquartersAddress": {
+          "language": "en",
+          "addressLines": [
+            "9TH FLOOR, NIRMAL BUILDING NARIMAN POINT"
+          ],
+          "addressNumber": null,
+          "addressNumberWithinBuilding": null,
+          "mailRouting": null,
+          "city": "MUMBAI",
+          "region": "IN-MH",
+          "country": "IN",
+          "postalCode": "400021"
+        },
+        "registeredAt": {
+          "id": "RA000394",
+          "other": null
+        },
+        "registeredAs": "L22210MH1995PLC084781",
+        "jurisdiction": "IN",
+        "category": "GENERAL",
+        "legalForm": {
+          "id": "DDKQ",
+          "other": null
+        },
+        "associatedEntity": {
+          "lei": null,
+          "name": null
+        },
+        "status": "ACTIVE",
+        "expiration": {
+          "date": null,
+          "reason": null
+        },
+        "successorEntity": {
+          "lei": null,
+          "name": null
+        },
+        "successorEntities": [],
+        "creationDate": "1995-01-18T18:30:00Z",
+        "subCategory": null,
+        "otherAddresses": [],
+        "eventGroups": []
+      },
+      "registration": {
+        "initialRegistrationDate": "2017-07-28T11:02:20Z",
+        "lastUpdateDate": "2026-07-09T00:40:09Z",
+        "status": "ISSUED",
+        "nextRenewalDate": "2027-07-27T18:30:00Z",
+        "managingLou": "335800FVH4MOKZS9VH40",
+        "corroborationLevel": "FULLY_CORROBORATED",
+        "validatedAt": {
+          "id": "RA000394",
+          "other": null
+        },
+        "validatedAs": "L22210MH1995PLC084781",
+        "otherValidationAuthorities": []
+      },
+      "bic": null,
+      "mic": null,
+      "ocid": "in/L22210MH1995PLC084781",
+      "qcc": "QINPS5E193",
+      "gem": null,
+      "spglobal": [
+        "6411769"
+      ],
+      "conformityFlag": "CONFORMING"
+    },
+    "relationships": {
+      "managing-lou": {
+        "links": {
+          "related": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66/managing-lou"
+        }
+      },
+      "lei-issuer": {
+        "links": {
+          "related": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66/lei-issuer"
+        }
+      },
+      "field-modifications": {
+        "links": {
+          "related": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66/field-modifications"
+        }
+      },
+      "direct-parent": {
+        "links": {
+          "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66/direct-parent-relationship",
+          "lei-record": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66/direct-parent"
+        }
+      },
+      "ultimate-parent": {
+        "links": {
+          "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66/ultimate-parent-relationship",
+          "lei-record": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66/ultimate-parent"
+        }
+      },
+      "direct-children": {
+        "links": {
+          "relationship-records": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66/direct-child-relationships",
+          "related": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66/direct-children"
+        }
+      },
+      "branches": {
+        "links": {
+          "relationship-records": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66/branch-relationships",
+          "related": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66/branches"
+        }
+      },
+      "isins": {
+        "links": {
+          "related": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66/isins"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66"
+    }
+  }
+}

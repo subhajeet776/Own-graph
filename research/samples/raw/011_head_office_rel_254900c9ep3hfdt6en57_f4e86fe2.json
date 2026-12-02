@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "goldenCopy": {
+      "publishDate": "2026-12-01T08:00:00Z"
+    }
+  },
+  "data": {
+    "type": "relationship-records",
+    "id": "254900C9EP3HFDT6EN57|LEI|IS_INTERNATIONAL_BRANCH_OF|2|8e58760c759b1c9397f0607aea9236e5c95482ec732f0eb39e4aa82476bb1f78|",
+    "attributes": {
+      "validFrom": "2026-02-05T00:00:00Z",
+      "validTo": null,
+      "relationship": {
+        "startNode": {
+          "id": "254900C9EP3HFDT6EN57",
+          "type": "LEI"
+        },
+        "endNode": {
+          "id": "335800ZJKU9GPQRE2U66",
+          "type": "LEI"
+        },
+        "type": "IS_INTERNATIONAL_BRANCH_OF",
+        "status": "ACTIVE",
+        "periods": [
+          {
+            "startDate": "2006-09-15T17:30:00Z",
+            "type": "RELATIONSHIP_PERIOD"
+          },
+          {
+            "startDate": "2023-04-01T00:00:00Z",
+            "endDate": "2024-03-31T00:00:00Z",
+            "type": "ACCOUNTING_PERIOD"
+          }
+        ]
+      },
+      "registration": {
+        "initialRegistrationDate": "2025-02-14T13:35:55Z",
+        "lastUpdateDate": "2025-07-16T19:18:53Z",
+        "status": "PUBLISHED",
+        "nextRenewalDate": "2027-02-14T13:35:55Z",
+        "managingLou": "5493001KJTIIGC8Y1R12",
+        "corroborationLevel": "FULLY_CORROBORATED",
+        "corroborationDocuments": "SUPPORTING_DOCUMENTS",
+        "corroborationReference": null
+      },
+      "extension": {
+        "deletedAt": null
+      }
+    },
+    "relationships": {
+      "start-node": {
+        "links": {
+          "related": "https://api.gleif.org/api/v1/lei-records/254900C9EP3HFDT6EN57"
+        }
+      },
+      "end-node": {
+        "links": {
+          "related": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66"
+        }
+      }
+    }
+  }
+}

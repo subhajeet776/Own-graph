@@ -1,0 +1,1017 @@
+{
+  "meta": {
+    "goldenCopy": {
+      "publishDate": "2026-12-01T08:00:00Z"
+    },
+    "pagination": {
+      "currentPage": 1,
+      "perPage": 15,
+      "from": 1,
+      "to": 7,
+      "total": 7,
+      "lastPage": 1
+    }
+  },
+  "links": {
+    "first": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66/direct-children?page%5Bnumber%5D=1&page%5Bsize%5D=15",
+    "last": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66/direct-children?page%5Bnumber%5D=1&page%5Bsize%5D=15"
+  },
+  "data": [
+    {
+      "type": "lei-records",
+      "id": "335800KTIOFC5MANME17",
+      "attributes": {
+        "lei": "335800KTIOFC5MANME17",
+        "entity": {
+          "legalName": {
+            "name": "HYPERVAULT AI DATA CENTER LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "9TH FLOOR NIRMAL BUILDING,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "9TH FLOOR NIRMAL BUILDING,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U63119MH2025PLC459925",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2025-10-28T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2025-11-29T10:31:57Z",
+          "lastUpdateDate": "2026-11-26T06:08:47Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-11-29T10:31:57Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U63119MH2025PLC459925",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": null,
+        "gem": null,
+        "spglobal": [
+          "1971232129"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800KTIOFC5MANME17/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800KTIOFC5MANME17/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800KTIOFC5MANME17/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800KTIOFC5MANME17/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800KTIOFC5MANME17/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800KTIOFC5MANME17/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800KTIOFC5MANME17/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800KTIOFC5MANME17"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800MTIECO4XKICN12",
+      "attributes": {
+        "lei": "335800MTIECO4XKICN12",
+        "entity": {
+          "legalName": {
+            "name": "C-EDGE TECHNOLOGIES LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "PALM CENTRE, BANYAN PARK,",
+              "SUREN ROAD,ANDHERI EAST,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400093"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "PALM CENTRE, BANYAN PARK,",
+              "SUREN ROAD,ANDHERI EAST,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400093"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U72900MH2006PLC159038",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2006-01-18T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2024-03-19T07:02:41Z",
+          "lastUpdateDate": "2026-06-26T05:37:06Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-03-18T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U72900MH2006PLC159038",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U72900MH2006PLC159038",
+        "qcc": "QINPUWTKB7",
+        "gem": null,
+        "spglobal": [
+          "208782793"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800MTIECO4XKICN12/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800MTIECO4XKICN12/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800MTIECO4XKICN12/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800MTIECO4XKICN12/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800MTIECO4XKICN12/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800MTIECO4XKICN12/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800MTIECO4XKICN12/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800MTIECO4XKICN12"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "2549000PZUFH4FI2S762",
+      "attributes": {
+        "lei": "2549000PZUFH4FI2S762",
+        "entity": {
+          "legalName": {
+            "name": "Tata Consultancy Services Canada Inc.",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "400 UNIVERSITY AVENUE",
+              "25TH FLOOR"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "TORONTO",
+            "region": "CA-ON",
+            "country": "CA",
+            "postalCode": "M5G 1S5"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "400 UNIVERSITY AVENUE",
+              "25TH FLOOR"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "TORONTO",
+            "region": "CA-ON",
+            "country": "CA",
+            "postalCode": "M5G 1S5"
+          },
+          "registeredAt": {
+            "id": "RA000072",
+            "other": null
+          },
+          "registeredAs": "767594-1",
+          "jurisdiction": "CA",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "UDLA",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2010-12-01T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2024-03-11T16:21:39Z",
+          "lastUpdateDate": "2026-02-18T12:24:21Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-03-11T16:21:39Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000072",
+            "other": null
+          },
+          "validatedAs": "767594-1",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "ca/7675941",
+        "qcc": "QCA7EA8SBQ",
+        "gem": null,
+        "spglobal": [
+          "109000104"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/2549000PZUFH4FI2S762/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/2549000PZUFH4FI2S762/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/2549000PZUFH4FI2S762/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/2549000PZUFH4FI2S762/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/2549000PZUFH4FI2S762/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/2549000PZUFH4FI2S762/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/2549000PZUFH4FI2S762/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/2549000PZUFH4FI2S762"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800ROR6DFBVIFB435",
+      "attributes": {
+        "lei": "335800ROR6DFBVIFB435",
+        "entity": {
+          "legalName": {
+            "name": "TRIL BENGALURU REAL ESTATE FIVE LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "UNIT VI, NO.78, 79&83, L-CENTRE, EPIP INDUSTRIAL AREA, WHITEFIELD"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "BANGALORE",
+            "region": "IN-KA",
+            "country": "IN",
+            "postalCode": "560066"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "UNIT VI, NO.78, 79&83, L-CENTRE, EPIP INDUSTRIAL AREA, WHITEFIELD"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "BANGALORE",
+            "region": "IN-KA",
+            "country": "IN",
+            "postalCode": "560066"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U68200KA2023PLC175417",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2023-06-29T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": [
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2026-10-21T18:30:00Z",
+                  "recordedDate": "2026-10-21T18:30:00Z",
+                  "type": "CHANGE_LEGAL_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            },
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "OTHER_OFFICIAL_DOCUMENTS",
+                  "effectiveDate": "2026-10-21T18:30:00Z",
+                  "recordedDate": "2026-10-21T18:30:00Z",
+                  "type": "CHANGE_HQ_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2023-07-24T09:03:17Z",
+          "lastUpdateDate": "2026-10-22T09:44:09Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-10-21T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U68200KA2023PLC175417",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": "QINPGGET3U",
+        "gem": null,
+        "spglobal": [
+          "1848979387"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800ROR6DFBVIFB435/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800ROR6DFBVIFB435/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800ROR6DFBVIFB435/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800ROR6DFBVIFB435/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800ROR6DFBVIFB435/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800ROR6DFBVIFB435/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800ROR6DFBVIFB435/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800ROR6DFBVIFB435"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800WB2F3CLYRKN955",
+      "attributes": {
+        "lei": "335800WB2F3CLYRKN955",
+        "entity": {
+          "legalName": {
+            "name": "TCS FOUNDATION",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "9TH FLOOR, NIRMAL BUILDING NARIMAN POINT"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "9TH FLOOR, NIRMAL BUILDING NARIMAN POINT"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U74999MH2015NPL262710",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "9ME5",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2015-03-12T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2021-06-28T07:11:36Z",
+          "lastUpdateDate": "2026-07-10T01:20:17Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-07-13T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U74999MH2015NPL262710",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U74999MH2015NPL262710",
+        "qcc": "QIN8TU9PC6",
+        "gem": null,
+        "spglobal": [
+          "1672696779"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800WB2F3CLYRKN955/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800WB2F3CLYRKN955/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800WB2F3CLYRKN955/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800WB2F3CLYRKN955/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800WB2F3CLYRKN955/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800WB2F3CLYRKN955/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800WB2F3CLYRKN955/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800WB2F3CLYRKN955"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "4469000001BTN3QJTQ77",
+      "attributes": {
+        "lei": "4469000001BTN3QJTQ77",
+        "entity": {
+          "legalName": {
+            "name": "TATA CONSULTANCY SERVICES DE MEXICO SA DE CV",
+            "language": "es"
+          },
+          "otherNames": [
+            {
+              "name": "TATA CONSULTANCY SERVICES",
+              "language": "es",
+              "type": "TRADING_OR_OPERATING_NAME"
+            }
+          ],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "es",
+            "addressLines": [
+              "AVENIDA INSURGENTES SUR 1647 PISO 4",
+              "San José Insurgentes",
+              "Benito Juárez"
+            ],
+            "addressNumber": "1647",
+            "addressNumberWithinBuilding": "PISO 4",
+            "mailRouting": null,
+            "city": "Ciudad de México",
+            "region": "MX-CMX",
+            "country": "MX",
+            "postalCode": "03900"
+          },
+          "headquartersAddress": {
+            "language": "es",
+            "addressLines": [
+              "AVENIDA INSURGENTES SUR 1647 PISO 4",
+              "San José Insurgentes",
+              "Benito Juárez"
+            ],
+            "addressNumber": "1647",
+            "addressNumberWithinBuilding": "PISO 4",
+            "mailRouting": null,
+            "city": "Ciudad de México",
+            "region": "MX-CMX",
+            "country": "MX",
+            "postalCode": "03900"
+          },
+          "registeredAt": {
+            "id": "RA000449",
+            "other": null
+          },
+          "registeredAs": "TCS030402UB7",
+          "jurisdiction": "MX",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "JGV1",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2003-04-02T06:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [
+            {
+              "fieldType": "TransliteratedOtherAddress",
+              "language": "es",
+              "type": "AUTO_ASCII_TRANSLITERATED_LEGAL_ADDRESS",
+              "addressLines": [
+                "AVENIDA INSURGENTES SUR 1647 PISO 4",
+                "San Jose Insurgentes",
+                "Benito Juarez"
+              ],
+              "addressNumber": "1647",
+              "addressNumberWithinBuilding": "PISO 4",
+              "city": "Ciudad de Mexico",
+              "region": "MX-CMX",
+              "country": "MX",
+              "postalCode": "03900"
+            },
+            {
+              "fieldType": "TransliteratedOtherAddress",
+              "language": "es",
+              "type": "AUTO_ASCII_TRANSLITERATED_HEADQUARTERS_ADDRESS",
+              "addressLines": [
+                "AVENIDA INSURGENTES SUR 1647 PISO 4",
+                "San Jose Insurgentes",
+                "Benito Juarez"
+              ],
+              "addressNumber": "1647",
+              "addressNumberWithinBuilding": "PISO 4",
+              "city": "Ciudad de Mexico",
+              "region": "MX-CMX",
+              "country": "MX",
+              "postalCode": "03900"
+            }
+          ],
+          "eventGroups": [
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "SUPPORTING_DOCUMENTS",
+                  "effectiveDate": "2025-10-08T22:14:44Z",
+                  "recordedDate": "2025-10-08T22:14:44Z",
+                  "type": "CHANGE_LEGAL_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            },
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "SUPPORTING_DOCUMENTS",
+                  "effectiveDate": "2025-10-08T22:14:44Z",
+                  "recordedDate": "2025-10-08T22:14:44Z",
+                  "type": "CHANGE_HQ_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            },
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "SUPPORTING_DOCUMENTS",
+                  "effectiveDate": "2023-09-05T02:06:25Z",
+                  "recordedDate": "2023-09-05T02:06:25Z",
+                  "type": "CHANGE_LEGAL_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            },
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "SUPPORTING_DOCUMENTS",
+                  "effectiveDate": "2023-09-05T02:06:25Z",
+                  "recordedDate": "2023-09-05T02:06:25Z",
+                  "type": "CHANGE_HQ_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2018-10-04T15:56:39Z",
+          "lastUpdateDate": "2026-10-21T16:13:09Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-10-12T17:24:50Z",
+          "managingLou": "4469000001AVO26P9X86",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000449",
+            "other": null
+          },
+          "validatedAs": "TCS030402UB7",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": null,
+        "gem": null,
+        "spglobal": [
+          "105310730"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/4469000001BTN3QJTQ77/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/4469000001BTN3QJTQ77/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/4469000001BTN3QJTQ77/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/4469000001BTN3QJTQ77/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/4469000001BTN3QJTQ77/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/4469000001BTN3QJTQ77/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/4469000001BTN3QJTQ77/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/4469000001BTN3QJTQ77"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800YCCZHHCXBXI485",
+      "attributes": {
+        "lei": "335800YCCZHHCXBXI485",
+        "entity": {
+          "legalName": {
+            "name": "TCS E-SERVE INTERNATIONAL LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "9TH FLOOR, NIRMAL BUILDING NARIMAN POINT"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "9TH FLOOR, NIRMAL BUILDING NARIMAN POINT"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MUMBAI",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "400021"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U72300MH2007PLC240002",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2007-09-09T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2017-09-29T14:11:51Z",
+          "lastUpdateDate": "2026-09-02T11:16:34Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-10-30T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U72300MH2007PLC240002",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U72300MH2007PLC240002",
+        "qcc": "QIN1J0R9N3",
+        "gem": null,
+        "spglobal": [
+          "83855281"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800YCCZHHCXBXI485/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800YCCZHHCXBXI485/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800YCCZHHCXBXI485/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800YCCZHHCXBXI485/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800YCCZHHCXBXI485/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800YCCZHHCXBXI485/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800YCCZHHCXBXI485/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800YCCZHHCXBXI485"
+      }
+    }
+  ]
+}

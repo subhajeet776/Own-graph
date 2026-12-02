@@ -1,0 +1,681 @@
+{
+  "meta": {
+    "goldenCopy": {
+      "publishDate": "2026-12-01T08:00:00Z"
+    },
+    "pagination": {
+      "currentPage": 1,
+      "perPage": 20,
+      "from": 1,
+      "to": 5,
+      "total": 5,
+      "lastPage": 1
+    }
+  },
+  "links": {
+    "first": "https://api.gleif.org/api/v1/lei-records?filter%5Bentity.legalName%5D=HCL+Technologies+Limited&page%5Bnumber%5D=1&page%5Bsize%5D=20",
+    "last": "https://api.gleif.org/api/v1/lei-records?filter%5Bentity.legalName%5D=HCL+Technologies+Limited&page%5Bnumber%5D=1&page%5Bsize%5D=20"
+  },
+  "data": [
+    {
+      "type": "lei-records",
+      "id": "549300C1F8OLYSOQYB65",
+      "attributes": {
+        "lei": "549300C1F8OLYSOQYB65",
+        "entity": {
+          "legalName": {
+            "name": "HCL TECHNOLOGIES LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "806, SIDDHARTH, 96, NEHRU PLACE"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "NEW DELHI",
+            "region": "IN-DL",
+            "country": "IN",
+            "postalCode": "110019"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "Plot No. 3A, 3B, 2C, IT/ITES Special Economic Zone",
+              "Sector- 126"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Noida",
+            "region": "IN-UP",
+            "country": "IN",
+            "postalCode": "201304"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "L74140DL1991PLC046369",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "1991-11-12T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2014-04-23T01:46:00Z",
+          "lastUpdateDate": "2026-05-13T07:05:25Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-06-14T13:27:38Z",
+          "managingLou": "529900T8BM49AURSDO55",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "L74140DL1991PLC046369",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/L74140DL1991PLC046369",
+        "qcc": "QINBK630V5",
+        "gem": null,
+        "spglobal": [
+          "777058"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300C1F8OLYSOQYB65/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300C1F8OLYSOQYB65/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300C1F8OLYSOQYB65/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/549300C1F8OLYSOQYB65/direct-parent-reporting-exception"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/549300C1F8OLYSOQYB65/ultimate-parent-reporting-exception"
+          }
+        },
+        "direct-children": {
+          "links": {
+            "relationship-records": "https://api.gleif.org/api/v1/lei-records/549300C1F8OLYSOQYB65/direct-child-relationships",
+            "related": "https://api.gleif.org/api/v1/lei-records/549300C1F8OLYSOQYB65/direct-children"
+          }
+        },
+        "ultimate-children": {
+          "links": {
+            "relationship-records": "https://api.gleif.org/api/v1/lei-records/549300C1F8OLYSOQYB65/ultimate-child-relationships",
+            "related": "https://api.gleif.org/api/v1/lei-records/549300C1F8OLYSOQYB65/ultimate-children"
+          }
+        },
+        "isins": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300C1F8OLYSOQYB65/isins"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/549300C1F8OLYSOQYB65"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "549300U5FIVID1Y2UN71",
+      "attributes": {
+        "lei": "549300U5FIVID1Y2UN71",
+        "entity": {
+          "legalName": {
+            "name": "HCL TECHNOLOGIES UK LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "6th Floor, 70 Gracechurch Street"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "London",
+            "region": "GB-LND",
+            "country": "GB",
+            "postalCode": "EC3V 0XL"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "6th Floor, 70 Gracechurch Street"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "London",
+            "region": "GB-LND",
+            "country": "GB",
+            "postalCode": "EC3V 0XL"
+          },
+          "registeredAt": {
+            "id": "RA000585",
+            "other": null
+          },
+          "registeredAs": "08658132",
+          "jurisdiction": "GB",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "H0PO",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2013-08-20T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": [
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "SUPPORTING_DOCUMENTS",
+                  "effectiveDate": "2022-09-01T00:00:00Z",
+                  "recordedDate": "2022-10-28T00:00:00Z",
+                  "type": "CHANGE_LEGAL_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2020-05-29T14:33:00Z",
+          "lastUpdateDate": "2026-05-12T19:56:12Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-05-24T13:01:49Z",
+          "managingLou": "529900T8BM49AURSDO55",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000585",
+            "other": null
+          },
+          "validatedAs": "08658132",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "gb/08658132",
+        "qcc": "QGBST4P1CR",
+        "gem": null,
+        "spglobal": [
+          "285643300"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300U5FIVID1Y2UN71/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300U5FIVID1Y2UN71/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300U5FIVID1Y2UN71/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/549300U5FIVID1Y2UN71/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/549300U5FIVID1Y2UN71/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/549300U5FIVID1Y2UN71/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/549300U5FIVID1Y2UN71/ultimate-parent"
+          }
+        },
+        "direct-children": {
+          "links": {
+            "relationship-records": "https://api.gleif.org/api/v1/lei-records/549300U5FIVID1Y2UN71/direct-child-relationships",
+            "related": "https://api.gleif.org/api/v1/lei-records/549300U5FIVID1Y2UN71/direct-children"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/549300U5FIVID1Y2UN71"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "98450018E1D47CF79B36",
+      "attributes": {
+        "lei": "98450018E1D47CF79B36",
+        "entity": {
+          "legalName": {
+            "name": "HCL TECHNOLOGIES CORPORATE SERVICES LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "6th Floor, 70 Gracechurch Street"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "London",
+            "region": null,
+            "country": "GB",
+            "postalCode": "EC3V 0XL"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "6th Floor, 70 Gracechurch Street"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "London",
+            "region": null,
+            "country": "GB",
+            "postalCode": "EC3V 0XL"
+          },
+          "registeredAt": {
+            "id": "RA000585",
+            "other": null
+          },
+          "registeredAs": "11234311",
+          "jurisdiction": "GB",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "H0PO",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2018-03-05T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2026-05-08T12:56:03Z",
+          "lastUpdateDate": "2026-05-08T12:56:03Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-05-08T12:56:06Z",
+          "managingLou": "529900T8BM49AURSDO55",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000585",
+            "other": null
+          },
+          "validatedAs": "11234311",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "gb/11234311",
+        "qcc": "QGBCYWR3XG",
+        "gem": null,
+        "spglobal": [
+          "648345197"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/98450018E1D47CF79B36/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/98450018E1D47CF79B36/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/98450018E1D47CF79B36/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/98450018E1D47CF79B36/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/98450018E1D47CF79B36/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/98450018E1D47CF79B36/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/98450018E1D47CF79B36/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/98450018E1D47CF79B36"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "984500D29CFCAAB98417",
+      "attributes": {
+        "lei": "984500D29CFCAAB98417",
+        "entity": {
+          "legalName": {
+            "name": "HCL TECHNOLOGIES HOLDING UK LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "6th Floor, 70 Gracechurch Street"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "London",
+            "region": "GB-LND",
+            "country": "GB",
+            "postalCode": "EC3V 0XL"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "6th Floor, 70 Gracechurch Street"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "London",
+            "region": "GB-LND",
+            "country": "GB",
+            "postalCode": "EC3V 0XL"
+          },
+          "registeredAt": {
+            "id": "RA000585",
+            "other": null
+          },
+          "registeredAs": "15482429",
+          "jurisdiction": "GB",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "H0PO",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2024-02-11T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2026-05-08T10:57:34Z",
+          "lastUpdateDate": "2026-05-08T10:57:34Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-05-08T10:57:37Z",
+          "managingLou": "529900T8BM49AURSDO55",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000585",
+            "other": null
+          },
+          "validatedAs": "15482429",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "gb/15482429",
+        "qcc": "QGBD3RM134",
+        "gem": null,
+        "spglobal": [
+          "1867310260"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/984500D29CFCAAB98417/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/984500D29CFCAAB98417/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/984500D29CFCAAB98417/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/984500D29CFCAAB98417/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/984500D29CFCAAB98417/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/984500D29CFCAAB98417/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/984500D29CFCAAB98417/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/984500D29CFCAAB98417"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "3358009HJQZ5Q9IYHV11",
+      "attributes": {
+        "lei": "3358009HJQZ5Q9IYHV11",
+        "entity": {
+          "legalName": {
+            "name": "HCL TECHNOLOGIES LIMITED EMPLOYEES GRATUITY TRUST",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "HCL TECHNOLOGIES LTD, 806, SIDDHARTH BUILDING",
+              "PLOT NO.96, NEHRU PLACE"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "DELHI",
+            "region": "IN-DL",
+            "country": "IN",
+            "postalCode": "110019"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "HCL TECHNOLOGIES LTD, 806, SIDDHARTH BUILDING",
+              "PLOT NO.96, NEHRU PLACE"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "DELHI",
+            "region": "IN-DL",
+            "country": "IN",
+            "postalCode": "110019"
+          },
+          "registeredAt": {
+            "id": "RA999999",
+            "other": null
+          },
+          "registeredAs": null,
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "W9FI",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2025-08-19T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2026-03-13T08:37:09Z",
+          "lastUpdateDate": "2026-03-13T08:37:09Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-03-13T08:37:09Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "ENTITY_SUPPLIED_ONLY",
+          "validatedAt": {
+            "id": "RA999999",
+            "other": null
+          },
+          "validatedAs": null,
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": null,
+        "gem": null,
+        "spglobal": [
+          "1990204869"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358009HJQZ5Q9IYHV11/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358009HJQZ5Q9IYHV11/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/3358009HJQZ5Q9IYHV11/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/3358009HJQZ5Q9IYHV11/direct-parent-reporting-exception"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/3358009HJQZ5Q9IYHV11/ultimate-parent-reporting-exception"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/3358009HJQZ5Q9IYHV11"
+      }
+    }
+  ]
+}

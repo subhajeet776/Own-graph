@@ -1,0 +1,179 @@
+[
+  {
+    "candidate_id": "cand_ee483aa92d085763",
+    "source_system": "WIKIDATA",
+    "source_property": "P749",
+    "subject_id": "Q13227919",
+    "target_id": "Q331715",
+    "target_label": "Tata Group",
+    "proposed_relationship_type": "SUBSIDIARY_OF",
+    "statement_rank": "normal",
+    "promotion_status": "SECONDARY_REFERENCED_CANDIDATE",
+    "retrieval_timestamp": "2026-12-01T20:09:02Z",
+    "source_url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q13227919%7CQ1655008%7CQ2377884%7CQ26989%7CQ908931&format=json&props=labels%7Caliases%7Cdescriptions%7Cclaims",
+    "qualifiers": {},
+    "references": [
+      {
+        "hash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
+        "snaks": {
+          "P143": [
+            "Q328"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "candidate_id": "cand_39e015e3a51255d3",
+    "source_system": "WIKIDATA",
+    "source_property": "P127",
+    "subject_id": "Q13227919",
+    "target_id": "Q331715",
+    "target_label": "Tata Group",
+    "proposed_relationship_type": "OWNED_BY",
+    "statement_rank": "normal",
+    "promotion_status": "SECONDARY_REFERENCED_CANDIDATE",
+    "retrieval_timestamp": "2026-12-01T20:09:02Z",
+    "source_url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q13227919%7CQ1655008%7CQ2377884%7CQ26989%7CQ908931&format=json&props=labels%7Caliases%7Cdescriptions%7Cclaims",
+    "qualifiers": {},
+    "references": [
+      {
+        "hash": "d4bd87b862b12d99d26e86472d44f26858dee639",
+        "snaks": {
+          "P143": [
+            "Q8447"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "candidate_id": "cand_59d3ba0a90455462",
+    "source_system": "WIKIDATA",
+    "source_property": "P127",
+    "subject_id": "Q908931",
+    "target_id": "Q298547",
+    "target_label": "Mukesh Ambani",
+    "proposed_relationship_type": "OWNED_BY",
+    "statement_rank": "normal",
+    "promotion_status": "EXCLUDED_HUMAN_OWNER",
+    "retrieval_timestamp": "2026-12-01T20:09:02Z",
+    "source_url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q13227919%7CQ1655008%7CQ2377884%7CQ26989%7CQ908931&format=json&props=labels%7Caliases%7Cdescriptions%7Cclaims",
+    "qualifiers": {},
+    "references": [
+      {
+        "hash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
+        "snaks": {
+          "P143": [
+            "Q328"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "candidate_id": "cand_6f20309177f3580e",
+    "source_system": "WIKIDATA",
+    "source_property": "P355",
+    "subject_id": "Q908931",
+    "target_id": "Q17078993",
+    "target_label": "Network 18",
+    "proposed_relationship_type": "SUBSIDIARY_OF",
+    "statement_rank": "normal",
+    "promotion_status": "QUARANTINED_UNREFERENCED",
+    "retrieval_timestamp": "2026-12-01T20:09:02Z",
+    "source_url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q13227919%7CQ1655008%7CQ2377884%7CQ26989%7CQ908931&format=json&props=labels%7Caliases%7Cdescriptions%7Cclaims",
+    "qualifiers": {},
+    "references": []
+  },
+  {
+    "candidate_id": "cand_cfa9250151015bb1",
+    "source_system": "WIKIDATA",
+    "source_property": "P355",
+    "subject_id": "Q908931",
+    "target_id": "Q29123941",
+    "target_label": "Reliance Industries (United States)",
+    "proposed_relationship_type": "SUBSIDIARY_OF",
+    "statement_rank": "normal",
+    "promotion_status": "QUARANTINED_UNREFERENCED",
+    "retrieval_timestamp": "2026-12-01T20:09:02Z",
+    "source_url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q13227919%7CQ1655008%7CQ2377884%7CQ26989%7CQ908931&format=json&props=labels%7Caliases%7Cdescriptions%7Cclaims",
+    "qualifiers": {},
+    "references": []
+  },
+  {
+    "candidate_id": "cand_f4ebd8df6f655f2f",
+    "source_system": "WIKIDATA",
+    "source_property": "P355",
+    "subject_id": "Q908931",
+    "target_id": "Q96418672",
+    "target_label": "Jio Platforms",
+    "proposed_relationship_type": "SUBSIDIARY_OF",
+    "statement_rank": "normal",
+    "promotion_status": "QUARANTINED_UNREFERENCED",
+    "retrieval_timestamp": "2026-12-01T20:09:02Z",
+    "source_url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q13227919%7CQ1655008%7CQ2377884%7CQ26989%7CQ908931&format=json&props=labels%7Caliases%7Cdescriptions%7Cclaims",
+    "qualifiers": {},
+    "references": []
+  },
+  {
+    "candidate_id": "cand_95100da493485a5a",
+    "source_system": "WIKIDATA",
+    "source_property": "P355",
+    "subject_id": "Q908931",
+    "target_id": "Q116736440",
+    "target_label": "Indiawin Sports",
+    "proposed_relationship_type": "SUBSIDIARY_OF",
+    "statement_rank": "normal",
+    "promotion_status": "QUARANTINED_UNREFERENCED",
+    "retrieval_timestamp": "2026-12-01T20:09:02Z",
+    "source_url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q13227919%7CQ1655008%7CQ2377884%7CQ26989%7CQ908931&format=json&props=labels%7Caliases%7Cdescriptions%7Cclaims",
+    "qualifiers": {},
+    "references": []
+  },
+  {
+    "candidate_id": "cand_e6a485beb4ff5b32",
+    "source_system": "WIKIDATA",
+    "source_property": "P749",
+    "subject_id": "Q1655008",
+    "target_id": "Q2767170",
+    "target_label": "Life Insurance Corporation of India",
+    "proposed_relationship_type": "SUBSIDIARY_OF",
+    "statement_rank": "normal",
+    "promotion_status": "QUARANTINED_UNREFERENCED",
+    "retrieval_timestamp": "2026-12-01T20:09:02Z",
+    "source_url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q13227919%7CQ1655008%7CQ2377884%7CQ26989%7CQ908931&format=json&props=labels%7Caliases%7Cdescriptions%7Cclaims",
+    "qualifiers": {},
+    "references": []
+  },
+  {
+    "candidate_id": "cand_ee9411bf2992547a",
+    "source_system": "WIKIDATA",
+    "source_property": "P355",
+    "subject_id": "Q1655008",
+    "target_id": "Q97750844",
+    "target_label": "Sunrise Foods",
+    "proposed_relationship_type": "SUBSIDIARY_OF",
+    "statement_rank": "normal",
+    "promotion_status": "QUARANTINED_UNREFERENCED",
+    "retrieval_timestamp": "2026-12-01T20:09:02Z",
+    "source_url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q13227919%7CQ1655008%7CQ2377884%7CQ26989%7CQ908931&format=json&props=labels%7Caliases%7Cdescriptions%7Cclaims",
+    "qualifiers": {},
+    "references": []
+  },
+  {
+    "candidate_id": "cand_33bab896c9f2543f",
+    "source_system": "WIKIDATA",
+    "source_property": "P355",
+    "subject_id": "Q1655008",
+    "target_id": "Q5128448",
+    "target_label": "Classmate Stationery",
+    "proposed_relationship_type": "SUBSIDIARY_OF",
+    "statement_rank": "normal",
+    "promotion_status": "QUARANTINED_UNREFERENCED",
+    "retrieval_timestamp": "2026-12-01T20:09:02Z",
+    "source_url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q13227919%7CQ1655008%7CQ2377884%7CQ26989%7CQ908931&format=json&props=labels%7Caliases%7Cdescriptions%7Cclaims",
+    "qualifiers": {},
+    "references": []
+  }
+]

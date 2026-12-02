@@ -1,0 +1,44 @@
+# Python virtual environments
+.venv/
+venv/
+ENV/
+
+# Python cache & artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*credentials*
+
+# Local logs & IDE files
+*.log
+logs/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local Neo4j database storage & downloaded software binaries/archives
+neo4j_data/
+neo4j_logs/
+data/neo4j*/
+*.zip
+*.tar.gz
+*.msi
+*.exe
+
+# Large or duplicate raw API cache artifacts (reproducible from research/samples/raw/ or API)
+data/raw/gleif/*.json
+data/raw/wikidata/wikidata_linked_*.json
+
+# OS files
+.DS_Store
+Thumbs.db

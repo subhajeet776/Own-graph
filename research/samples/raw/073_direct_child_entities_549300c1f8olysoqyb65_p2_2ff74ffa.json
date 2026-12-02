@@ -1,0 +1,147 @@
+{
+  "meta": {
+    "goldenCopy": {
+      "publishDate": "2026-12-01T08:00:00Z"
+    },
+    "pagination": {
+      "currentPage": 2,
+      "perPage": 15,
+      "from": 16,
+      "to": 16,
+      "total": 16,
+      "lastPage": 2
+    }
+  },
+  "links": {
+    "first": "https://api.gleif.org/api/v1/lei-records/549300C1F8OLYSOQYB65/direct-children?page%5Bnumber%5D=1&page%5Bsize%5D=15",
+    "prev": "https://api.gleif.org/api/v1/lei-records/549300C1F8OLYSOQYB65/direct-children?page%5Bnumber%5D=1&page%5Bsize%5D=15",
+    "last": "https://api.gleif.org/api/v1/lei-records/549300C1F8OLYSOQYB65/direct-children?page%5Bnumber%5D=2&page%5Bsize%5D=15"
+  },
+  "data": [
+    {
+      "type": "lei-records",
+      "id": "549300CBM0L7W7N2EB94",
+      "attributes": {
+        "lei": "549300CBM0L7W7N2EB94",
+        "entity": {
+          "legalName": {
+            "name": "HCL AMERICA INC.",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "2600 GREAT AMERICA WAY 401"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "SANTA CLARA",
+            "region": "US-CA",
+            "country": "US",
+            "postalCode": "95054"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "2600 GREAT AMERICA WAY 401"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "SANTA CLARA",
+            "region": "US-CA",
+            "country": "US",
+            "postalCode": "95054"
+          },
+          "registeredAt": {
+            "id": "RA000598",
+            "other": null
+          },
+          "registeredAs": "1505609",
+          "jurisdiction": "US-CA",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "H1UM",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "1988-11-07T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2013-08-16T14:19:00Z",
+          "lastUpdateDate": "2026-06-26T16:02:49Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-06-14T13:24:11Z",
+          "managingLou": "529900T8BM49AURSDO55",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000598",
+            "other": null
+          },
+          "validatedAs": "1505609",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "us_ca/1505609",
+        "qcc": null,
+        "gem": null,
+        "spglobal": [
+          "35511366"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300CBM0L7W7N2EB94/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300CBM0L7W7N2EB94/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300CBM0L7W7N2EB94/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/549300CBM0L7W7N2EB94/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/549300CBM0L7W7N2EB94/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/549300CBM0L7W7N2EB94/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/549300CBM0L7W7N2EB94/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/549300CBM0L7W7N2EB94"
+      }
+    }
+  ]
+}

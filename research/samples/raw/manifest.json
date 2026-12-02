@@ -1,0 +1,597 @@
+[
+  {
+    "filename": "001_search_tata_sons_private_limited_p1_4e139b41.json",
+    "context": "search_Tata Sons Private Limited_p1",
+    "url": "https://api.gleif.org/api/v1/lei-records?filter%5Bentity.legalName%5D=Tata+Sons+Private+Limited&page%5Bsize%5D=20",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:56:17Z"
+  },
+  {
+    "filename": "002_direct_parent_exception_335800ylt7fvl71yn622_af149b43.json",
+    "context": "direct-parent_exception_335800YLT7FVL71YN622",
+    "url": "https://api.gleif.org/api/v1/lei-records/335800YLT7FVL71YN622/direct-parent-reporting-exception",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:56:18Z"
+  },
+  {
+    "filename": "003_ultimate_parent_exception_335800ylt7fvl71yn622_8d7f7b9d.json",
+    "context": "ultimate-parent_exception_335800YLT7FVL71YN622",
+    "url": "https://api.gleif.org/api/v1/lei-records/335800YLT7FVL71YN622/ultimate-parent-reporting-exception",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:56:19Z"
+  },
+  {
+    "filename": "004_direct_child_rels_335800ylt7fvl71yn622_p1_131b5f5d.json",
+    "context": "direct_child_rels_335800YLT7FVL71YN622_p1",
+    "url": "https://api.gleif.org/api/v1/lei-records/335800YLT7FVL71YN622/direct-child-relationships",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:56:20Z"
+  },
+  {
+    "filename": "005_direct_child_rels_335800ylt7fvl71yn622_p2_2a97882d.json",
+    "context": "direct_child_rels_335800YLT7FVL71YN622_p2",
+    "url": "https://api.gleif.org/api/v1/lei-records/335800YLT7FVL71YN622/direct-child-relationships?page%5Bnumber%5D=2&page%5Bsize%5D=15",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:56:21Z"
+  },
+  {
+    "filename": "006_direct_child_entities_335800ylt7fvl71yn622_p1_72d24e73.json",
+    "context": "direct_child_entities_335800YLT7FVL71YN622_p1",
+    "url": "https://api.gleif.org/api/v1/lei-records/335800YLT7FVL71YN622/direct-children",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:56:23Z"
+  },
+  {
+    "filename": "007_direct_child_entities_335800ylt7fvl71yn622_p2_1a867ef0.json",
+    "context": "direct_child_entities_335800YLT7FVL71YN622_p2",
+    "url": "https://api.gleif.org/api/v1/lei-records/335800YLT7FVL71YN622/direct-children?page%5Bnumber%5D=2&page%5Bsize%5D=15",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:56:24Z"
+  },
+  {
+    "filename": "008_search_tata_consultancy_services_limited_p1_bb54fd99.json",
+    "context": "search_Tata Consultancy Services Limited_p1",
+    "url": "https://api.gleif.org/api/v1/lei-records?filter%5Bentity.legalName%5D=Tata+Consultancy+Services+Limited&page%5Bsize%5D=20",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:56:25Z"
+  },
+  {
+    "filename": "009_direct_child_rels_254900c9ep3hfdt6en57_p1_9e519d78.json",
+    "context": "direct_child_rels_254900C9EP3HFDT6EN57_p1",
+    "url": "https://api.gleif.org/api/v1/lei-records/254900C9EP3HFDT6EN57/direct-child-relationships",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:56:26Z"
+  },
+  {
+    "filename": "010_direct_child_entities_254900c9ep3hfdt6en57_p1_aa65214a.json",
+    "context": "direct_child_entities_254900C9EP3HFDT6EN57_p1",
+    "url": "https://api.gleif.org/api/v1/lei-records/254900C9EP3HFDT6EN57/direct-children",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:56:27Z"
+  },
+  {
+    "filename": "011_head_office_rel_254900c9ep3hfdt6en57_f4e86fe2.json",
+    "context": "head_office_rel_254900C9EP3HFDT6EN57",
+    "url": "https://api.gleif.org/api/v1/lei-records/254900C9EP3HFDT6EN57/head-office-relationship",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:56:28Z"
+  },
+  {
+    "filename": "012_head_office_entity_254900c9ep3hfdt6en57_545226be.json",
+    "context": "head_office_entity_254900C9EP3HFDT6EN57",
+    "url": "https://api.gleif.org/api/v1/lei-records/254900C9EP3HFDT6EN57/head-office",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:56:30Z"
+  },
+  {
+    "filename": "013_direct_parent_rel_335800zjku9gpqre2u66_fcf148eb.json",
+    "context": "direct-parent_rel_335800ZJKU9GPQRE2U66",
+    "url": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66/direct-parent-relationship",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:56:31Z"
+  },
+  {
+    "filename": "014_direct_parent_entity_335800zjku9gpqre2u66_51d02c77.json",
+    "context": "direct-parent_entity_335800ZJKU9GPQRE2U66",
+    "url": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66/direct-parent",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:56:32Z"
+  },
+  {
+    "filename": "015_ultimate_parent_rel_335800zjku9gpqre2u66_c53ac4b4.json",
+    "context": "ultimate-parent_rel_335800ZJKU9GPQRE2U66",
+    "url": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66/ultimate-parent-relationship",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:56:33Z"
+  },
+  {
+    "filename": "016_ultimate_parent_entity_335800zjku9gpqre2u66_b228c8ae.json",
+    "context": "ultimate-parent_entity_335800ZJKU9GPQRE2U66",
+    "url": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66/ultimate-parent",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:56:34Z"
+  },
+  {
+    "filename": "017_direct_child_rels_335800zjku9gpqre2u66_p1_5cf606a9.json",
+    "context": "direct_child_rels_335800ZJKU9GPQRE2U66_p1",
+    "url": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66/direct-child-relationships",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:56:35Z"
+  },
+  {
+    "filename": "018_direct_child_entities_335800zjku9gpqre2u66_p1_4fbec2d1.json",
+    "context": "direct_child_entities_335800ZJKU9GPQRE2U66_p1",
+    "url": "https://api.gleif.org/api/v1/lei-records/335800ZJKU9GPQRE2U66/direct-children",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:56:36Z"
+  },
+  {
+    "filename": "019_search_reliance_industries_limited_p1_3c0a09de.json",
+    "context": "search_Reliance Industries Limited_p1",
+    "url": "https://api.gleif.org/api/v1/lei-records?filter%5Bentity.legalName%5D=Reliance+Industries+Limited&page%5Bsize%5D=20",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:56:38Z"
+  },
+  {
+    "filename": "020_direct_parent_exception_5493003uoetfyronlg31_fb819e6c.json",
+    "context": "direct-parent_exception_5493003UOETFYRONLG31",
+    "url": "https://api.gleif.org/api/v1/lei-records/5493003UOETFYRONLG31/direct-parent-reporting-exception",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:56:39Z"
+  },
+  {
+    "filename": "021_ultimate_parent_exception_5493003uoetfyronlg31_ea527b21.json",
+    "context": "ultimate-parent_exception_5493003UOETFYRONLG31",
+    "url": "https://api.gleif.org/api/v1/lei-records/5493003UOETFYRONLG31/ultimate-parent-reporting-exception",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:56:40Z"
+  },
+  {
+    "filename": "022_direct_child_rels_5493003uoetfyronlg31_p1_c49af19e.json",
+    "context": "direct_child_rels_5493003UOETFYRONLG31_p1",
+    "url": "https://api.gleif.org/api/v1/lei-records/5493003UOETFYRONLG31/direct-child-relationships",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:56:41Z"
+  },
+  {
+    "filename": "023_direct_child_rels_5493003uoetfyronlg31_p2_3d11e605.json",
+    "context": "direct_child_rels_5493003UOETFYRONLG31_p2",
+    "url": "https://api.gleif.org/api/v1/lei-records/5493003UOETFYRONLG31/direct-child-relationships?page%5Bnumber%5D=2&page%5Bsize%5D=15",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:56:42Z"
+  },
+  {
+    "filename": "024_direct_child_rels_5493003uoetfyronlg31_p3_0f4295e9.json",
+    "context": "direct_child_rels_5493003UOETFYRONLG31_p3",
+    "url": "https://api.gleif.org/api/v1/lei-records/5493003UOETFYRONLG31/direct-child-relationships?page%5Bnumber%5D=3&page%5Bsize%5D=15",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:56:43Z"
+  },
+  {
+    "filename": "025_direct_child_rels_5493003uoetfyronlg31_p4_822b52d0.json",
+    "context": "direct_child_rels_5493003UOETFYRONLG31_p4",
+    "url": "https://api.gleif.org/api/v1/lei-records/5493003UOETFYRONLG31/direct-child-relationships?page%5Bnumber%5D=4&page%5Bsize%5D=15",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:56:45Z"
+  },
+  {
+    "filename": "026_direct_child_rels_5493003uoetfyronlg31_p5_ad29cc4e.json",
+    "context": "direct_child_rels_5493003UOETFYRONLG31_p5",
+    "url": "https://api.gleif.org/api/v1/lei-records/5493003UOETFYRONLG31/direct-child-relationships?page%5Bnumber%5D=5&page%5Bsize%5D=15",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:56:46Z"
+  },
+  {
+    "filename": "027_direct_child_rels_5493003uoetfyronlg31_p6_0ad625b5.json",
+    "context": "direct_child_rels_5493003UOETFYRONLG31_p6",
+    "url": "https://api.gleif.org/api/v1/lei-records/5493003UOETFYRONLG31/direct-child-relationships?page%5Bnumber%5D=6&page%5Bsize%5D=15",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:56:47Z"
+  },
+  {
+    "filename": "028_direct_child_entities_5493003uoetfyronlg31_p1_816ae2cb.json",
+    "context": "direct_child_entities_5493003UOETFYRONLG31_p1",
+    "url": "https://api.gleif.org/api/v1/lei-records/5493003UOETFYRONLG31/direct-children",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:56:48Z"
+  },
+  {
+    "filename": "029_direct_child_entities_5493003uoetfyronlg31_p2_73f75fe5.json",
+    "context": "direct_child_entities_5493003UOETFYRONLG31_p2",
+    "url": "https://api.gleif.org/api/v1/lei-records/5493003UOETFYRONLG31/direct-children?page%5Bnumber%5D=2&page%5Bsize%5D=15",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:56:49Z"
+  },
+  {
+    "filename": "030_direct_child_entities_5493003uoetfyronlg31_p3_ac3d48ae.json",
+    "context": "direct_child_entities_5493003UOETFYRONLG31_p3",
+    "url": "https://api.gleif.org/api/v1/lei-records/5493003UOETFYRONLG31/direct-children?page%5Bnumber%5D=3&page%5Bsize%5D=15",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:56:50Z"
+  },
+  {
+    "filename": "031_direct_child_entities_5493003uoetfyronlg31_p4_5cb7bf12.json",
+    "context": "direct_child_entities_5493003UOETFYRONLG31_p4",
+    "url": "https://api.gleif.org/api/v1/lei-records/5493003UOETFYRONLG31/direct-children?page%5Bnumber%5D=4&page%5Bsize%5D=15",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:56:51Z"
+  },
+  {
+    "filename": "032_direct_child_entities_5493003uoetfyronlg31_p5_bede9799.json",
+    "context": "direct_child_entities_5493003UOETFYRONLG31_p5",
+    "url": "https://api.gleif.org/api/v1/lei-records/5493003UOETFYRONLG31/direct-children?page%5Bnumber%5D=5&page%5Bsize%5D=15",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:56:53Z"
+  },
+  {
+    "filename": "033_direct_child_entities_5493003uoetfyronlg31_p6_fd8b5d29.json",
+    "context": "direct_child_entities_5493003UOETFYRONLG31_p6",
+    "url": "https://api.gleif.org/api/v1/lei-records/5493003UOETFYRONLG31/direct-children?page%5Bnumber%5D=6&page%5Bsize%5D=15",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:56:54Z"
+  },
+  {
+    "filename": "034_search_adani_enterprises_limited_p1_6ac61ab0.json",
+    "context": "search_Adani Enterprises Limited_p1",
+    "url": "https://api.gleif.org/api/v1/lei-records?filter%5Bentity.legalName%5D=Adani+Enterprises+Limited&page%5Bsize%5D=20",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:56:55Z"
+  },
+  {
+    "filename": "035_direct_parent_exception_335800otn96b3m38hc30_7b394d0d.json",
+    "context": "direct-parent_exception_335800OTN96B3M38HC30",
+    "url": "https://api.gleif.org/api/v1/lei-records/335800OTN96B3M38HC30/direct-parent-reporting-exception",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:56:56Z"
+  },
+  {
+    "filename": "036_ultimate_parent_exception_335800otn96b3m38hc30_8b719de6.json",
+    "context": "ultimate-parent_exception_335800OTN96B3M38HC30",
+    "url": "https://api.gleif.org/api/v1/lei-records/335800OTN96B3M38HC30/ultimate-parent-reporting-exception",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:56:57Z"
+  },
+  {
+    "filename": "037_direct_child_rels_335800otn96b3m38hc30_p1_62bfebf9.json",
+    "context": "direct_child_rels_335800OTN96B3M38HC30_p1",
+    "url": "https://api.gleif.org/api/v1/lei-records/335800OTN96B3M38HC30/direct-child-relationships",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:56:58Z"
+  },
+  {
+    "filename": "038_direct_child_rels_335800otn96b3m38hc30_p2_b5795592.json",
+    "context": "direct_child_rels_335800OTN96B3M38HC30_p2",
+    "url": "https://api.gleif.org/api/v1/lei-records/335800OTN96B3M38HC30/direct-child-relationships?page%5Bnumber%5D=2&page%5Bsize%5D=15",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:57:00Z"
+  },
+  {
+    "filename": "039_direct_child_rels_335800otn96b3m38hc30_p3_8f9fe85a.json",
+    "context": "direct_child_rels_335800OTN96B3M38HC30_p3",
+    "url": "https://api.gleif.org/api/v1/lei-records/335800OTN96B3M38HC30/direct-child-relationships?page%5Bnumber%5D=3&page%5Bsize%5D=15",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:57:01Z"
+  },
+  {
+    "filename": "040_direct_child_rels_335800otn96b3m38hc30_p4_16b8da58.json",
+    "context": "direct_child_rels_335800OTN96B3M38HC30_p4",
+    "url": "https://api.gleif.org/api/v1/lei-records/335800OTN96B3M38HC30/direct-child-relationships?page%5Bnumber%5D=4&page%5Bsize%5D=15",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:57:02Z"
+  },
+  {
+    "filename": "041_direct_child_entities_335800otn96b3m38hc30_p1_7cb1c3a2.json",
+    "context": "direct_child_entities_335800OTN96B3M38HC30_p1",
+    "url": "https://api.gleif.org/api/v1/lei-records/335800OTN96B3M38HC30/direct-children",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:57:03Z"
+  },
+  {
+    "filename": "042_direct_child_entities_335800otn96b3m38hc30_p2_50816605.json",
+    "context": "direct_child_entities_335800OTN96B3M38HC30_p2",
+    "url": "https://api.gleif.org/api/v1/lei-records/335800OTN96B3M38HC30/direct-children?page%5Bnumber%5D=2&page%5Bsize%5D=15",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:57:04Z"
+  },
+  {
+    "filename": "043_direct_child_entities_335800otn96b3m38hc30_p3_e3ab810b.json",
+    "context": "direct_child_entities_335800OTN96B3M38HC30_p3",
+    "url": "https://api.gleif.org/api/v1/lei-records/335800OTN96B3M38HC30/direct-children?page%5Bnumber%5D=3&page%5Bsize%5D=15",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:57:05Z"
+  },
+  {
+    "filename": "044_direct_child_entities_335800otn96b3m38hc30_p4_d53538f3.json",
+    "context": "direct_child_entities_335800OTN96B3M38HC30_p4",
+    "url": "https://api.gleif.org/api/v1/lei-records/335800OTN96B3M38HC30/direct-children?page%5Bnumber%5D=4&page%5Bsize%5D=15",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:57:06Z"
+  },
+  {
+    "filename": "045_search_mahindra_mahindra_limited_p1_d95ec1fc.json",
+    "context": "search_Mahindra & Mahindra Limited_p1",
+    "url": "https://api.gleif.org/api/v1/lei-records?filter%5Bentity.legalName%5D=Mahindra+%26+Mahindra+Limited&page%5Bsize%5D=20",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:57:08Z"
+  },
+  {
+    "filename": "046_search_mahindra_mahindra_limited_p2_79ac9642.json",
+    "context": "search_Mahindra & Mahindra Limited_p2",
+    "url": "https://api.gleif.org/api/v1/lei-records?filter%5Bentity.legalName%5D=Mahindra+%26+Mahindra+Limited&page%5Bnumber%5D=2&page%5Bsize%5D=20",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:57:17Z"
+  },
+  {
+    "filename": "047_search_mahindra_mahindra_limited_p3_6945d240.json",
+    "context": "search_Mahindra & Mahindra Limited_p3",
+    "url": "https://api.gleif.org/api/v1/lei-records?filter%5Bentity.legalName%5D=Mahindra+%26+Mahindra+Limited&page%5Bnumber%5D=3&page%5Bsize%5D=20",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:57:19Z"
+  },
+  {
+    "filename": "048_search_mahindra_mahindra_limited_p4_f25fd068.json",
+    "context": "search_Mahindra & Mahindra Limited_p4",
+    "url": "https://api.gleif.org/api/v1/lei-records?filter%5Bentity.legalName%5D=Mahindra+%26+Mahindra+Limited&page%5Bnumber%5D=4&page%5Bsize%5D=20",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:57:20Z"
+  },
+  {
+    "filename": "049_direct_parent_exception_3358003b573ev4kb4z02_54cec305.json",
+    "context": "direct-parent_exception_3358003B573EV4KB4Z02",
+    "url": "https://api.gleif.org/api/v1/lei-records/3358003B573EV4KB4Z02/direct-parent-reporting-exception",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:57:21Z"
+  },
+  {
+    "filename": "050_ultimate_parent_exception_3358003b573ev4kb4z02_8c2a4db1.json",
+    "context": "ultimate-parent_exception_3358003B573EV4KB4Z02",
+    "url": "https://api.gleif.org/api/v1/lei-records/3358003B573EV4KB4Z02/ultimate-parent-reporting-exception",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:57:22Z"
+  },
+  {
+    "filename": "051_direct_child_rels_3358003b573ev4kb4z02_p1_674b4813.json",
+    "context": "direct_child_rels_3358003B573EV4KB4Z02_p1",
+    "url": "https://api.gleif.org/api/v1/lei-records/3358003B573EV4KB4Z02/direct-child-relationships",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:57:24Z"
+  },
+  {
+    "filename": "052_direct_child_rels_3358003b573ev4kb4z02_p2_f9dc2dfe.json",
+    "context": "direct_child_rels_3358003B573EV4KB4Z02_p2",
+    "url": "https://api.gleif.org/api/v1/lei-records/3358003B573EV4KB4Z02/direct-child-relationships?page%5Bnumber%5D=2&page%5Bsize%5D=15",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:57:25Z"
+  },
+  {
+    "filename": "053_direct_child_entities_3358003b573ev4kb4z02_p1_373a2e8d.json",
+    "context": "direct_child_entities_3358003B573EV4KB4Z02_p1",
+    "url": "https://api.gleif.org/api/v1/lei-records/3358003B573EV4KB4Z02/direct-children",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:57:26Z"
+  },
+  {
+    "filename": "054_direct_child_entities_3358003b573ev4kb4z02_p2_9bf9e57d.json",
+    "context": "direct_child_entities_3358003B573EV4KB4Z02_p2",
+    "url": "https://api.gleif.org/api/v1/lei-records/3358003B573EV4KB4Z02/direct-children?page%5Bnumber%5D=2&page%5Bsize%5D=15",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:57:27Z"
+  },
+  {
+    "filename": "055_search_itc_limited_p1_8752ac9d.json",
+    "context": "search_ITC Limited_p1",
+    "url": "https://api.gleif.org/api/v1/lei-records?filter%5Bentity.legalName%5D=ITC+Limited&page%5Bsize%5D=20",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:57:28Z"
+  },
+  {
+    "filename": "056_direct_parent_exception_335800wlou3ofwftmp43_ec6edbe4.json",
+    "context": "direct-parent_exception_335800WLOU3OFWFTMP43",
+    "url": "https://api.gleif.org/api/v1/lei-records/335800WLOU3OFWFTMP43/direct-parent-reporting-exception",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:57:29Z"
+  },
+  {
+    "filename": "057_ultimate_parent_exception_335800wlou3ofwftmp43_ab108566.json",
+    "context": "ultimate-parent_exception_335800WLOU3OFWFTMP43",
+    "url": "https://api.gleif.org/api/v1/lei-records/335800WLOU3OFWFTMP43/ultimate-parent-reporting-exception",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:57:31Z"
+  },
+  {
+    "filename": "058_direct_child_rels_335800wlou3ofwftmp43_p1_5b06b06d.json",
+    "context": "direct_child_rels_335800WLOU3OFWFTMP43_p1",
+    "url": "https://api.gleif.org/api/v1/lei-records/335800WLOU3OFWFTMP43/direct-child-relationships",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:57:32Z"
+  },
+  {
+    "filename": "059_direct_child_entities_335800wlou3ofwftmp43_p1_6065bc95.json",
+    "context": "direct_child_entities_335800WLOU3OFWFTMP43_p1",
+    "url": "https://api.gleif.org/api/v1/lei-records/335800WLOU3OFWFTMP43/direct-children",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:57:33Z"
+  },
+  {
+    "filename": "060_search_infosys_limited_p1_0beeb305.json",
+    "context": "search_Infosys Limited_p1",
+    "url": "https://api.gleif.org/api/v1/lei-records?filter%5Bentity.legalName%5D=Infosys+Limited&page%5Bsize%5D=20",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:57:34Z"
+  },
+  {
+    "filename": "061_direct_parent_exception_335800tylgg93mm7pr89_e15065c2.json",
+    "context": "direct-parent_exception_335800TYLGG93MM7PR89",
+    "url": "https://api.gleif.org/api/v1/lei-records/335800TYLGG93MM7PR89/direct-parent-reporting-exception",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:57:35Z"
+  },
+  {
+    "filename": "062_ultimate_parent_exception_335800tylgg93mm7pr89_00ea655e.json",
+    "context": "ultimate-parent_exception_335800TYLGG93MM7PR89",
+    "url": "https://api.gleif.org/api/v1/lei-records/335800TYLGG93MM7PR89/ultimate-parent-reporting-exception",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:57:36Z"
+  },
+  {
+    "filename": "063_direct_child_rels_335800tylgg93mm7pr89_p1_cd12b924.json",
+    "context": "direct_child_rels_335800TYLGG93MM7PR89_p1",
+    "url": "https://api.gleif.org/api/v1/lei-records/335800TYLGG93MM7PR89/direct-child-relationships",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:57:38Z"
+  },
+  {
+    "filename": "064_direct_child_rels_335800tylgg93mm7pr89_p2_c88531b8.json",
+    "context": "direct_child_rels_335800TYLGG93MM7PR89_p2",
+    "url": "https://api.gleif.org/api/v1/lei-records/335800TYLGG93MM7PR89/direct-child-relationships?page%5Bnumber%5D=2&page%5Bsize%5D=15",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:57:39Z"
+  },
+  {
+    "filename": "065_direct_child_entities_335800tylgg93mm7pr89_p1_b183fa4e.json",
+    "context": "direct_child_entities_335800TYLGG93MM7PR89_p1",
+    "url": "https://api.gleif.org/api/v1/lei-records/335800TYLGG93MM7PR89/direct-children",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:57:40Z"
+  },
+  {
+    "filename": "066_direct_child_entities_335800tylgg93mm7pr89_p2_9a6927a5.json",
+    "context": "direct_child_entities_335800TYLGG93MM7PR89_p2",
+    "url": "https://api.gleif.org/api/v1/lei-records/335800TYLGG93MM7PR89/direct-children?page%5Bnumber%5D=2&page%5Bsize%5D=15",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:57:41Z"
+  },
+  {
+    "filename": "067_search_hcl_technologies_limited_p1_aa8b0cc8.json",
+    "context": "search_HCL Technologies Limited_p1",
+    "url": "https://api.gleif.org/api/v1/lei-records?filter%5Bentity.legalName%5D=HCL+Technologies+Limited&page%5Bsize%5D=20",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:57:42Z"
+  },
+  {
+    "filename": "068_direct_parent_exception_549300c1f8olysoqyb65_17284a82.json",
+    "context": "direct-parent_exception_549300C1F8OLYSOQYB65",
+    "url": "https://api.gleif.org/api/v1/lei-records/549300C1F8OLYSOQYB65/direct-parent-reporting-exception",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:57:43Z"
+  },
+  {
+    "filename": "069_ultimate_parent_exception_549300c1f8olysoqyb65_cc761140.json",
+    "context": "ultimate-parent_exception_549300C1F8OLYSOQYB65",
+    "url": "https://api.gleif.org/api/v1/lei-records/549300C1F8OLYSOQYB65/ultimate-parent-reporting-exception",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:57:45Z"
+  },
+  {
+    "filename": "070_direct_child_rels_549300c1f8olysoqyb65_p1_c4e801cf.json",
+    "context": "direct_child_rels_549300C1F8OLYSOQYB65_p1",
+    "url": "https://api.gleif.org/api/v1/lei-records/549300C1F8OLYSOQYB65/direct-child-relationships",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:57:46Z"
+  },
+  {
+    "filename": "071_direct_child_rels_549300c1f8olysoqyb65_p2_1fc4769a.json",
+    "context": "direct_child_rels_549300C1F8OLYSOQYB65_p2",
+    "url": "https://api.gleif.org/api/v1/lei-records/549300C1F8OLYSOQYB65/direct-child-relationships?page%5Bnumber%5D=2&page%5Bsize%5D=15",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:57:47Z"
+  },
+  {
+    "filename": "072_direct_child_entities_549300c1f8olysoqyb65_p1_6a345001.json",
+    "context": "direct_child_entities_549300C1F8OLYSOQYB65_p1",
+    "url": "https://api.gleif.org/api/v1/lei-records/549300C1F8OLYSOQYB65/direct-children",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:57:48Z"
+  },
+  {
+    "filename": "073_direct_child_entities_549300c1f8olysoqyb65_p2_2ff74ffa.json",
+    "context": "direct_child_entities_549300C1F8OLYSOQYB65_p2",
+    "url": "https://api.gleif.org/api/v1/lei-records/549300C1F8OLYSOQYB65/direct-children?page%5Bnumber%5D=2&page%5Bsize%5D=15",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:57:49Z"
+  },
+  {
+    "filename": "074_search_bajaj_finance_limited_p1_b3061fb8.json",
+    "context": "search_Bajaj Finance Limited_p1",
+    "url": "https://api.gleif.org/api/v1/lei-records?filter%5Bentity.legalName%5D=Bajaj+Finance+Limited&page%5Bsize%5D=20",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:57:50Z"
+  },
+  {
+    "filename": "075_direct_parent_rel_335800ytexc3do4z6f68_9431b3ad.json",
+    "context": "direct-parent_rel_335800YTEXC3DO4Z6F68",
+    "url": "https://api.gleif.org/api/v1/lei-records/335800YTEXC3DO4Z6F68/direct-parent-relationship",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:57:51Z"
+  },
+  {
+    "filename": "076_direct_parent_entity_335800ytexc3do4z6f68_b9ae7e7f.json",
+    "context": "direct-parent_entity_335800YTEXC3DO4Z6F68",
+    "url": "https://api.gleif.org/api/v1/lei-records/335800YTEXC3DO4Z6F68/direct-parent",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:57:53Z"
+  },
+  {
+    "filename": "077_ultimate_parent_rel_335800ytexc3do4z6f68_ab4ebb57.json",
+    "context": "ultimate-parent_rel_335800YTEXC3DO4Z6F68",
+    "url": "https://api.gleif.org/api/v1/lei-records/335800YTEXC3DO4Z6F68/ultimate-parent-relationship",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:57:54Z"
+  },
+  {
+    "filename": "078_ultimate_parent_entity_335800ytexc3do4z6f68_e18eacaa.json",
+    "context": "ultimate-parent_entity_335800YTEXC3DO4Z6F68",
+    "url": "https://api.gleif.org/api/v1/lei-records/335800YTEXC3DO4Z6F68/ultimate-parent",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:57:55Z"
+  },
+  {
+    "filename": "079_direct_child_rels_335800ytexc3do4z6f68_p1_03db29ac.json",
+    "context": "direct_child_rels_335800YTEXC3DO4Z6F68_p1",
+    "url": "https://api.gleif.org/api/v1/lei-records/335800YTEXC3DO4Z6F68/direct-child-relationships",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:57:56Z"
+  },
+  {
+    "filename": "080_direct_child_entities_335800ytexc3do4z6f68_p1_8f3feff6.json",
+    "context": "direct_child_entities_335800YTEXC3DO4Z6F68_p1",
+    "url": "https://api.gleif.org/api/v1/lei-records/335800YTEXC3DO4Z6F68/direct-children",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:57:57Z"
+  },
+  {
+    "filename": "081_search_godrej_industries_limited_p1_351d8340.json",
+    "context": "search_Godrej Industries Limited_p1",
+    "url": "https://api.gleif.org/api/v1/lei-records?filter%5Bentity.legalName%5D=Godrej+Industries+Limited&page%5Bsize%5D=20",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:57:58Z"
+  },
+  {
+    "filename": "082_direct_parent_exception_335800689nqup1qc7221_421882f0.json",
+    "context": "direct-parent_exception_335800689NQUP1QC7221",
+    "url": "https://api.gleif.org/api/v1/lei-records/335800689NQUP1QC7221/direct-parent-reporting-exception",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:58:00Z"
+  },
+  {
+    "filename": "083_ultimate_parent_exception_335800689nqup1qc7221_9f0d5eb0.json",
+    "context": "ultimate-parent_exception_335800689NQUP1QC7221",
+    "url": "https://api.gleif.org/api/v1/lei-records/335800689NQUP1QC7221/ultimate-parent-reporting-exception",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:58:01Z"
+  },
+  {
+    "filename": "084_direct_child_rels_335800689nqup1qc7221_p1_0540ac06.json",
+    "context": "direct_child_rels_335800689NQUP1QC7221_p1",
+    "url": "https://api.gleif.org/api/v1/lei-records/335800689NQUP1QC7221/direct-child-relationships",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:58:02Z"
+  },
+  {
+    "filename": "085_direct_child_entities_335800689nqup1qc7221_p1_afc6c89e.json",
+    "context": "direct_child_entities_335800689NQUP1QC7221_p1",
+    "url": "https://api.gleif.org/api/v1/lei-records/335800689NQUP1QC7221/direct-children",
+    "status_code": 200,
+    "retrieved_at_utc": "2026-12-01T19:58:03Z"
+  }
+]

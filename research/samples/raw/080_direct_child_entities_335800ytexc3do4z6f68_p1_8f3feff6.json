@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "goldenCopy": {
+      "publishDate": "2026-12-01T08:00:00Z"
+    },
+    "pagination": {
+      "currentPage": 1,
+      "perPage": 15,
+      "from": 1,
+      "to": 2,
+      "total": 2,
+      "lastPage": 1
+    }
+  },
+  "links": {
+    "first": "https://api.gleif.org/api/v1/lei-records/335800YTEXC3DO4Z6F68/direct-children?page%5Bnumber%5D=1&page%5Bsize%5D=15",
+    "last": "https://api.gleif.org/api/v1/lei-records/335800YTEXC3DO4Z6F68/direct-children?page%5Bnumber%5D=1&page%5Bsize%5D=15"
+  },
+  "data": [
+    {
+      "type": "lei-records",
+      "id": "335800KG7DOSVFPLL139",
+      "attributes": {
+        "lei": "335800KG7DOSVFPLL139",
+        "entity": {
+          "legalName": {
+            "name": "BAJAJ FINANCIAL SECURITIES LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "BAJAJ AUTO LTD COMPLEX",
+              "MUMBAI PUNE ROAD",
+              "AKURDI"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "PUNE",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "411035"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "3RD FLOOR, PANCHSHIL TECH PARK",
+              "PLOT 43/1, 43/2 & 44/2,",
+              "VIMAN NAGAR"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "PUNE",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "411014"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "U67120PN2010PLC136026",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "DDKQ",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2010-04-06T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2019-08-19T12:05:48Z",
+          "lastUpdateDate": "2026-06-26T05:37:06Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-08-18T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "U67120PN2010PLC136026",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "in/U67120PN2010PLC136026",
+        "qcc": "QINVW7BM73",
+        "gem": null,
+        "spglobal": [
+          "109470838"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800KG7DOSVFPLL139/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800KG7DOSVFPLL139/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800KG7DOSVFPLL139/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800KG7DOSVFPLL139/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800KG7DOSVFPLL139/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800KG7DOSVFPLL139/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800KG7DOSVFPLL139/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800KG7DOSVFPLL139"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "335800SMB1SBAU9WHJ26",
+      "attributes": {
+        "lei": "335800SMB1SBAU9WHJ26",
+        "entity": {
+          "legalName": {
+            "name": "BAJAJ HOUSING FINANCE LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "BAJAJ AUTO LIMITED COMPLEX,",
+              "MUMBAI - PUNE ROAD",
+              "AKURDI"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "PUNE",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "411035"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "B2 5TH FLOOR,",
+              "CEREBRUM IT PARK",
+              "KUMAR CITY KALYANI NAGAR,"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "PUNE",
+            "region": "IN-MH",
+            "country": "IN",
+            "postalCode": "411014"
+          },
+          "registeredAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "registeredAs": "L65910PN2008PLC132228",
+          "jurisdiction": "IN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "FC7L",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2008-06-12T18:30:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2018-03-13T13:53:33Z",
+          "lastUpdateDate": "2026-06-26T05:37:06Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-03-12T18:30:00Z",
+          "managingLou": "335800FVH4MOKZS9VH40",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000394",
+            "other": null
+          },
+          "validatedAs": "L65910PN2008PLC132228",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": "QINXJX8P7Q",
+        "gem": null,
+        "spglobal": [
+          "61177622"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800SMB1SBAU9WHJ26/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800SMB1SBAU9WHJ26/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/335800SMB1SBAU9WHJ26/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800SMB1SBAU9WHJ26/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800SMB1SBAU9WHJ26/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/335800SMB1SBAU9WHJ26/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/335800SMB1SBAU9WHJ26/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/335800SMB1SBAU9WHJ26"
+      }
+    }
+  ]
+}

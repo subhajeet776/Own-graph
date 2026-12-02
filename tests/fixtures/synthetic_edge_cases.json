@@ -1,0 +1,72 @@
+{
+  "_synthetic": true,
+  "_note": "Synthetic edge-case fixtures ONLY for unit testing; excluded from real data statistics.",
+  "missing_endpoint_relationship": {
+    "type": "relationship-records",
+    "id": "SYNTHETIC_MISSING_ENDPOINT",
+    "attributes": {
+      "relationship": {
+        "startNode": {"id": "335800ZJKU9GPQRE2U66", "type": "LEI"},
+        "endNode": {"id": "", "type": "LEI"},
+        "type": "IS_DIRECTLY_CONSOLIDATED_BY",
+        "status": "ACTIVE"
+      },
+      "registration": {"status": "PUBLISHED", "corroborationLevel": "ENTITY_SUPPLIED_ONLY"}
+    }
+  },
+  "wikidata_entity_with_qualifiers_and_person": {
+    "entities": {
+      "Q999999001": {
+        "id": "Q999999001",
+        "labels": {"en": {"value": "Synthetic Corp"}},
+        "claims": {
+          "P1278": [
+            {
+              "id": "Q999999001$P1278$1",
+              "rank": "normal",
+              "mainsnak": {"datavalue": {"value": "999900SYNTHETIC00025"}}
+            }
+          ],
+          "P127": [
+            {
+              "id": "Q999999001$P127$human",
+              "rank": "normal",
+              "mainsnak": {"datavalue": {"value": {"id": "Q999999002"}}},
+              "references": [{"hash": "ref1", "snaks": {"P854": [{"datavalue": {"value": "https://example.org/filing"}}]}}]
+            },
+            {
+              "id": "Q999999001$P127$corp_ref",
+              "rank": "preferred",
+              "mainsnak": {"datavalue": {"value": {"id": "Q999999003"}}},
+              "qualifiers": {
+                "P580": [{"datavalue": {"value": {"time": "+2022-04-01T00:00:00Z"}}}],
+                "P1107": [{"datavalue": {"value": {"amount": "+0.51"}}}]
+              },
+              "references": [{"hash": "ref2", "snaks": {"P854": [{"datavalue": {"value": "https://example.org/annual-report"}}]}}]
+            },
+            {
+              "id": "Q999999001$P127$unref",
+              "rank": "normal",
+              "mainsnak": {"datavalue": {"value": {"id": "Q999999004"}}}
+            }
+          ]
+        }
+      },
+      "Q999999002": {
+        "id": "Q999999002",
+        "labels": {"en": {"value": "Synthetic Human Owner"}},
+        "claims": {"P31": [{"mainsnak": {"datavalue": {"value": {"id": "Q5"}}}}]}
+      },
+      "Q999999003": {
+        "id": "Q999999003",
+        "labels": {"en": {"value": "Synthetic Holding Co"}},
+        "claims": {"P31": [{"mainsnak": {"datavalue": {"value": {"id": "Q4830453"}}}}]}
+      },
+      "Q999999004": {
+        "id": "Q999999004",
+        "labels": {"en": {"value": "Synthetic Unreferenced Owner"}},
+        "claims": {"P31": [{"mainsnak": {"datavalue": {"value": {"id": "Q4830453"}}}}]}
+      }
+    }
+  }
+}
