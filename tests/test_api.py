@@ -93,6 +93,18 @@ class TestFastApiService(unittest.TestCase):
                 r_post = client.post("/api/v1/entities/search?q=Tata")
                 self.assertEqual(r_post.status_code, 405)
 
+    def test_unexpected_internal_value_error_returns_500_not_422(self) -> None:
+        mock_driver = MagicMock()
+        mock_session = MagicMock()
+        mock_driver.session.return_value.__enter__.return_value = mock_session
+        mock_session.run.side_effect = ValueError("unexpected internal programming bug with secret_detail")
+        with patch("owngraph.api.app.create_driver", return_value=mock_driver):
+            with TestClient(create_app(settings=self._settings()), raise_server_exceptions=False) as client:
+                resp = client.get("/api/v1/stats")
+        self.assertEqual(resp.status_code, 500)
+        self.assertEqual(resp.json(), {"error": {"code": "INTERNAL_SERVER_ERROR", "message": "Internal server error."}})
+        self.assertNotIn("secret_detail", resp.text)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -18,7 +18,7 @@ from neo4j.exceptions import Neo4jError, ServiceUnavailable
 
 from owngraph.database import Neo4jSettings, check_connectivity, create_driver
 from owngraph.models import RelationshipType
-from owngraph.repositories import Neo4jGraphRepository
+from owngraph.repositories import InvalidQueryError, Neo4jGraphRepository
 
 from .schemas import (
     CorporateGraphResponse,
@@ -80,10 +80,16 @@ def create_app(settings: Neo4jSettings | None = None) -> FastAPI:
         body = ErrorResponse(error=ErrorDetail(code=code, message=str(exc.detail)))
         return JSONResponse(status_code=exc.status_code, content=body.model_dump())
 
-    @application.exception_handler(ValueError)
-    async def value_error_handler(_: Request, exc: ValueError) -> JSONResponse:
+    @application.exception_handler(InvalidQueryError)
+    async def invalid_query_handler(_: Request, exc: InvalidQueryError) -> JSONResponse:
         body = ErrorResponse(error=ErrorDetail(code="VALIDATION_ERROR", message=str(exc)))
         return JSONResponse(status_code=422, content=body.model_dump())
+
+    @application.exception_handler(Exception)
+    async def unhandled_exception_handler(_: Request, exc: Exception) -> JSONResponse:
+        logger.exception("Unhandled internal error in OwnGraph API: %s", type(exc).__name__)
+        body = ErrorResponse(error=ErrorDetail(code="INTERNAL_SERVER_ERROR", message="Internal server error."))
+        return JSONResponse(status_code=500, content=body.model_dump())
 
     @application.exception_handler(RequestValidationError)
     async def validation_exception_handler(_: Request, exc: RequestValidationError) -> JSONResponse:

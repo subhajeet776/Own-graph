@@ -3,7 +3,7 @@
 Implemented in [`app.py`](file:///d:/OwnGraphs/src/owngraph/api/app.py) and [`schemas.py`](file:///d:/OwnGraphs/src/owngraph/api/schemas.py).
 
 - **Read-Only Guarantee:** Only `GET` routes are exposed; `POST`/`PUT`/`PATCH`/`DELETE` return `405 Method Not Allowed`.
-- **Error Format:** `{"error": {"code": "<CODE>", "message": "<SAFE_MESSAGE>"}}` (no credentials, stack traces, or internal file paths exposed). Unhandled `ValueError` validation errors map to HTTP `422`.
+- **Error Format:** `{"error": {"code": "<CODE>", "message": "<SAFE_MESSAGE>"}}` (no credentials, stack traces, or internal file paths exposed). Client query validation failures raise `InvalidQueryError` (`422 VALIDATION_ERROR`), while unexpected internal errors—including internal `ValueError` bugs—return HTTP `500 INTERNAL_SERVER_ERROR` without masking programming defects.
 - **CORS:** Restricted to configured development origins (`OWNGRAPH_CORS_ORIGINS`, default `http://localhost:3000,http://127.0.0.1:3000`) with `allow_methods=["GET"]`.
 
 ## Endpoints

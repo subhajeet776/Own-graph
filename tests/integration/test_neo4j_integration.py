@@ -103,9 +103,16 @@ class TestDevReadOnlyAcceptance(unittest.TestCase):
         self.assertEqual(tcs_p1["ambiguity_reason"], "MULTIPLE_EXACT_NAME_OR_ALIAS_MATCHES")
         self.assertEqual(tcs_p2["ambiguity_reason"], "MULTIPLE_EXACT_NAME_OR_ALIAS_MATCHES")
 
-        tcs_in_filtered = self.repo.search_entities("Tata Consultancy Services Limited", jurisdiction="IN")
+        # Norway branch shares legal jurisdiction='IN' (with country='NO', entity_type='BRANCH'),
+        # so jurisdiction='IN' alone stays ambiguous until entity_type='LEGAL_ENTITY' is supplied.
+        tcs_jur_only = self.repo.search_entities("Tata Consultancy Services Limited", jurisdiction="IN")
+        self.assertTrue(tcs_jur_only["ambiguous"])
+        tcs_in_filtered = self.repo.search_entities(
+            "Tata Consultancy Services Limited", jurisdiction="IN", entity_type="LEGAL_ENTITY"
+        )
         self.assertFalse(tcs_in_filtered["ambiguous"])
         self.assertEqual(tcs_in_filtered["ambiguity_reason"], "UNIQUE_EXACT_NAME_OR_ALIAS")
+        self.assertEqual(tcs_in_filtered["items"][0]["entity_id"], tcs_in_id)
 
         broad_tata = self.repo.search_entities("Tata", limit=5, offset=0)
         self.assertGreater(broad_tata["total"], 1)

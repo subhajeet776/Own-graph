@@ -35,3 +35,7 @@
 ## ADR-009: Bounded Hop-by-Hop Neighborhood Expansion & Historical Timestamp Protection
 - **Decision:** Replace unbounded path collection (`*1..2`) with deterministic hop-by-hop Cypher expansion with query timeouts and explicit truncation flags (`truncated`, `nodes_truncated`, `edges_truncated`), and protect corporate edge properties against older observations (`row.retrieval_timestamp > r.retrieval_timestamp`).
 - **Rationale:** Prevents combinatorial path explosion on high-degree corporate hubs and guarantees older re-imports preserve historical observations without regressing current relationship state.
+
+## ADR-010: Dedicated `InvalidQueryError` Instead of Catching Global `ValueError` as HTTP 422
+- **Decision:** Introduce `InvalidQueryError(ValueError)` in `Neo4jGraphRepository` mapped to HTTP `422 VALIDATION_ERROR`, and map unexpected internal exceptions (including internal `ValueError`s) to HTTP `500 INTERNAL_SERVER_ERROR`.
+- **Rationale:** Prevents unexpected internal programming errors from being silently misclassified as client `422` validation errors while still withholding internal traces from API callers.

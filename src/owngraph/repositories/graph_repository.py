@@ -19,6 +19,10 @@ DEFAULT_MAX_GRAPH_EDGES = 200
 DEFAULT_QUERY_TIMEOUT = 10.0
 
 
+class InvalidQueryError(ValueError):
+    """Raised when a client-supplied query parameter fails validation."""
+
+
 def _clamp_pagination(limit: int, offset: int, max_limit: int = DEFAULT_MAX_PAGE_SIZE) -> tuple[int, int]:
     safe_limit = max(1, min(int(limit), max_limit))
     safe_offset = max(0, int(offset))
@@ -78,7 +82,7 @@ class Neo4jGraphRepository:
     ) -> dict[str, Any]:
         cleaned = re.sub(r"\s+", " ", unicodedata.normalize("NFKC", query or "")).strip()
         if not cleaned:
-            raise ValueError("Search query must be non-empty.")
+            raise InvalidQueryError("Search query must be non-empty.")
         norm_q = normalize_name_ampersand(cleaned)
         upper_q = cleaned.upper()
         safe_limit, safe_offset = _clamp_pagination(limit, offset)
@@ -244,7 +248,7 @@ class Neo4jGraphRepository:
             rel_filter = CORPORATE_REL_UNION
 
         if direction not in ("all", "outgoing", "incoming"):
-            raise ValueError("direction must be 'all', 'outgoing', or 'incoming'.")
+            raise InvalidQueryError("direction must be 'all', 'outgoing', or 'incoming'.")
 
         with self.driver.session(database=self.database) as session:
             exists = session.run("MATCH (e:Entity {entity_id: $id}) RETURN e.entity_id AS id", id=entity_id).single()
@@ -379,7 +383,7 @@ class Neo4jGraphRepository:
         max_edges: int = DEFAULT_MAX_GRAPH_EDGES,
     ) -> dict[str, Any] | None:
         if depth not in (1, 2):
-            raise ValueError("depth must be 1 or 2.")
+            raise InvalidQueryError("depth must be 1 or 2.")
         safe_nodes = max(1, min(int(max_nodes), 200))
         safe_edges = max(1, min(int(max_edges), 500))
 
